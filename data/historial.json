@@ -11676,31 +11676,36 @@
      "lado": null,
      "prob": 74,
      "texto": "Más de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "btts_si",
      "lado": null,
      "prob": 73,
      "texto": "Ambos equipos marcan",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 66,
      "texto": "Utrecht gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 90,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "3-4"
   },
   {
    "id": 558517,
@@ -11714,24 +11719,28 @@
      "lado": null,
      "prob": 68,
      "texto": "Más de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "btts_si",
      "lado": null,
      "prob": 68,
      "texto": "Ambos equipos marcan",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 86,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-0"
   },
   {
    "id": 560656,
@@ -11745,24 +11754,28 @@
      "lado": null,
      "prob": 80,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 70,
      "texto": "Liverpool gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 67,
      "texto": "Más de 1.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-1"
   },
   {
    "id": 561976,
@@ -11776,24 +11789,28 @@
      "lado": "home",
      "prob": 77,
      "texto": "Swansea gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "mas25",
      "lado": null,
      "prob": 66,
      "texto": "Más de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 86,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "3-0"
   },
   {
    "id": 564761,
@@ -11807,24 +11824,28 @@
      "lado": null,
      "prob": 82,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 66,
      "texto": "Valencia gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 65,
      "texto": "Más de 1.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-1"
   },
   {
    "id": 558821,
@@ -11838,17 +11859,20 @@
      "lado": null,
      "prob": 81,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 74,
      "texto": "Heerenveen gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-2"
   },
   {
    "id": 558824,
@@ -11862,31 +11886,36 @@
      "lado": null,
      "prob": 76,
      "texto": "Más de 2.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": false
     },
     {
      "mercado": "btts_si",
      "lado": null,
      "prob": 74,
      "texto": "Ambos equipos marcan",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 69,
      "texto": "Ajax gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 91,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-1"
   },
   {
    "id": 558509,
@@ -11900,24 +11929,28 @@
      "lado": "away",
      "prob": 79,
      "texto": "Napoli gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "mas25",
      "lado": null,
      "prob": 65,
      "texto": "Más de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 85,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "0-0"
   },
   {
    "id": 559619,
@@ -11931,31 +11964,36 @@
      "lado": "away",
      "prob": 76,
      "texto": "Marseille gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "mas25",
      "lado": null,
      "prob": 75,
      "texto": "Más de 2.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": false
     },
     {
      "mercado": "btts_si",
      "lado": null,
      "prob": 71,
      "texto": "Ambos equipos marcan",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 90,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "0-2"
   },
   {
    "id": 560657,
@@ -11969,17 +12007,20 @@
      "lado": null,
      "prob": 78,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 69,
      "texto": "Más de 1.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-2"
   },
   {
    "id": 560659,
@@ -11993,31 +12034,36 @@
      "lado": "home",
      "prob": 75,
      "texto": "Gana: Brighton Hove",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": false
     },
     {
      "mercado": "mas25",
      "lado": null,
      "prob": 67,
      "texto": "Más de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 90,
      "texto": "Brighton Hove gana o empata",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": false
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 86,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "0-1"
   },
   {
    "id": 560660,
@@ -12031,24 +12077,28 @@
      "lado": "away",
      "prob": 72,
      "texto": "Tottenham gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "menos25",
      "lado": null,
      "prob": 69,
      "texto": "Menos de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 87,
      "texto": "Menos de 3.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "0-2"
   },
   {
    "id": 560661,
@@ -12062,24 +12112,28 @@
      "lado": null,
      "prob": 76,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 75,
      "texto": "Hull City gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 71,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "2-3"
   },
   {
    "id": 565873,
@@ -12093,31 +12147,36 @@
      "lado": "home",
      "prob": 74,
      "texto": "Freiburg gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas25",
      "lado": null,
      "prob": 70,
      "texto": "Más de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "btts_si",
      "lado": null,
      "prob": 68,
      "texto": "Ambos equipos marcan",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 88,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "2-2"
   },
   {
    "id": 564766,
@@ -12131,38 +12190,44 @@
      "lado": null,
      "prob": 75,
      "texto": "Más de 2.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "1x2",
      "lado": "away",
      "prob": 70,
      "texto": "Gana: Barça",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "btts_si",
      "lado": null,
      "prob": 65,
      "texto": "Ambos equipos marcan",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 90,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 86,
      "texto": "Barça gana o empata",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-5"
   },
   {
    "id": 558823,
@@ -12176,17 +12241,20 @@
      "lado": null,
      "prob": 84,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 79,
      "texto": "AZ gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-1"
   },
   {
    "id": 559618,
@@ -12200,31 +12268,36 @@
      "lado": "home",
      "prob": 70,
      "texto": "Toulouse gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas25",
      "lado": null,
      "prob": 69,
      "texto": "Más de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "btts_si",
      "lado": null,
      "prob": 68,
      "texto": "Ambos equipos marcan",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 87,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "3-2"
   },
   {
    "id": 560654,
@@ -12238,17 +12311,20 @@
      "lado": "home",
      "prob": 77,
      "texto": "Arsenal gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 74,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "2-2"
   },
   {
    "id": 565871,
@@ -12262,31 +12338,36 @@
      "lado": null,
      "prob": 76,
      "texto": "Más de 2.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 73,
      "texto": "Hoffenheim gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "btts_si",
      "lado": null,
      "prob": 73,
      "texto": "Ambos equipos marcan",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 91,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "0-4"
   },
   {
    "id": 558512,
@@ -12300,31 +12381,36 @@
      "lado": null,
      "prob": 82,
      "texto": "Más de 2.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "1x2",
      "lado": "home",
      "prob": 81,
      "texto": "Gana: Roma",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 94,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 92,
      "texto": "Roma gana o empata",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "4-0"
   },
   {
    "id": 564758,
@@ -12584,7 +12670,7 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 70,
+     "prob": 69,
      "texto": "Real Sociedad gana o empata",
      "nivel": "media"
     },
@@ -12777,7 +12863,7 @@
     {
      "mercado": "btts_si",
      "lado": null,
-     "prob": 66,
+     "prob": 67,
      "texto": "Ambos equipos marcan",
      "nivel": "media"
     },
@@ -12839,7 +12925,7 @@
     {
      "mercado": "menos25",
      "lado": null,
-     "prob": 67,
+     "prob": 68,
      "texto": "Menos de 2.5 goles",
      "nivel": "media"
     },
@@ -12853,7 +12939,7 @@
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 85,
+     "prob": 86,
      "texto": "Menos de 3.5 goles",
      "nivel": "super"
     }
@@ -12930,13 +13016,6 @@
      "nivel": "media"
     },
     {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 65,
-     "texto": "Coventry City gana o empata",
-     "nivel": "media"
-    },
-    {
      "mercado": "mas25",
      "lado": null,
      "prob": 65,
@@ -12946,9 +13025,9 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 84,
+     "prob": 85,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "super"
     }
    ],
    "estado": "pendiente"
@@ -12963,7 +13042,7 @@
     {
      "mercado": "doble",
      "lado": "away",
-     "prob": 78,
+     "prob": 79,
      "texto": "Real Madrid gana o empata",
      "nivel": "confiada"
     },
@@ -13001,7 +13080,7 @@
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 75,
+     "prob": 77,
      "texto": "Menos de 3.5 goles",
      "nivel": "confiada"
     },
@@ -13015,7 +13094,7 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 72,
+     "prob": 70,
      "texto": "Más de 1.5 goles",
      "nivel": "media"
     },
@@ -13037,13 +13116,6 @@
    "visitante": "Nottingham",
    "picks": [
     {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 82,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
-    },
-    {
      "mercado": "doble",
      "lado": "home",
      "prob": 80,
@@ -13051,9 +13123,16 @@
      "nivel": "confiada"
     },
     {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 79,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "confiada"
+    },
+    {
      "mercado": "mas15",
      "lado": null,
-     "prob": 65,
+     "prob": 68,
      "texto": "Más de 1.5 goles",
      "nivel": "media"
     }
@@ -13070,35 +13149,35 @@
     {
      "mercado": "mas25",
      "lado": null,
-     "prob": 80,
+     "prob": 81,
      "texto": "Más de 2.5 goles",
      "nivel": "confiada"
     },
     {
-     "mercado": "1x2",
-     "lado": "home",
+     "mercado": "btts_si",
+     "lado": null,
      "prob": 71,
-     "texto": "Gana: Chelsea",
+     "texto": "Ambos equipos marcan",
      "nivel": "media"
     },
     {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 69,
-     "texto": "Ambos equipos marcan",
+     "mercado": "1x2",
+     "lado": "home",
+     "prob": 70,
+     "texto": "Gana: Chelsea",
      "nivel": "media"
     },
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 92,
+     "prob": 93,
      "texto": "Más de 1.5 goles",
      "nivel": "super"
     },
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 86,
+     "prob": 85,
      "texto": "Chelsea gana o empata",
      "nivel": "super"
     }
@@ -13115,15 +13194,8 @@
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 75,
+     "prob": 74,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 72,
-     "texto": "Más de 1.5 goles",
      "nivel": "media"
     }
    ],
@@ -13139,15 +13211,22 @@
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 74,
+     "prob": 75,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "confiada"
     },
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 71,
+     "prob": 70,
      "texto": "Aston Villa gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 72,
+     "texto": "Más de 1.5 goles",
      "nivel": "media"
     }
    ],
@@ -13163,7 +13242,7 @@
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 80,
+     "prob": 78,
      "texto": "Menos de 3.5 goles",
      "nivel": "confiada"
     },
@@ -13177,7 +13256,7 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 66,
+     "prob": 69,
      "texto": "Más de 1.5 goles",
      "nivel": "media"
     }
@@ -13192,25 +13271,18 @@
    "visitante": "Man United",
    "picks": [
     {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 84,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
      "mercado": "doble",
      "lado": "home",
      "prob": 81,
      "texto": "Newcastle gana o empata",
      "nivel": "confiada"
-    },
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 66,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media"
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 86,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super"
     }
    ],
    "estado": "pendiente"
@@ -13225,21 +13297,14 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 79,
+     "prob": 78,
      "texto": "Más de 1.5 goles",
      "nivel": "confiada"
     },
     {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 66,
-     "texto": "Brighton Hove gana o empata",
-     "nivel": "media"
-    },
-    {
      "mercado": "menos35",
      "lado": null,
-     "prob": 66,
+     "prob": 68,
      "texto": "Menos de 3.5 goles",
      "nivel": "media"
     }
@@ -13263,21 +13328,21 @@
     {
      "mercado": "mas25",
      "lado": null,
-     "prob": 75,
+     "prob": 76,
      "texto": "Más de 2.5 goles",
      "nivel": "confiada"
     },
     {
      "mercado": "btts_si",
      "lado": null,
-     "prob": 70,
+     "prob": 71,
      "texto": "Ambos equipos marcan",
      "nivel": "media"
     },
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 90,
+     "prob": 91,
      "texto": "Más de 1.5 goles",
      "nivel": "super"
     }
@@ -13591,50 +13656,50 @@
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 454,
-    "aciertos": 321
+    "total": 485,
+    "aciertos": 343
    },
    "confiada": {
-    "total": 390,
-    "aciertos": 300
+    "total": 409,
+    "aciertos": 316
    },
    "super": {
-    "total": 144,
-    "aciertos": 116
+    "total": 160,
+    "aciertos": 128
    }
   },
   "por_mercado": {
    "mas15": {
-    "total": 307,
-    "aciertos": 240
+    "total": 325,
+    "aciertos": 255
    },
    "1x2": {
-    "total": 54,
-    "aciertos": 40
-   },
-   "doble": {
-    "total": 295,
-    "aciertos": 231
-   },
-   "mas25": {
-    "total": 94,
-    "aciertos": 63
-   },
-   "btts_si": {
-    "total": 69,
+    "total": 57,
     "aciertos": 42
    },
+   "doble": {
+    "total": 313,
+    "aciertos": 247
+   },
+   "mas25": {
+    "total": 106,
+    "aciertos": 70
+   },
+   "btts_si": {
+    "total": 77,
+    "aciertos": 47
+   },
    "menos35": {
-    "total": 160,
-    "aciertos": 116
+    "total": 166,
+    "aciertos": 120
    },
    "btts_no": {
     "total": 4,
     "aciertos": 2
    },
    "menos25": {
-    "total": 5,
-    "aciertos": 3
+    "total": 6,
+    "aciertos": 4
    }
   }
  }
