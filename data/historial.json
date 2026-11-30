@@ -1,41 +1,6 @@
 {
  "partidos": [
   {
-   "id": 561908,
-   "fecha": "2026-10-31T12:30:00Z",
-   "liga": "Championship",
-   "local": "Stoke",
-   "visitante": "Preston NE",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 80,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "1x2",
-     "lado": "home",
-     "prob": 67,
-     "texto": "Gana: Stoke",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 86,
-     "texto": "Stoke gana o empata",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-0"
-  },
-  {
    "id": 561910,
    "fecha": "2026-10-31T12:30:00Z",
    "liga": "Championship",
@@ -12424,24 +12389,28 @@
      "lado": "home",
      "prob": 68,
      "texto": "Celta gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "menos25",
      "lado": null,
      "prob": 66,
      "texto": "Menos de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 85,
      "texto": "Menos de 3.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-2"
   },
   {
    "id": 567363,
@@ -12455,31 +12424,36 @@
      "lado": "home",
      "prob": 84,
      "texto": "Gil Vicente gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "menos25",
      "lado": null,
      "prob": 72,
      "texto": "Menos de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "btts_no",
      "lado": null,
      "prob": 69,
      "texto": "Ambos equipos no marcan",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 88,
      "texto": "Menos de 3.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "4-1"
   },
   {
    "id": 565872,
@@ -12493,17 +12467,20 @@
      "lado": "home",
      "prob": 83,
      "texto": "Dortmund gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": false
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 82,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-2"
   },
   {
    "id": 558822,
@@ -12517,31 +12494,36 @@
      "lado": "away",
      "prob": 68,
      "texto": "Gana: Twente",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas25",
      "lado": null,
      "prob": 68,
      "texto": "Más de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 86,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": false
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 85,
      "texto": "Twente gana o empata",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "0-1"
   },
   {
    "id": 555104,
@@ -12555,24 +12537,28 @@
      "lado": "away",
      "prob": 81,
      "texto": "Flamengo gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 76,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 71,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "2-2"
   },
   {
    "id": 555109,
@@ -12586,24 +12572,28 @@
      "lado": null,
      "prob": 76,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 65,
      "texto": "Vitória gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 70,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "2-3"
   },
   {
    "id": 558511,
@@ -12617,24 +12607,28 @@
      "lado": null,
      "prob": 80,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 72,
      "texto": "Como 1907 gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 67,
      "texto": "Más de 1.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "3-0"
   },
   {
    "id": 559615,
@@ -12648,17 +12642,20 @@
      "lado": null,
      "prob": 83,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": false
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 76,
      "texto": "Olympique Lyon gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-3"
   },
   {
    "id": 564764,
@@ -12672,31 +12669,36 @@
      "lado": "home",
      "prob": 69,
      "texto": "Real Sociedad gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "mas25",
      "lado": null,
      "prob": 66,
      "texto": "Más de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "btts_si",
      "lado": null,
      "prob": 66,
      "texto": "Ambos equipos marcan",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 85,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "2-4"
   },
   {
    "id": 567358,
@@ -12710,24 +12712,28 @@
      "lado": null,
      "prob": 76,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 75,
      "texto": "Porto gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 70,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "2-0"
   },
   {
    "id": 555103,
@@ -12741,17 +12747,20 @@
      "lado": null,
      "prob": 82,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": false
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 75,
      "texto": "Corinthians gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "3-1"
   },
   {
    "id": 555106,
@@ -12765,24 +12774,28 @@
      "lado": null,
      "prob": 80,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 66,
      "texto": "Internacional gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 67,
      "texto": "Más de 1.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-0"
   },
   {
    "id": 555107,
@@ -12796,17 +12809,20 @@
      "lado": null,
      "prob": 74,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 65,
      "texto": "Paranaense gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "3-0"
   },
   {
    "id": 555100,
@@ -12820,24 +12836,28 @@
      "lado": null,
      "prob": 75,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 71,
      "texto": "Mineiro gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 72,
      "texto": "Más de 1.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "0-2"
   },
   {
    "id": 558516,
@@ -12849,7 +12869,7 @@
     {
      "mercado": "doble",
      "lado": "away",
-     "prob": 70,
+     "prob": 69,
      "texto": "Atalanta gana o empata",
      "nivel": "media"
     },
@@ -12901,7 +12921,7 @@
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 70,
+     "prob": 71,
      "texto": "Menos de 3.5 goles",
      "nivel": "media"
     }
@@ -12918,7 +12938,7 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 83,
+     "prob": 82,
      "texto": "Espanyol gana o empata",
      "nivel": "confiada"
     },
@@ -12956,7 +12976,7 @@
     {
      "mercado": "doble",
      "lado": "away",
-     "prob": 86,
+     "prob": 85,
      "texto": "Braga gana o empata",
      "nivel": "super"
     },
@@ -12970,7 +12990,7 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 66,
+     "prob": 65,
      "texto": "Más de 1.5 goles",
      "nivel": "media"
     }
@@ -12994,7 +13014,7 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 81,
+     "prob": 82,
      "texto": "SL Benfica gana o empata",
      "nivel": "confiada"
     }
@@ -13042,28 +13062,28 @@
     {
      "mercado": "doble",
      "lado": "away",
-     "prob": 79,
+     "prob": 81,
      "texto": "Real Madrid gana o empata",
      "nivel": "confiada"
     },
     {
      "mercado": "mas25",
      "lado": null,
-     "prob": 70,
+     "prob": 73,
      "texto": "Más de 2.5 goles",
      "nivel": "media"
     },
     {
      "mercado": "btts_si",
      "lado": null,
-     "prob": 66,
+     "prob": 67,
      "texto": "Ambos equipos marcan",
      "nivel": "media"
     },
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 88,
+     "prob": 89,
      "texto": "Más de 1.5 goles",
      "nivel": "super"
     }
@@ -13328,7 +13348,7 @@
     {
      "mercado": "mas25",
      "lado": null,
-     "prob": 76,
+     "prob": 75,
      "texto": "Más de 2.5 goles",
      "nivel": "confiada"
     },
@@ -13342,7 +13362,7 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 91,
+     "prob": 90,
      "texto": "Más de 1.5 goles",
      "nivel": "super"
     }
@@ -13357,18 +13377,18 @@
    "visitante": "São Paulo",
    "picks": [
     {
-     "mercado": "doble",
-     "lado": "home",
+     "mercado": "menos35",
+     "lado": null,
      "prob": 76,
-     "texto": "Paranaense gana o empata",
+     "texto": "Menos de 3.5 goles",
      "nivel": "confiada"
     },
     {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 75,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 69,
+     "texto": "Paranaense gana o empata",
+     "nivel": "media"
     },
     {
      "mercado": "mas15",
@@ -13397,7 +13417,7 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 72,
+     "prob": 73,
      "texto": "Bahia gana o empata",
      "nivel": "media"
     },
@@ -13421,7 +13441,7 @@
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 77,
+     "prob": 78,
      "texto": "Menos de 3.5 goles",
      "nivel": "confiada"
     },
@@ -13435,7 +13455,7 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 70,
+     "prob": 69,
      "texto": "Más de 1.5 goles",
      "nivel": "media"
     }
@@ -13452,21 +13472,21 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 80,
+     "prob": 79,
      "texto": "Cruzeiro gana o empata",
      "nivel": "confiada"
     },
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 78,
+     "prob": 77,
      "texto": "Más de 1.5 goles",
      "nivel": "confiada"
     },
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 68,
+     "prob": 69,
      "texto": "Menos de 3.5 goles",
      "nivel": "media"
     }
@@ -13521,14 +13541,14 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 74,
+     "prob": 71,
      "texto": "Grêmio gana o empata",
      "nivel": "media"
     },
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 66,
+     "prob": 67,
      "texto": "Más de 1.5 goles",
      "nivel": "media"
     }
@@ -13545,7 +13565,7 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 75,
+     "prob": 76,
      "texto": "Más de 1.5 goles",
      "nivel": "confiada"
     },
@@ -13559,7 +13579,7 @@
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 71,
+     "prob": 70,
      "texto": "Menos de 3.5 goles",
      "nivel": "media"
     },
@@ -13588,6 +13608,13 @@
      "nivel": "confiada"
     },
     {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 66,
+     "texto": "Corinthians gana o empata",
+     "nivel": "media"
+    },
+    {
      "mercado": "mas15",
      "lado": null,
      "prob": 71,
@@ -13614,7 +13641,7 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 77,
+     "prob": 78,
      "texto": "Santos gana o empata",
      "nivel": "confiada"
     }
@@ -13631,23 +13658,54 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 76,
+     "prob": 77,
      "texto": "Más de 1.5 goles",
      "nivel": "confiada"
     },
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 75,
+     "prob": 76,
      "texto": "Vasco da Gama gana o empata",
      "nivel": "confiada"
     },
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 70,
+     "prob": 69,
      "texto": "Menos de 3.5 goles",
      "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 560662,
+   "fecha": "2026-12-03T20:00:00Z",
+   "liga": "Premier League",
+   "local": "Tottenham",
+   "visitante": "Fulham",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 78,
+     "texto": "Tottenham gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "menos25",
+     "lado": null,
+     "prob": 67,
+     "texto": "Menos de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 85,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "super"
     }
    ],
    "estado": "pendiente"
@@ -13656,49 +13714,49 @@
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 485,
-    "aciertos": 343
+    "total": 505,
+    "aciertos": 351
    },
    "confiada": {
-    "total": 409,
-    "aciertos": 316
+    "total": 423,
+    "aciertos": 326
    },
    "super": {
-    "total": 160,
-    "aciertos": 128
+    "total": 164,
+    "aciertos": 130
    }
   },
   "por_mercado": {
    "mas15": {
-    "total": 325,
-    "aciertos": 255
+    "total": 333,
+    "aciertos": 261
+   },
+   "doble": {
+    "total": 326,
+    "aciertos": 253
+   },
+   "mas25": {
+    "total": 108,
+    "aciertos": 71
+   },
+   "btts_si": {
+    "total": 78,
+    "aciertos": 48
+   },
+   "menos35": {
+    "total": 177,
+    "aciertos": 126
    },
    "1x2": {
     "total": 57,
     "aciertos": 42
    },
-   "doble": {
-    "total": 313,
-    "aciertos": 247
-   },
-   "mas25": {
-    "total": 106,
-    "aciertos": 70
-   },
-   "btts_si": {
-    "total": 77,
-    "aciertos": 47
-   },
-   "menos35": {
-    "total": 166,
-    "aciertos": 120
-   },
    "btts_no": {
-    "total": 4,
+    "total": 5,
     "aciertos": 2
    },
    "menos25": {
-    "total": 6,
+    "total": 8,
     "aciertos": 4
    }
   }
