@@ -1,43 +1,4 @@
 {
- "575405": {
-  "obtenido": "2026-11-24T06:46:41.189644+00:00",
-  "h2h": []
- },
- "561963": {
-  "obtenido": "2026-11-24T06:46:41.189644+00:00",
-  "h2h": []
- },
- "561964": {
-  "obtenido": "2026-11-24T06:46:41.189644+00:00",
-  "h2h": [
-   {
-    "fecha": "2022-12-27T20:00:00Z",
-    "local": "Burnley",
-    "visita": "Birmingham",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "fecha": "2022-10-19T18:45:00Z",
-    "local": "Birmingham",
-    "visita": "Burnley",
-    "gl": 1,
-    "gv": 1
-   }
-  ]
- },
- "575406": {
-  "obtenido": "2026-11-24T06:46:41.189644+00:00",
-  "h2h": []
- },
- "575407": {
-  "obtenido": "2026-11-24T06:46:41.189644+00:00",
-  "h2h": []
- },
- "575408": {
-  "obtenido": "2026-11-24T06:46:41.189644+00:00",
-  "h2h": []
- },
  "575409": {
   "obtenido": "2026-11-24T21:02:02.936399+00:00",
   "h2h": []
@@ -2429,6 +2390,211 @@
     "visita": "Brighton Hove",
     "gl": 3,
     "gv": 0
+   }
+  ]
+ },
+ "564857": {
+  "obtenido": "2026-12-01T11:30:54.997002+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-11-08T20:00:00Z",
+    "local": "Atleti",
+    "visita": "Barça",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2026-04-14T19:00:00Z",
+    "local": "Atleti",
+    "visita": "Barça",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2026-04-08T19:00:00Z",
+    "local": "Barça",
+    "visita": "Atleti",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "fecha": "2026-04-04T19:00:00Z",
+    "local": "Atleti",
+    "visita": "Barça",
+    "gl": 1,
+    "gv": 2
+   }
+  ]
+ },
+ "555110": {
+  "obtenido": "2026-12-01T11:30:54.997002+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-07-23T00:30:00Z",
+    "local": "São Paulo",
+    "visita": "Paranaense",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-11-10T00:00:00Z",
+    "local": "São Paulo",
+    "visita": "Paranaense",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-07-04T00:30:00Z",
+    "local": "Paranaense",
+    "visita": "São Paulo",
+    "gl": 1,
+    "gv": 2
+   }
+  ]
+ },
+ "555111": {
+  "obtenido": "2026-12-01T11:30:54.997002+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-07-21T22:30:00Z",
+    "local": "Mineiro",
+    "visita": "Bahia",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-11-05T23:00:00Z",
+    "local": "Mineiro",
+    "visita": "Bahia",
+    "gl": 3,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-07-13T00:00:00Z",
+    "local": "Bahia",
+    "visita": "Mineiro",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-09-15T21:30:00Z",
+    "local": "Bahia",
+    "visita": "Mineiro",
+    "gl": 3,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-06-02T19:00:00Z",
+    "local": "Mineiro",
+    "visita": "Bahia",
+    "gl": 1,
+    "gv": 1
+   }
+  ]
+ },
+ "555112": {
+  "obtenido": "2026-12-01T11:30:54.997002+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-07-17T23:00:00Z",
+    "local": "Fluminense",
+    "visita": "Bragantino",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-08-23T19:00:00Z",
+    "local": "Bragantino",
+    "visita": "Fluminense",
+    "gl": 4,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-04-06T19:00:00Z",
+    "local": "Fluminense",
+    "visita": "Bragantino",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-07-28T14:00:00Z",
+    "local": "Bragantino",
+    "visita": "Fluminense",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-04-14T00:00:00Z",
+    "local": "Fluminense",
+    "visita": "Bragantino",
+    "gl": 2,
+    "gv": 2
+   }
+  ]
+ },
+ "555113": {
+  "obtenido": "2026-12-01T11:30:54.997002+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-07-23T00:30:00Z",
+    "local": "Internacional",
+    "visita": "Cruzeiro",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-08-23T21:30:00Z",
+    "local": "Cruzeiro",
+    "visita": "Internacional",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-04-06T21:30:00Z",
+    "local": "Internacional",
+    "visita": "Cruzeiro",
+    "gl": 3,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-08-28T22:30:00Z",
+    "local": "Cruzeiro",
+    "visita": "Internacional",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-08-25T22:00:00Z",
+    "local": "Internacional",
+    "visita": "Cruzeiro",
+    "gl": 1,
+    "gv": 0
+   }
+  ]
+ },
+ "555114": {
+  "obtenido": "2026-12-01T11:30:54.997002+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-07-23T00:30:00Z",
+    "local": "Chapecoense",
+    "visita": "Flamengo",
+    "gl": 0,
+    "gv": 4
+   },
+   {
+    "fecha": "2021-11-08T23:00:00Z",
+    "local": "Chapecoense",
+    "visita": "Flamengo",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2021-07-11T21:15:00Z",
+    "local": "Flamengo",
+    "visita": "Chapecoense",
+    "gl": 2,
+    "gv": 1
    }
   ]
  }
