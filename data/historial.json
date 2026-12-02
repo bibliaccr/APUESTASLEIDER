@@ -1,1508 +1,6 @@
 {
  "partidos": [
   {
-   "id": 565843,
-   "fecha": "2026-10-31T14:30:00Z",
-   "liga": "Bundesliga",
-   "local": "Bremen",
-   "visitante": "Hoffenheim",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 74,
-     "texto": "Bremen gana o empata",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 74,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 68,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 87,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-0"
-  },
-  {
-   "id": 565847,
-   "fecha": "2026-10-31T14:30:00Z",
-   "liga": "Bundesliga",
-   "local": "Leverkusen",
-   "visitante": "Stuttgart",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 80,
-     "texto": "Leverkusen gana o empata",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 68,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 84,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-4"
-  },
-  {
-   "id": 560623,
-   "fecha": "2026-10-31T15:00:00Z",
-   "liga": "Premier League",
-   "local": "Man City",
-   "visitante": "Brighton Hove",
-   "picks": [
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 70,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 70,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 87,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": false
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "0-1"
-  },
-  {
-   "id": 560624,
-   "fecha": "2026-10-31T15:00:00Z",
-   "liga": "Premier League",
-   "local": "Bournemouth",
-   "visitante": "Leeds United",
-   "picks": [
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 78,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 66,
-     "texto": "Leeds United gana o empata",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 68,
-     "texto": "Más de 1.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-0"
-  },
-  {
-   "id": 560625,
-   "fecha": "2026-10-31T15:00:00Z",
-   "liga": "Premier League",
-   "local": "Coventry City",
-   "visitante": "Sunderland",
-   "picks": [
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 79,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 68,
-     "texto": "Coventry City gana o empata",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 68,
-     "texto": "Más de 1.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "3-1"
-  },
-  {
-   "id": 560629,
-   "fecha": "2026-10-31T15:00:00Z",
-   "liga": "Premier League",
-   "local": "Hull City",
-   "visitante": "Ipswich Town",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 77,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 70,
-     "texto": "Hull City gana o empata",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 69,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": false
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-2"
-  },
-  {
-   "id": 560630,
-   "fecha": "2026-10-31T15:00:00Z",
-   "liga": "Premier League",
-   "local": "Brentford",
-   "visitante": "Nottingham",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 82,
-     "texto": "Brentford gana o empata",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 77,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 70,
-     "texto": "Más de 1.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-0"
-  },
-  {
-   "id": 561905,
-   "fecha": "2026-10-31T15:00:00Z",
-   "liga": "Championship",
-   "local": "Wolverhampton",
-   "visitante": "Cardiff",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 81,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 71,
-     "texto": "Wolverhampton gana o empata",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "3-0"
-  },
-  {
-   "id": 561906,
-   "fecha": "2026-10-31T15:00:00Z",
-   "liga": "Championship",
-   "local": "West Ham",
-   "visitante": "West Brom",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 83,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 81,
-     "texto": "West Ham gana o empata",
-     "nivel": "confiada",
-     "acierto": false
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-3"
-  },
-  {
-   "id": 561907,
-   "fecha": "2026-10-31T15:00:00Z",
-   "liga": "Championship",
-   "local": "Swansea",
-   "visitante": "Blackburn",
-   "picks": [
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 74,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 70,
-     "texto": "Swansea gana o empata",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "4-0"
-  },
-  {
-   "id": 561909,
-   "fecha": "2026-10-31T15:00:00Z",
-   "liga": "Championship",
-   "local": "Bolton",
-   "visitante": "Bristol City",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 74,
-     "texto": "Más de 1.5 goles",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 66,
-     "texto": "Bolton gana o empata",
-     "nivel": "media",
-     "acierto": false
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-3"
-  },
-  {
-   "id": 561911,
-   "fecha": "2026-10-31T15:00:00Z",
-   "liga": "Championship",
-   "local": "Middlesbrough",
-   "visitante": "Charlton",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 83,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "1x2",
-     "lado": "home",
-     "prob": 68,
-     "texto": "Gana: Middlesbrough",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 86,
-     "texto": "Middlesbrough gana o empata",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "3-0"
-  },
-  {
-   "id": 561912,
-   "fecha": "2026-10-31T15:00:00Z",
-   "liga": "Championship",
-   "local": "Burnley",
-   "visitante": "Portsmouth",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 80,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 66,
-     "texto": "Portsmouth gana o empata",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "0-0"
-  },
-  {
-   "id": 561913,
-   "fecha": "2026-10-31T15:00:00Z",
-   "liga": "Championship",
-   "local": "Millwall",
-   "visitante": "Derby County",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 81,
-     "texto": "Millwall gana o empata",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 80,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 66,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": false
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "4-1"
-  },
-  {
-   "id": 561914,
-   "fecha": "2026-10-31T15:00:00Z",
-   "liga": "Championship",
-   "local": "Southampton",
-   "visitante": "QPR",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 75,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 73,
-     "texto": "Southampton gana o empata",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 71,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": false
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "4-1"
-  },
-  {
-   "id": 564735,
-   "fecha": "2026-10-31T15:15:00Z",
-   "liga": "LaLiga",
-   "local": "Rayo Vallecano",
-   "visitante": "Celta",
-   "picks": [
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 79,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 72,
-     "texto": "Celta gana o empata",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 68,
-     "texto": "Más de 1.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "3-0"
-  },
-  {
-   "id": 567343,
-   "fecha": "2026-10-31T15:30:00Z",
-   "liga": "Primeira Liga",
-   "local": "Moreirense",
-   "visitante": "Amadora",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 66,
-     "texto": "Amadora gana o empata",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 66,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 66,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 85,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-1"
-  },
-  {
-   "id": 558854,
-   "fecha": "2026-10-31T15:30:00Z",
-   "liga": "Eredivisie",
-   "local": "Feyenoord",
-   "visitante": "Sittard",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 79,
-     "texto": "Feyenoord gana o empata",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 72,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 68,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 89,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-1"
-  },
-  {
-   "id": 558542,
-   "fecha": "2026-10-31T17:00:00Z",
-   "liga": "Serie A",
-   "local": "Udinese",
-   "visitante": "Roma",
-   "picks": [
-    {
-     "mercado": "1x2",
-     "lado": "away",
-     "prob": 73,
-     "texto": "Gana: Roma",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 66,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 89,
-     "texto": "Roma gana o empata",
-     "nivel": "super",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 86,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-5"
-  },
-  {
-   "id": 560627,
-   "fecha": "2026-10-31T17:30:00Z",
-   "liga": "Premier League",
-   "local": "Tottenham",
-   "visitante": "Crystal Palace",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 78,
-     "texto": "Tottenham gana o empata",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 78,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 68,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-0"
-  },
-  {
-   "id": 564736,
-   "fecha": "2026-10-31T17:30:00Z",
-   "liga": "LaLiga",
-   "local": "Real Betis",
-   "visitante": "Málaga",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 78,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "1x2",
-     "lado": "home",
-     "prob": 66,
-     "texto": "Gana: Real Betis",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 67,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 86,
-     "texto": "Real Betis gana o empata",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-1"
-  },
-  {
-   "id": 565845,
-   "fecha": "2026-10-31T17:30:00Z",
-   "liga": "Bundesliga",
-   "local": "Bayern",
-   "visitante": "Dortmund",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 80,
-     "texto": "Bayern gana o empata",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 76,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-2"
-  },
-  {
-   "id": 558852,
-   "fecha": "2026-10-31T17:45:00Z",
-   "liga": "Eredivisie",
-   "local": "Heerenveen",
-   "visitante": "NEC",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 82,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 65,
-     "texto": "Heerenveen gana o empata",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-0"
-  },
-  {
-   "id": 558853,
-   "fecha": "2026-10-31T17:45:00Z",
-   "liga": "Eredivisie",
-   "local": "PSV",
-   "visitante": "Willem II",
-   "picks": [
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 82,
-     "texto": "Más de 2.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "1x2",
-     "lado": "home",
-     "prob": 80,
-     "texto": "Gana: PSV",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 94,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 92,
-     "texto": "PSV gana o empata",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "7-0"
-  },
-  {
-   "id": 555064,
-   "fecha": "2026-10-31T19:00:00Z",
-   "liga": "Brasileirão Serie A",
-   "local": "Coritiba",
-   "visitante": "Vitória",
-   "picks": [
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 74,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 67,
-     "texto": "Coritiba gana o empata",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-0"
-  },
-  {
-   "id": 558548,
-   "fecha": "2026-10-31T19:45:00Z",
-   "liga": "Serie A",
-   "local": "Milan",
-   "visitante": "Inter",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 70,
-     "texto": "Inter gana o empata",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 68,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 67,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 86,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "3-1"
-  },
-  {
-   "id": 559643,
-   "fecha": "2026-10-31T19:45:00Z",
-   "liga": "Ligue 1",
-   "local": "Troyes",
-   "visitante": "Le Mans",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 77,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 69,
-     "texto": "Le Mans gana o empata",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 69,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-0"
-  },
-  {
-   "id": 560628,
-   "fecha": "2026-10-31T20:00:00Z",
-   "liga": "Premier League",
-   "local": "Aston Villa",
-   "visitante": "Fulham",
-   "picks": [
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 79,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 68,
-     "texto": "Aston Villa gana o empata",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 68,
-     "texto": "Más de 1.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-1"
-  },
-  {
-   "id": 564732,
-   "fecha": "2026-10-31T20:00:00Z",
-   "liga": "LaLiga",
-   "local": "Barça",
-   "visitante": "Alavés",
-   "picks": [
-    {
-     "mercado": "1x2",
-     "lado": "home",
-     "prob": 76,
-     "texto": "Gana: Barça",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 76,
-     "texto": "Más de 2.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 90,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 89,
-     "texto": "Barça gana o empata",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "6-1"
-  },
-  {
-   "id": 558850,
-   "fecha": "2026-10-31T20:00:00Z",
-   "liga": "Eredivisie",
-   "local": "Cambuur",
-   "visitante": "Go Ahead",
-   "picks": [
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 84,
-     "texto": "Más de 2.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 80,
-     "texto": "Ambos equipos marcan",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 65,
-     "texto": "Go Ahead gana o empata",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 94,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "4-0"
-  },
-  {
-   "id": 558851,
-   "fecha": "2026-10-31T20:00:00Z",
-   "liga": "Eredivisie",
-   "local": "Ajax",
-   "visitante": "AZ",
-   "picks": [
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 68,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 67,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 86,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": false
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-0"
-  },
-  {
-   "id": 567338,
-   "fecha": "2026-10-31T20:30:00Z",
-   "liga": "Primeira Liga",
-   "local": "Porto",
-   "visitante": "Estoril Praia",
-   "picks": [
-    {
-     "mercado": "1x2",
-     "lado": "home",
-     "prob": 74,
-     "texto": "Gana: Porto",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 74,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "btts_no",
-     "lado": null,
-     "prob": 65,
-     "texto": "Ambos equipos no marcan",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 92,
-     "texto": "Porto gana o empata",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "4-0"
-  },
-  {
-   "id": 558849,
-   "fecha": "2026-11-01T11:15:00Z",
-   "liga": "Eredivisie",
-   "local": "Zwolle",
-   "visitante": "Den Haag",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 84,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 67,
-     "texto": "Den Haag gana o empata",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 65,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media",
-     "acierto": false
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-0"
-  },
-  {
-   "id": 558543,
-   "fecha": "2026-11-01T11:30:00Z",
-   "liga": "Serie A",
-   "local": "Como 1907",
-   "visitante": "Venezia FC",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 78,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "1x2",
-     "lado": "home",
-     "prob": 72,
-     "texto": "Gana: Como 1907",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 67,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 90,
-     "texto": "Como 1907 gana o empata",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-0"
-  },
-  {
-   "id": 564733,
-   "fecha": "2026-11-01T13:00:00Z",
-   "liga": "LaLiga",
-   "local": "Getafe",
-   "visitante": "Sevilla FC",
-   "picks": [
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 79,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 72,
-     "texto": "Sevilla FC gana o empata",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 68,
-     "texto": "Más de 1.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "3-1"
-  },
-  {
-   "id": 558848,
-   "fecha": "2026-11-01T13:30:00Z",
-   "liga": "Eredivisie",
-   "local": "Telstar",
-   "visitante": "Utrecht",
-   "picks": [
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 72,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 71,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 89,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "4-2"
-  },
-  {
-   "id": 558847,
-   "fecha": "2026-11-01T13:30:00Z",
-   "liga": "Eredivisie",
-   "local": "Excelsior",
-   "visitante": "Twente",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 82,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 79,
-     "texto": "Twente gana o empata",
-     "nivel": "confiada",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "0-9"
-  },
-  {
-   "id": 558544,
-   "fecha": "2026-11-01T14:00:00Z",
-   "liga": "Serie A",
-   "local": "Frosinone",
-   "visitante": "Torino",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 73,
-     "texto": "Frosinone gana o empata",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 71,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 69,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 88,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-0"
-  },
-  {
-   "id": 558546,
-   "fecha": "2026-11-01T14:00:00Z",
-   "liga": "Serie A",
-   "local": "Lazio",
-   "visitante": "Cagliari",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 77,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "1x2",
-     "lado": "home",
-     "prob": 68,
-     "texto": "Gana: Lazio",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 69,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 87,
-     "texto": "Lazio gana o empata",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-1"
-  },
-  {
-   "id": 559647,
-   "fecha": "2026-11-01T14:00:00Z",
-   "liga": "Ligue 1",
-   "local": "Strasbourg",
-   "visitante": "Auxerre",
-   "picks": [
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 75,
-     "texto": "Más de 2.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 73,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 90,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "5-1"
-  },
-  {
-   "id": 565841,
-   "fecha": "2026-11-01T14:30:00Z",
-   "liga": "Bundesliga",
-   "local": "Union Berlin",
-   "visitante": "1. FC Köln",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 72,
-     "texto": "Más de 1.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-1"
-  },
-  {
-   "id": 564734,
-   "fecha": "2026-11-01T15:15:00Z",
-   "liga": "LaLiga",
-   "local": "Santander",
-   "visitante": "Real Madrid",
-   "picks": [
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 78,
-     "texto": "Más de 2.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 69,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "1x2",
-     "lado": "away",
-     "prob": 68,
-     "texto": "Gana: Real Madrid",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 84,
-     "texto": "Real Madrid gana o empata",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 92,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "0-3"
-  },
-  {
    "id": 567341,
    "fecha": "2026-11-01T15:30:00Z",
    "liga": "Primeira Liga",
@@ -12857,24 +11355,28 @@
      "lado": null,
      "prob": 66,
      "texto": "Ambos equipos marcan",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "mas25",
      "lado": null,
      "prob": 65,
      "texto": "Más de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 85,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "2-0"
   },
   {
    "id": 564855,
@@ -12924,7 +11426,7 @@
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 77,
+     "prob": 76,
      "texto": "Menos de 3.5 goles",
      "nivel": "confiada"
     },
@@ -13750,55 +12252,1371 @@
     }
    ],
    "estado": "pendiente"
+  },
+  {
+   "id": 560676,
+   "fecha": "2026-12-05T12:30:00Z",
+   "liga": "Premier League",
+   "local": "Chelsea",
+   "visitante": "Liverpool",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 82,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 67,
+     "texto": "Liverpool gana o empata",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 561977,
+   "fecha": "2026-12-05T12:30:00Z",
+   "liga": "Championship",
+   "local": "Bristol City",
+   "visitante": "Swansea",
+   "picks": [
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 76,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 72,
+     "texto": "Swansea gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 71,
+     "texto": "Más de 1.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 561983,
+   "fecha": "2026-12-05T12:30:00Z",
+   "liga": "Championship",
+   "local": "Bolton",
+   "visitante": "Blackburn",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 83,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 561984,
+   "fecha": "2026-12-05T12:30:00Z",
+   "liga": "Championship",
+   "local": "Watford",
+   "visitante": "Millwall",
+   "picks": [
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 78,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 66,
+     "texto": "Millwall gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 70,
+     "texto": "Más de 1.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 561988,
+   "fecha": "2026-12-05T12:30:00Z",
+   "liga": "Championship",
+   "local": "Middlesbrough",
+   "visitante": "Derby County",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 84,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "1x2",
+     "lado": "home",
+     "prob": 78,
+     "texto": "Gana: Middlesbrough",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 92,
+     "texto": "Middlesbrough gana o empata",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 564772,
+   "fecha": "2026-12-05T13:00:00Z",
+   "liga": "LaLiga",
+   "local": "Santander",
+   "visitante": "Deportivo",
+   "picks": [
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 68,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "btts_si",
+     "lado": null,
+     "prob": 68,
+     "texto": "Ambos equipos marcan",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 87,
+     "texto": "Más de 1.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 558507,
+   "fecha": "2026-12-05T14:00:00Z",
+   "liga": "Serie A",
+   "local": "Monza",
+   "visitante": "Como 1907",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 82,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 81,
+     "texto": "Como 1907 gana o empata",
+     "nivel": "confiada"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 565875,
+   "fecha": "2026-12-05T14:30:00Z",
+   "liga": "Bundesliga",
+   "local": "Union Berlin",
+   "visitante": "HSV",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 77,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 66,
+     "texto": "Union Berlin gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 69,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 565877,
+   "fecha": "2026-12-05T14:30:00Z",
+   "liga": "Bundesliga",
+   "local": "Leverkusen",
+   "visitante": "M'gladbach",
+   "picks": [
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 85,
+     "texto": "Más de 2.5 goles",
+     "nivel": "super"
+    },
+    {
+     "mercado": "1x2",
+     "lado": "home",
+     "prob": 82,
+     "texto": "Gana: Leverkusen",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "btts_si",
+     "lado": null,
+     "prob": 65,
+     "texto": "Ambos equipos marcan",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 93,
+     "texto": "Leverkusen gana o empata",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 565879,
+   "fecha": "2026-12-05T14:30:00Z",
+   "liga": "Bundesliga",
+   "local": "RB Leipzig",
+   "visitante": "Mainz",
+   "picks": [
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 88,
+     "texto": "Más de 2.5 goles",
+     "nivel": "super"
+    },
+    {
+     "mercado": "1x2",
+     "lado": "home",
+     "prob": 81,
+     "texto": "Gana: RB Leipzig",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "btts_si",
+     "lado": null,
+     "prob": 71,
+     "texto": "Ambos equipos marcan",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 91,
+     "texto": "RB Leipzig gana o empata",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 565881,
+   "fecha": "2026-12-05T14:30:00Z",
+   "liga": "Bundesliga",
+   "local": "Freiburg",
+   "visitante": "Hoffenheim",
+   "picks": [
+    {
+     "mercado": "1x2",
+     "lado": "home",
+     "prob": 75,
+     "texto": "Gana: Freiburg",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 69,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 90,
+     "texto": "Freiburg gana o empata",
+     "nivel": "super"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 87,
+     "texto": "Más de 1.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 565883,
+   "fecha": "2026-12-05T14:30:00Z",
+   "liga": "Bundesliga",
+   "local": "Augsburg",
+   "visitante": "1. FC Köln",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 80,
+     "texto": "Augsburg gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 70,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "btts_si",
+     "lado": null,
+     "prob": 65,
+     "texto": "Ambos equipos marcan",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 88,
+     "texto": "Más de 1.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 560673,
+   "fecha": "2026-12-05T15:00:00Z",
+   "liga": "Premier League",
+   "local": "Man United",
+   "visitante": "Coventry City",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 83,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 560674,
+   "fecha": "2026-12-05T15:00:00Z",
+   "liga": "Premier League",
+   "local": "Leeds United",
+   "visitante": "Ipswich Town",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 78,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "1x2",
+     "lado": "home",
+     "prob": 67,
+     "texto": "Gana: Leeds United",
+     "nivel": "media"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 68,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 87,
+     "texto": "Leeds United gana o empata",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 560678,
+   "fecha": "2026-12-05T15:00:00Z",
+   "liga": "Premier League",
+   "local": "Bournemouth",
+   "visitante": "Hull City",
+   "picks": [
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 74,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 72,
+     "texto": "Bournemouth gana o empata",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 560679,
+   "fecha": "2026-12-05T15:00:00Z",
+   "liga": "Premier League",
+   "local": "Aston Villa",
+   "visitante": "Crystal Palace",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 82,
+     "texto": "Aston Villa gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 69,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 87,
+     "texto": "Más de 1.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 561978,
+   "fecha": "2026-12-05T15:00:00Z",
+   "liga": "Championship",
+   "local": "Cardiff",
+   "visitante": "Lincoln City",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 82,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 80,
+     "texto": "Cardiff gana o empata",
+     "nivel": "confiada"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 561980,
+   "fecha": "2026-12-05T15:00:00Z",
+   "liga": "Championship",
+   "local": "Norwich",
+   "visitante": "Wrexham",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 79,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 77,
+     "texto": "Norwich gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 66,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 561981,
+   "fecha": "2026-12-05T15:00:00Z",
+   "liga": "Championship",
+   "local": "Charlton",
+   "visitante": "Birmingham",
+   "picks": [
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 76,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 75,
+     "texto": "Birmingham gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 71,
+     "texto": "Más de 1.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 561982,
+   "fecha": "2026-12-05T15:00:00Z",
+   "liga": "Championship",
+   "local": "Wolverhampton",
+   "visitante": "Southampton",
+   "picks": [
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 74,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 65,
+     "texto": "Wolverhampton gana o empata",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 561985,
+   "fecha": "2026-12-05T15:00:00Z",
+   "liga": "Championship",
+   "local": "Portsmouth",
+   "visitante": "West Brom",
+   "picks": [
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 81,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 65,
+     "texto": "West Brom gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 65,
+     "texto": "Más de 1.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 561986,
+   "fecha": "2026-12-05T15:00:00Z",
+   "liga": "Championship",
+   "local": "Stoke",
+   "visitante": "QPR",
+   "picks": [
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 76,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 71,
+     "texto": "Stoke gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 70,
+     "texto": "Más de 1.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 564777,
+   "fecha": "2026-12-05T15:15:00Z",
+   "liga": "LaLiga",
+   "local": "Rayo Vallecano",
+   "visitante": "Levante",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 80,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 67,
+     "texto": "Rayo Vallecano gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 65,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 567369,
+   "fecha": "2026-12-05T15:30:00Z",
+   "liga": "Primeira Liga",
+   "local": "CD Nacional",
+   "visitante": "SL Benfica",
+   "picks": [
+    {
+     "mercado": "1x2",
+     "lado": "away",
+     "prob": 79,
+     "texto": "Gana: SL Benfica",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 72,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 92,
+     "texto": "SL Benfica gana o empata",
+     "nivel": "super"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 89,
+     "texto": "Más de 1.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 558816,
+   "fecha": "2026-12-05T15:30:00Z",
+   "liga": "Eredivisie",
+   "local": "Willem II",
+   "visitante": "Feyenoord",
+   "picks": [
+    {
+     "mercado": "1x2",
+     "lado": "away",
+     "prob": 88,
+     "texto": "Gana: Feyenoord",
+     "nivel": "super"
+    },
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 86,
+     "texto": "Más de 2.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 559606,
+   "fecha": "2026-12-05T16:15:00Z",
+   "liga": "Ligue 1",
+   "local": "Lille",
+   "visitante": "Auxerre",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 76,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "1x2",
+     "lado": "home",
+     "prob": 65,
+     "texto": "Gana: Lille",
+     "nivel": "media"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 71,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 86,
+     "texto": "Lille gana o empata",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 558501,
+   "fecha": "2026-12-05T17:00:00Z",
+   "liga": "Serie A",
+   "local": "Frosinone",
+   "visitante": "Inter",
+   "picks": [
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 78,
+     "texto": "Más de 2.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "btts_si",
+     "lado": null,
+     "prob": 76,
+     "texto": "Ambos equipos marcan",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 66,
+     "texto": "Inter gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 92,
+     "texto": "Más de 1.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 560680,
+   "fecha": "2026-12-05T17:30:00Z",
+   "liga": "Premier League",
+   "local": "Nottingham",
+   "visitante": "Brighton Hove",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 80,
+     "texto": "Brighton Hove gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 74,
+     "texto": "Más de 1.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 564776,
+   "fecha": "2026-12-05T17:30:00Z",
+   "liga": "LaLiga",
+   "local": "Villarreal",
+   "visitante": "Real Sociedad",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 70,
+     "texto": "Villarreal gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 67,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "btts_si",
+     "lado": null,
+     "prob": 67,
+     "texto": "Ambos equipos marcan",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 86,
+     "texto": "Más de 1.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 565878,
+   "fecha": "2026-12-05T17:30:00Z",
+   "liga": "Bundesliga",
+   "local": "Frankfurt",
+   "visitante": "Bremen",
+   "picks": [
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 72,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "btts_si",
+     "lado": null,
+     "prob": 71,
+     "texto": "Ambos equipos marcan",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 88,
+     "texto": "Más de 1.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 558817,
+   "fecha": "2026-12-05T17:45:00Z",
+   "liga": "Eredivisie",
+   "local": "Sparta",
+   "visitante": "NEC",
+   "picks": [
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 72,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "btts_si",
+     "lado": null,
+     "prob": 71,
+     "texto": "Ambos equipos marcan",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 70,
+     "texto": "NEC gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 89,
+     "texto": "Más de 1.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 567368,
+   "fecha": "2026-12-05T18:00:00Z",
+   "liga": "Primeira Liga",
+   "local": "Santa Clara",
+   "visitante": "Porto",
+   "picks": [
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 83,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 80,
+     "texto": "Porto gana o empata",
+     "nivel": "confiada"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 558814,
+   "fecha": "2026-12-05T19:00:00Z",
+   "liga": "Eredivisie",
+   "local": "AZ",
+   "visitante": "PSV",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 79,
+     "texto": "PSV gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 73,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "btts_si",
+     "lado": null,
+     "prob": 68,
+     "texto": "Ambos equipos marcan",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 89,
+     "texto": "Más de 1.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 558508,
+   "fecha": "2026-12-05T19:45:00Z",
+   "liga": "Serie A",
+   "local": "Napoli",
+   "visitante": "Lecce",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 78,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "1x2",
+     "lado": "home",
+     "prob": 65,
+     "texto": "Gana: Napoli",
+     "nivel": "media"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 68,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 86,
+     "texto": "Napoli gana o empata",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 559604,
+   "fecha": "2026-12-05T19:45:00Z",
+   "liga": "Ligue 1",
+   "local": "Monaco",
+   "visitante": "Angers SCO",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 80,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "1x2",
+     "lado": "home",
+     "prob": 69,
+     "texto": "Gana: Monaco",
+     "nivel": "media"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 65,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 88,
+     "texto": "Monaco gana o empata",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 559605,
+   "fecha": "2026-12-05T19:45:00Z",
+   "liga": "Ligue 1",
+   "local": "RC Lens",
+   "visitante": "Le Havre",
+   "picks": [
+    {
+     "mercado": "1x2",
+     "lado": "home",
+     "prob": 74,
+     "texto": "Gana: RC Lens",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 72,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 89,
+     "texto": "RC Lens gana o empata",
+     "nivel": "super"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 88,
+     "texto": "Más de 1.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 559610,
+   "fecha": "2026-12-05T19:45:00Z",
+   "liga": "Ligue 1",
+   "local": "Strasbourg",
+   "visitante": "Lorient",
+   "picks": [
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 76,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 68,
+     "texto": "Strasbourg gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 71,
+     "texto": "Más de 1.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 559611,
+   "fecha": "2026-12-05T19:45:00Z",
+   "liga": "Ligue 1",
+   "local": "Paris FC",
+   "visitante": "Le Mans",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 84,
+     "texto": "Paris FC gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 81,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 560677,
+   "fecha": "2026-12-05T20:00:00Z",
+   "liga": "Premier League",
+   "local": "Brentford",
+   "visitante": "Man City",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 83,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 77,
+     "texto": "Brentford gana o empata",
+     "nivel": "confiada"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 564773,
+   "fecha": "2026-12-05T20:00:00Z",
+   "liga": "LaLiga",
+   "local": "Barça",
+   "visitante": "Celta",
+   "picks": [
+    {
+     "mercado": "1x2",
+     "lado": "home",
+     "prob": 78,
+     "texto": "Gana: Barça",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 68,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 92,
+     "texto": "Barça gana o empata",
+     "nivel": "super"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 87,
+     "texto": "Más de 1.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 558813,
+   "fecha": "2026-12-05T20:00:00Z",
+   "liga": "Eredivisie",
+   "local": "Sittard",
+   "visitante": "Zwolle",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 77,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 68,
+     "texto": "Sittard gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 69,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 567372,
+   "fecha": "2026-12-05T20:30:00Z",
+   "liga": "Primeira Liga",
+   "local": "Braga",
+   "visitante": "Arouca",
+   "picks": [
+    {
+     "mercado": "menos25",
+     "lado": null,
+     "prob": 74,
+     "texto": "Menos de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 72,
+     "texto": "Arouca gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "btts_no",
+     "lado": null,
+     "prob": 66,
+     "texto": "Ambos equipos no marcan",
+     "nivel": "media"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 90,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
   }
  ],
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 505,
-    "aciertos": 351
+    "total": 439,
+    "aciertos": 308
    },
    "confiada": {
-    "total": 423,
-    "aciertos": 326
+    "total": 383,
+    "aciertos": 295
    },
    "super": {
-    "total": 165,
-    "aciertos": 131
+    "total": 144,
+    "aciertos": 112
    }
   },
   "por_mercado": {
    "doble": {
-    "total": 327,
-    "aciertos": 254
-   },
-   "mas25": {
-    "total": 107,
-    "aciertos": 70
-   },
-   "btts_si": {
-    "total": 77,
-    "aciertos": 47
-   },
-   "mas15": {
-    "total": 330,
-    "aciertos": 258
+    "total": 290,
+    "aciertos": 228
    },
    "menos35": {
-    "total": 180,
-    "aciertos": 129
+    "total": 163,
+    "aciertos": 119
    },
-   "1x2": {
-    "total": 57,
+   "mas25": {
+    "total": 93,
+    "aciertos": 60
+   },
+   "btts_si": {
+    "total": 66,
     "aciertos": 42
    },
-   "btts_no": {
-    "total": 6,
-    "aciertos": 3
+   "mas15": {
+    "total": 292,
+    "aciertos": 226
+   },
+   "1x2": {
+    "total": 48,
+    "aciertos": 33
    },
    "menos25": {
     "total": 9,
     "aciertos": 5
+   },
+   "btts_no": {
+    "total": 5,
+    "aciertos": 2
    }
   }
  }

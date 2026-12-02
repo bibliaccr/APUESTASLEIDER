@@ -1,335 +1,4 @@
 {
- "575409": {
-  "obtenido": "2026-11-24T21:02:02.936399+00:00",
-  "h2h": []
- },
- "575412": {
-  "obtenido": "2026-11-24T21:02:02.936399+00:00",
-  "h2h": []
- },
- "561962": {
-  "obtenido": "2026-11-24T21:02:02.936399+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-04-21T18:45:00Z",
-    "local": "Stoke",
-    "visita": "Millwall",
-    "gl": 1,
-    "gv": 3
-   },
-   {
-    "fecha": "2025-10-21T18:45:00Z",
-    "local": "Millwall",
-    "visita": "Stoke",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-03-15T12:30:00Z",
-    "local": "Millwall",
-    "visita": "Stoke",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-11-09T12:30:00Z",
-    "local": "Stoke",
-    "visita": "Millwall",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2023-12-23T15:00:00Z",
-    "local": "Stoke",
-    "visita": "Millwall",
-    "gl": 0,
-    "gv": 0
-   }
-  ]
- },
- "555091": {
-  "obtenido": "2026-11-24T21:02:02.936399+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-24T21:30:00Z",
-    "local": "Corinthians",
-    "visita": "Mineiro",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-10-18T21:30:00Z",
-    "local": "Corinthians",
-    "visita": "Mineiro",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-05-25T00:00:00Z",
-    "local": "Mineiro",
-    "visita": "Corinthians",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-07-28T22:00:00Z",
-    "local": "Mineiro",
-    "visita": "Corinthians",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-04-14T19:00:00Z",
-    "local": "Corinthians",
-    "visita": "Mineiro",
-    "gl": 0,
-    "gv": 0
-   }
-  ]
- },
- "555108": {
-  "obtenido": "2026-11-24T21:02:02.936399+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-31T23:30:00Z",
-    "local": "Clube do Remo",
-    "visita": "São Paulo",
-    "gl": 1,
-    "gv": 0
-   }
-  ]
- },
- "558820": {
-  "obtenido": "2026-11-24T21:02:02.936399+00:00",
-  "h2h": [
-   {
-    "fecha": "2025-02-15T20:00:00Z",
-    "local": "Willem II",
-    "visita": "Groningen",
-    "gl": 1,
-    "gv": 3
-   },
-   {
-    "fecha": "2024-11-30T17:45:00Z",
-    "local": "Groningen",
-    "visita": "Willem II",
-    "gl": 2,
-    "gv": 0
-   }
-  ]
- },
- "565869": {
-  "obtenido": "2026-11-25T05:14:17.337808+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-01-31T14:30:00Z",
-    "local": "Bremen",
-    "visita": "M'gladbach",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-09-14T15:30:00Z",
-    "local": "M'gladbach",
-    "visita": "Bremen",
-    "gl": 0,
-    "gv": 4
-   },
-   {
-    "fecha": "2025-03-15T14:30:00Z",
-    "local": "Bremen",
-    "visita": "M'gladbach",
-    "gl": 2,
-    "gv": 4
-   },
-   {
-    "fecha": "2024-11-03T16:30:00Z",
-    "local": "M'gladbach",
-    "visita": "Bremen",
-    "gl": 4,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-05-04T13:30:00Z",
-    "local": "Bremen",
-    "visita": "M'gladbach",
-    "gl": 2,
-    "gv": 2
-   }
-  ]
- },
- "558515": {
-  "obtenido": "2026-11-25T05:14:17.337808+00:00",
-  "h2h": [
-   {
-    "fecha": "2025-03-29T14:00:00Z",
-    "local": "Venezia FC",
-    "visita": "Bologna",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-11-30T19:45:00Z",
-    "local": "Bologna",
-    "visita": "Venezia FC",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "fecha": "2022-05-08T13:00:00Z",
-    "local": "Venezia FC",
-    "visita": "Bologna",
-    "gl": 4,
-    "gv": 3
-   },
-   {
-    "fecha": "2021-11-21T14:00:00Z",
-    "local": "Bologna",
-    "visita": "Venezia FC",
-    "gl": 0,
-    "gv": 1
-   }
-  ]
- },
- "560658": {
-  "obtenido": "2026-11-25T05:14:17.337808+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-04T14:00:00Z",
-    "local": "Chelsea",
-    "visita": "Nottingham",
-    "gl": 1,
-    "gv": 3
-   },
-   {
-    "fecha": "2025-10-18T11:30:00Z",
-    "local": "Nottingham",
-    "visita": "Chelsea",
-    "gl": 0,
-    "gv": 3
-   },
-   {
-    "fecha": "2025-05-25T15:00:00Z",
-    "local": "Nottingham",
-    "visita": "Chelsea",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-10-06T13:00:00Z",
-    "local": "Chelsea",
-    "visita": "Nottingham",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-05-11T16:30:00Z",
-    "local": "Nottingham",
-    "visita": "Chelsea",
-    "gl": 2,
-    "gv": 3
-   }
-  ]
- },
- "561968": {
-  "obtenido": "2026-11-25T05:14:17.337808+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-12T19:00:00Z",
-    "local": "Southampton",
-    "visita": "Middlesbrough",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2026-05-09T11:30:00Z",
-    "local": "Middlesbrough",
-    "visita": "Southampton",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "fecha": "2026-01-04T15:00:00Z",
-    "local": "Middlesbrough",
-    "visita": "Southampton",
-    "gl": 4,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-09-27T14:00:00Z",
-    "local": "Southampton",
-    "visita": "Middlesbrough",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-03-29T15:00:00Z",
-    "local": "Southampton",
-    "visita": "Middlesbrough",
-    "gl": 1,
-    "gv": 1
-   }
-  ]
- },
- "567361": {
-  "obtenido": "2026-11-25T05:14:17.337808+00:00",
-  "h2h": [
-   {
-    "fecha": "2021-03-12T20:30:00Z",
-    "local": "CD Nacional",
-    "visita": "Marítimo",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2020-10-31T20:30:00Z",
-    "local": "Marítimo",
-    "visita": "CD Nacional",
-    "gl": 0,
-    "gv": 0
-   }
-  ]
- },
- "555105": {
-  "obtenido": "2026-11-25T05:14:17.337808+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-31T23:30:00Z",
-    "local": "Cruzeiro",
-    "visita": "Fluminense",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-11-09T19:00:00Z",
-    "local": "Cruzeiro",
-    "visita": "Fluminense",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-07-17T22:30:00Z",
-    "local": "Fluminense",
-    "visita": "Cruzeiro",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "fecha": "2024-10-04T00:30:00Z",
-    "local": "Fluminense",
-    "visita": "Cruzeiro",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-06-20T00:30:00Z",
-    "local": "Cruzeiro",
-    "visita": "Fluminense",
-    "gl": 2,
-    "gv": 0
-   }
-  ]
- },
  "561969": {
   "obtenido": "2026-11-25T20:25:12.958322+00:00",
   "h2h": [
@@ -2595,6 +2264,190 @@
     "visita": "Chapecoense",
     "gl": 2,
     "gv": 1
+   }
+  ]
+ },
+ "555115": {
+  "obtenido": "2026-12-02T08:35:18.428798+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-07-17T23:00:00Z",
+    "local": "Mirassol",
+    "visita": "Grêmio",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-09-13T19:00:00Z",
+    "local": "Grêmio",
+    "visita": "Mirassol",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-04-16T22:00:00Z",
+    "local": "Mirassol",
+    "visita": "Grêmio",
+    "gl": 4,
+    "gv": 1
+   }
+  ]
+ },
+ "555116": {
+  "obtenido": "2026-12-02T08:35:18.428798+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-07-22T22:30:00Z",
+    "local": "Coritiba",
+    "visita": "Palmeiras",
+    "gl": 1,
+    "gv": 3
+   },
+   {
+    "fecha": "2023-10-22T21:30:00Z",
+    "local": "Coritiba",
+    "visita": "Palmeiras",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "fecha": "2023-06-04T21:30:00Z",
+    "local": "Palmeiras",
+    "visita": "Coritiba",
+    "gl": 3,
+    "gv": 1
+   },
+   {
+    "fecha": "2022-10-06T22:00:00Z",
+    "local": "Palmeiras",
+    "visita": "Coritiba",
+    "gl": 4,
+    "gv": 0
+   },
+   {
+    "fecha": "2022-06-12T21:00:00Z",
+    "local": "Coritiba",
+    "visita": "Palmeiras",
+    "gl": 0,
+    "gv": 2
+   }
+  ]
+ },
+ "555117": {
+  "obtenido": "2026-12-02T08:35:18.428798+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-07-23T22:30:00Z",
+    "local": "Corinthians",
+    "visita": "Clube do Remo",
+    "gl": 3,
+    "gv": 0
+   }
+  ]
+ },
+ "555118": {
+  "obtenido": "2026-12-02T08:35:18.428798+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-07-16T22:30:00Z",
+    "local": "Botafogo",
+    "visita": "Santos",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-10-26T19:00:00Z",
+    "local": "Botafogo",
+    "visita": "Santos",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-06-01T19:00:00Z",
+    "local": "Santos",
+    "visita": "Botafogo",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2023-11-26T19:00:00Z",
+    "local": "Botafogo",
+    "visita": "Santos",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2023-07-23T19:00:00Z",
+    "local": "Santos",
+    "visita": "Botafogo",
+    "gl": 2,
+    "gv": 2
+   }
+  ]
+ },
+ "555119": {
+  "obtenido": "2026-12-02T08:35:18.428798+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-07-16T22:30:00Z",
+    "local": "Vitória",
+    "visita": "Vasco da Gama",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-10-05T19:00:00Z",
+    "local": "Vasco da Gama",
+    "visita": "Vitória",
+    "gl": 4,
+    "gv": 3
+   },
+   {
+    "fecha": "2025-05-10T21:30:00Z",
+    "local": "Vitória",
+    "visita": "Vasco da Gama",
+    "gl": 2,
+    "gv": 1
+   }
+  ]
+ },
+ "560662": {
+  "obtenido": "2026-12-02T08:35:18.428798+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-03-01T14:00:00Z",
+    "local": "Fulham",
+    "visita": "Tottenham",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-11-29T20:00:00Z",
+    "local": "Tottenham",
+    "visita": "Fulham",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-03-16T13:30:00Z",
+    "local": "Fulham",
+    "visita": "Tottenham",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-12-01T13:30:00Z",
+    "local": "Tottenham",
+    "visita": "Fulham",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-03-16T17:30:00Z",
+    "local": "Fulham",
+    "visita": "Tottenham",
+    "gl": 3,
+    "gv": 0
    }
   ]
  }
