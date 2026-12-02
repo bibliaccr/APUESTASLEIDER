@@ -2450,5 +2450,182 @@
     "gv": 0
    }
   ]
+ },
+ "558812": {
+  "obtenido": "2026-12-02T17:59:54.519658+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-04-04T16:45:00Z",
+    "local": "Telstar",
+    "visita": "Groningen",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-09-20T16:45:00Z",
+    "local": "Groningen",
+    "visita": "Telstar",
+    "gl": 2,
+    "gv": 0
+   }
+  ]
+ },
+ "565882": {
+  "obtenido": "2026-12-02T17:59:54.519658+00:00",
+  "h2h": [
+   {
+    "fecha": "2020-02-21T19:30:00Z",
+    "local": "Bayern",
+    "visita": "SC Paderborn",
+    "gl": 3,
+    "gv": 2
+   }
+  ]
+ },
+ "558502": {
+  "obtenido": "2026-12-02T17:59:54.519658+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-04-25T16:00:00Z",
+    "local": "Bologna",
+    "visita": "Roma",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-08-23T18:45:00Z",
+    "local": "Roma",
+    "visita": "Bologna",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-01-12T17:00:00Z",
+    "local": "Bologna",
+    "visita": "Roma",
+    "gl": 2,
+    "gv": 2
+   }
+  ]
+ },
+ "559609": {
+  "obtenido": "2026-12-02T17:59:54.519658+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-04-03T18:45:00Z",
+    "local": "PSG",
+    "visita": "Toulouse",
+    "gl": 3,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-08-30T19:05:00Z",
+    "local": "Toulouse",
+    "visita": "PSG",
+    "gl": 3,
+    "gv": 6
+   },
+   {
+    "fecha": "2025-02-15T20:05:00Z",
+    "local": "Toulouse",
+    "visita": "PSG",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-11-22T20:00:00Z",
+    "local": "PSG",
+    "visita": "Toulouse",
+    "gl": 3,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-05-12T19:00:00Z",
+    "local": "PSG",
+    "visita": "Toulouse",
+    "gl": 1,
+    "gv": 3
+   }
+  ]
+ },
+ "564770": {
+  "obtenido": "2026-12-02T17:59:54.519658+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-01-30T20:00:00Z",
+    "local": "Espanyol",
+    "visita": "Alavés",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-11-02T15:15:00Z",
+    "local": "Alavés",
+    "visita": "Espanyol",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-02-22T13:00:00Z",
+    "local": "Alavés",
+    "visita": "Espanyol",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-09-14T14:15:00Z",
+    "local": "Espanyol",
+    "visita": "Alavés",
+    "gl": 3,
+    "gv": 2
+   },
+   {
+    "fecha": "2022-05-11T17:00:00Z",
+    "local": "Alavés",
+    "visita": "Espanyol",
+    "gl": 2,
+    "gv": 1
+   }
+  ]
+ },
+ "561979": {
+  "obtenido": "2026-12-02T17:59:54.519658+00:00",
+  "h2h": [
+   {
+    "fecha": "2024-01-21T14:00:00Z",
+    "local": "Sheffield Utd",
+    "visita": "West Ham",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2023-09-30T14:00:00Z",
+    "local": "West Ham",
+    "visita": "Sheffield Utd",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2021-02-15T18:00:00Z",
+    "local": "West Ham",
+    "visita": "Sheffield Utd",
+    "gl": 3,
+    "gv": 0
+   },
+   {
+    "fecha": "2020-11-22T14:00:00Z",
+    "local": "Sheffield Utd",
+    "visita": "West Ham",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2020-01-10T20:00:00Z",
+    "local": "Sheffield Utd",
+    "visita": "West Ham",
+    "gl": 1,
+    "gv": 0
+   }
+  ]
  }
 }
