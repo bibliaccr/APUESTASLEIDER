@@ -1,130 +1,6 @@
 {
  "partidos": [
   {
-   "id": 561924,
-   "fecha": "2026-11-03T19:45:00Z",
-   "liga": "Championship",
-   "local": "Watford",
-   "visitante": "Lincoln City",
-   "picks": [
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 74,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 68,
-     "texto": "Watford gana o empata",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-0"
-  },
-  {
-   "id": 561928,
-   "fecha": "2026-11-03T19:45:00Z",
-   "liga": "Championship",
-   "local": "Charlton",
-   "visitante": "Bolton",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 76,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 70,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "0-1"
-  },
-  {
-   "id": 561918,
-   "fecha": "2026-11-03T19:45:00Z",
-   "liga": "Championship",
-   "local": "Portsmouth",
-   "visitante": "Swansea",
-   "picks": [
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 81,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 65,
-     "texto": "Portsmouth gana o empata",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 66,
-     "texto": "Más de 1.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "3-1"
-  },
-  {
-   "id": 561919,
-   "fecha": "2026-11-03T19:45:00Z",
-   "liga": "Championship",
-   "local": "Preston NE",
-   "visitante": "Sheffield Utd",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 77,
-     "texto": "Sheffield Utd gana o empata",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 77,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 70,
-     "texto": "Más de 1.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-3"
-  },
-  {
    "id": 561923,
    "fecha": "2026-11-03T20:00:00Z",
    "liga": "Championship",
@@ -13617,17 +13493,120 @@
     }
    ],
    "estado": "pendiente"
+  },
+  {
+   "id": 558506,
+   "fecha": "2026-12-07T17:30:00Z",
+   "liga": "Serie A",
+   "local": "Venezia FC",
+   "visitante": "Sassuolo",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 76,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 70,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 558503,
+   "fecha": "2026-12-07T19:45:00Z",
+   "liga": "Serie A",
+   "local": "Fiorentina",
+   "visitante": "Cagliari",
+   "picks": [
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 74,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 68,
+     "texto": "Fiorentina gana o empata",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 564769,
+   "fecha": "2026-12-07T20:00:00Z",
+   "liga": "LaLiga",
+   "local": "Sevilla FC",
+   "visitante": "Málaga",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 82,
+     "texto": "Sevilla FC gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 81,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 567367,
+   "fecha": "2026-12-07T20:15:00Z",
+   "liga": "Primeira Liga",
+   "local": "Alverca",
+   "visitante": "Moreirense",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 76,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 71,
+     "texto": "Alverca gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 71,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
   }
  ],
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 430,
-    "aciertos": 304
+    "total": 424,
+    "aciertos": 298
    },
    "confiada": {
-    "total": 382,
-    "aciertos": 297
+    "total": 378,
+    "aciertos": 296
    },
    "super": {
     "total": 145,
@@ -13635,17 +13614,17 @@
    }
   },
   "por_mercado": {
-   "menos35": {
-    "total": 161,
-    "aciertos": 117
+   "mas15": {
+    "total": 288,
+    "aciertos": 223
    },
    "doble": {
-    "total": 283,
-    "aciertos": 229
+    "total": 280,
+    "aciertos": 226
    },
-   "mas15": {
-    "total": 291,
-    "aciertos": 225
+   "menos35": {
+    "total": 157,
+    "aciertos": 115
    },
    "mas25": {
     "total": 93,
