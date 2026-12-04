@@ -11139,24 +11139,28 @@
      "lado": "home",
      "prob": 79,
      "texto": "Tottenham gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "menos25",
      "lado": null,
      "prob": 67,
      "texto": "Menos de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 85,
      "texto": "Menos de 3.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-1"
   },
   {
    "id": 558812,
@@ -13225,7 +13229,7 @@
     {
      "mercado": "menos25",
      "lado": null,
-     "prob": 69,
+     "prob": 70,
      "texto": "Menos de 2.5 goles",
      "nivel": "media"
     },
@@ -13601,16 +13605,16 @@
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 424,
-    "aciertos": 298
+    "total": 425,
+    "aciertos": 299
    },
    "confiada": {
-    "total": 378,
-    "aciertos": 296
+    "total": 379,
+    "aciertos": 297
    },
    "super": {
-    "total": 145,
-    "aciertos": 112
+    "total": 146,
+    "aciertos": 113
    }
   },
   "por_mercado": {
@@ -13619,12 +13623,12 @@
     "aciertos": 223
    },
    "doble": {
-    "total": 280,
-    "aciertos": 226
+    "total": 281,
+    "aciertos": 227
    },
    "menos35": {
-    "total": 157,
-    "aciertos": 115
+    "total": 158,
+    "aciertos": 116
    },
    "mas25": {
     "total": 93,
@@ -13639,8 +13643,8 @@
     "aciertos": 34
    },
    "menos25": {
-    "total": 8,
-    "aciertos": 4
+    "total": 9,
+    "aciertos": 5
    },
    "btts_no": {
     "total": 4,
