@@ -1,60 +1,6 @@
 {
  "partidos": [
   {
-   "id": 561923,
-   "fecha": "2026-11-03T20:00:00Z",
-   "liga": "Championship",
-   "local": "West Brom",
-   "visitante": "Southampton",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 74,
-     "texto": "Más de 1.5 goles",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 66,
-     "texto": "Southampton gana o empata",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-1"
-  },
-  {
-   "id": 561917,
-   "fecha": "2026-11-03T20:00:00Z",
-   "liga": "Championship",
-   "local": "Birmingham",
-   "visitante": "Millwall",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 82,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 80,
-     "texto": "Birmingham gana o empata",
-     "nivel": "confiada",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "3-0"
-  },
-  {
    "id": 555073,
    "fecha": "2026-11-03T22:30:00Z",
    "liga": "Brasileirão Serie A",
@@ -13600,17 +13546,86 @@
     }
    ],
    "estado": "pendiente"
+  },
+  {
+   "id": 575413,
+   "fecha": "2026-12-08T17:45:00Z",
+   "liga": "Champions League",
+   "local": "Villarreal",
+   "visitante": "Sabah FK",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 73,
+     "texto": "Villarreal gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 73,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "btts_si",
+     "lado": null,
+     "prob": 68,
+     "texto": "Ambos equipos marcan",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 87,
+     "texto": "Más de 1.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 575414,
+   "fecha": "2026-12-08T17:45:00Z",
+   "liga": "Champions League",
+   "local": "Viking",
+   "visitante": "Feyenoord",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 75,
+     "texto": "Viking gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 66,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 83,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    }
+   ],
+   "estado": "pendiente"
   }
  ],
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 425,
-    "aciertos": 299
+    "total": 423,
+    "aciertos": 297
    },
    "confiada": {
-    "total": 379,
-    "aciertos": 297
+    "total": 377,
+    "aciertos": 295
    },
    "super": {
     "total": 146,
@@ -13619,12 +13634,12 @@
   },
   "por_mercado": {
    "mas15": {
-    "total": 288,
-    "aciertos": 223
+    "total": 286,
+    "aciertos": 221
    },
    "doble": {
-    "total": 281,
-    "aciertos": 227
+    "total": 279,
+    "aciertos": 225
    },
    "menos35": {
     "total": 158,
