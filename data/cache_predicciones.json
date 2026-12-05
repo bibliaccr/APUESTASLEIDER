@@ -1,187 +1,4 @@
 {
- "558826": {
-  "obtenido": "2026-11-27T19:51:06.383068+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-10T14:45:00Z",
-    "local": "Go Ahead",
-    "visita": "PSV",
-    "gl": 1,
-    "gv": 4
-   },
-   {
-    "fecha": "2025-10-18T16:45:00Z",
-    "local": "PSV",
-    "visita": "Go Ahead",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-03-01T17:45:00Z",
-    "local": "Go Ahead",
-    "visita": "PSV",
-    "gl": 3,
-    "gv": 2
-   }
-  ]
- },
- "558518": {
-  "obtenido": "2026-11-27T19:51:06.383068+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-02-28T19:45:00Z",
-    "local": "Inter",
-    "visita": "Genoa",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-12-14T17:00:00Z",
-    "local": "Genoa",
-    "visita": "Inter",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-02-22T19:45:00Z",
-    "local": "Inter",
-    "visita": "Genoa",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-08-17T16:30:00Z",
-    "local": "Genoa",
-    "visita": "Inter",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "fecha": "2024-03-04T19:45:00Z",
-    "local": "Inter",
-    "visita": "Genoa",
-    "gl": 2,
-    "gv": 1
-   }
-  ]
- },
- "559617": {
-  "obtenido": "2026-11-27T19:51:06.383068+00:00",
-  "h2h": []
- },
- "559620": {
-  "obtenido": "2026-11-27T19:51:06.383068+00:00",
-  "h2h": [
-   {
-    "fecha": "2023-04-30T13:00:00Z",
-    "local": "Troyes",
-    "visita": "Nice",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2022-10-09T13:00:00Z",
-    "local": "Nice",
-    "visita": "Troyes",
-    "gl": 3,
-    "gv": 2
-   },
-   {
-    "fecha": "2022-04-24T13:00:00Z",
-    "local": "Nice",
-    "visita": "Troyes",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2021-10-17T11:00:00Z",
-    "local": "Troyes",
-    "visita": "Nice",
-    "gl": 1,
-    "gv": 0
-   }
-  ]
- },
- "559614": {
-  "obtenido": "2026-11-27T19:51:06.383068+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-02T15:00:00Z",
-    "local": "PSG",
-    "visita": "Lorient",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-10-29T18:00:00Z",
-    "local": "Lorient",
-    "visita": "PSG",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-04-24T17:00:00Z",
-    "local": "Lorient",
-    "visita": "PSG",
-    "gl": 1,
-    "gv": 4
-   },
-   {
-    "fecha": "2023-08-12T19:00:00Z",
-    "local": "PSG",
-    "visita": "Lorient",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "fecha": "2023-04-30T15:05:00Z",
-    "local": "PSG",
-    "visita": "Lorient",
-    "gl": 1,
-    "gv": 3
-   }
-  ]
- },
- "564762": {
-  "obtenido": "2026-11-27T19:51:06.383068+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-04-21T19:30:00Z",
-    "local": "Real Madrid",
-    "visita": "Alavés",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-12-14T20:00:00Z",
-    "local": "Alavés",
-    "visita": "Real Madrid",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-04-13T14:15:00Z",
-    "local": "Alavés",
-    "visita": "Real Madrid",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-09-24T19:00:00Z",
-    "local": "Real Madrid",
-    "visita": "Alavés",
-    "gl": 3,
-    "gv": 2
-   },
-   {
-    "fecha": "2024-05-14T19:30:00Z",
-    "local": "Real Madrid",
-    "visita": "Alavés",
-    "gl": 5,
-    "gv": 0
-   }
-  ]
- },
  "558819": {
   "obtenido": "2026-11-28T04:32:41.208164+00:00",
   "h2h": [
@@ -2671,6 +2488,225 @@
     "visita": "Frosinone",
     "gl": 2,
     "gv": 0
+   }
+  ]
+ },
+ "560680": {
+  "obtenido": "2026-12-05T04:04:18.717774+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-03-01T14:00:00Z",
+    "local": "Brighton Hove",
+    "visita": "Nottingham",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-11-30T14:05:00Z",
+    "local": "Nottingham",
+    "visita": "Brighton Hove",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-02-01T12:30:00Z",
+    "local": "Nottingham",
+    "visita": "Brighton Hove",
+    "gl": 7,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-09-22T13:00:00Z",
+    "local": "Brighton Hove",
+    "visita": "Nottingham",
+    "gl": 2,
+    "gv": 2
+   }
+  ]
+ },
+ "567368": {
+  "obtenido": "2026-12-05T04:04:18.717774+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-05-16T14:30:00Z",
+    "local": "Porto",
+    "visita": "Santa Clara",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2026-01-04T18:00:00Z",
+    "local": "Santa Clara",
+    "visita": "Porto",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-01-26T18:00:00Z",
+    "local": "Porto",
+    "visita": "Santa Clara",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-08-16T16:00:00Z",
+    "local": "Santa Clara",
+    "visita": "Porto",
+    "gl": 0,
+    "gv": 2
+   }
+  ]
+ },
+ "558814": {
+  "obtenido": "2026-12-05T04:04:18.717774+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-03-07T19:00:00Z",
+    "local": "PSV",
+    "visita": "AZ",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-11-09T15:45:00Z",
+    "local": "AZ",
+    "visita": "PSV",
+    "gl": 1,
+    "gv": 5
+   },
+   {
+    "fecha": "2025-01-11T20:00:00Z",
+    "local": "PSV",
+    "visita": "AZ",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-10-19T16:45:00Z",
+    "local": "AZ",
+    "visita": "PSV",
+    "gl": 1,
+    "gv": 2
+   }
+  ]
+ },
+ "558508": {
+  "obtenido": "2026-12-05T04:04:18.717774+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-03-14T17:00:00Z",
+    "local": "Napoli",
+    "visita": "Lecce",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-10-28T17:30:00Z",
+    "local": "Lecce",
+    "visita": "Napoli",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-05-03T16:00:00Z",
+    "local": "Lecce",
+    "visita": "Napoli",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-10-26T13:00:00Z",
+    "local": "Napoli",
+    "visita": "Lecce",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-05-26T16:00:00Z",
+    "local": "Napoli",
+    "visita": "Lecce",
+    "gl": 0,
+    "gv": 0
+   }
+  ]
+ },
+ "559604": {
+  "obtenido": "2026-12-05T04:04:18.717774+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-28T18:00:00Z",
+    "local": "Monaco",
+    "visita": "Angers SCO",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-10-18T17:00:00Z",
+    "local": "Angers SCO",
+    "visita": "Monaco",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-03-15T18:00:00Z",
+    "local": "Angers SCO",
+    "visita": "Monaco",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-11-01T18:00:00Z",
+    "local": "Monaco",
+    "visita": "Angers SCO",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2023-05-07T11:00:00Z",
+    "local": "Angers SCO",
+    "visita": "Monaco",
+    "gl": 1,
+    "gv": 2
+   }
+  ]
+ },
+ "559610": {
+  "obtenido": "2026-12-05T04:04:18.717774+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-04-26T13:00:00Z",
+    "local": "Lorient",
+    "visita": "Strasbourg",
+    "gl": 2,
+    "gv": 3
+   },
+   {
+    "fecha": "2025-12-14T16:15:00Z",
+    "local": "Strasbourg",
+    "visita": "Lorient",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-02-18T12:00:00Z",
+    "local": "Strasbourg",
+    "visita": "Lorient",
+    "gl": 1,
+    "gv": 3
+   },
+   {
+    "fecha": "2023-12-17T14:00:00Z",
+    "local": "Lorient",
+    "visita": "Strasbourg",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2023-06-03T19:00:00Z",
+    "local": "Lorient",
+    "visita": "Strasbourg",
+    "gl": 2,
+    "gv": 1
    }
   ]
  }
