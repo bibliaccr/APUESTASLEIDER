@@ -1,216 +1,4 @@
 {
- "558511": {
-  "obtenido": "2026-11-29T19:03:58.541650+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-02-21T14:00:00Z",
-    "local": "Juventus",
-    "visita": "Como 1907",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-10-19T10:30:00Z",
-    "local": "Como 1907",
-    "visita": "Juventus",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-02-07T19:45:00Z",
-    "local": "Como 1907",
-    "visita": "Juventus",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2024-08-19T18:45:00Z",
-    "local": "Juventus",
-    "visita": "Como 1907",
-    "gl": 3,
-    "gv": 0
-   }
-  ]
- },
- "559615": {
-  "obtenido": "2026-11-29T19:03:58.541650+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-03-22T14:00:00Z",
-    "local": "Olympique Lyon",
-    "visita": "Monaco",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2026-01-03T16:00:00Z",
-    "local": "Monaco",
-    "visita": "Olympique Lyon",
-    "gl": 1,
-    "gv": 3
-   },
-   {
-    "fecha": "2025-05-10T19:00:00Z",
-    "local": "Monaco",
-    "visita": "Olympique Lyon",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-08-24T15:00:00Z",
-    "local": "Olympique Lyon",
-    "visita": "Monaco",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "fecha": "2024-04-28T17:00:00Z",
-    "local": "Olympique Lyon",
-    "visita": "Monaco",
-    "gl": 3,
-    "gv": 2
-   }
-  ]
- },
- "567358": {
-  "obtenido": "2026-11-29T19:03:58.541650+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-02-09T20:45:00Z",
-    "local": "Porto",
-    "visita": "Sporting CP",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-08-30T19:30:00Z",
-    "local": "Sporting CP",
-    "visita": "Porto",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-02-07T20:15:00Z",
-    "local": "Porto",
-    "visita": "Sporting CP",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-08-31T19:30:00Z",
-    "local": "Sporting CP",
-    "visita": "Porto",
-    "gl": 2,
-    "gv": 0
-   }
-  ]
- },
- "555103": {
-  "obtenido": "2026-11-29T19:03:58.541650+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-30T20:30:00Z",
-    "local": "Grêmio",
-    "visita": "Corinthians",
-    "gl": 1,
-    "gv": 3
-   },
-   {
-    "fecha": "2025-11-02T19:00:00Z",
-    "local": "Corinthians",
-    "visita": "Grêmio",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-06-12T23:00:00Z",
-    "local": "Grêmio",
-    "visita": "Corinthians",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-12-08T19:00:00Z",
-    "local": "Grêmio",
-    "visita": "Corinthians",
-    "gl": 0,
-    "gv": 3
-   }
-  ]
- },
- "555106": {
-  "obtenido": "2026-11-29T19:03:58.541650+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-31T14:00:00Z",
-    "local": "Bragantino",
-    "visita": "Internacional",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-12-07T19:00:00Z",
-    "local": "Internacional",
-    "visita": "Bragantino",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-08-09T21:30:00Z",
-    "local": "Bragantino",
-    "visita": "Internacional",
-    "gl": 1,
-    "gv": 3
-   },
-   {
-    "fecha": "2024-11-24T19:00:00Z",
-    "local": "Internacional",
-    "visita": "Bragantino",
-    "gl": 4,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-09-25T22:00:00Z",
-    "local": "Bragantino",
-    "visita": "Internacional",
-    "gl": 2,
-    "gv": 2
-   }
-  ]
- },
- "555100": {
-  "obtenido": "2026-11-29T19:03:58.541650+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-31T19:00:00Z",
-    "local": "Vasco da Gama",
-    "visita": "Mineiro",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-12-07T19:00:00Z",
-    "local": "Mineiro",
-    "visita": "Vasco da Gama",
-    "gl": 5,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-08-10T19:00:00Z",
-    "local": "Vasco da Gama",
-    "visita": "Mineiro",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-12-04T22:00:00Z",
-    "local": "Vasco da Gama",
-    "visita": "Mineiro",
-    "gl": 2,
-    "gv": 0
-   }
-  ]
- },
  "558510": {
   "obtenido": "2026-11-30T03:56:46.141655+00:00",
   "h2h": [
@@ -2505,5 +2293,124 @@
     "gv": 0
    }
   ]
+ },
+ "558505": {
+  "obtenido": "2026-12-06T19:07:11.852958+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-22T17:00:00Z",
+    "local": "Milan",
+    "visita": "Parma",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-11-08T19:45:00Z",
+    "local": "Parma",
+    "visita": "Milan",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-01-26T11:30:00Z",
+    "local": "Milan",
+    "visita": "Parma",
+    "gl": 3,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-08-24T16:30:00Z",
+    "local": "Parma",
+    "visita": "Milan",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2021-04-10T16:00:00Z",
+    "local": "Parma",
+    "visita": "Milan",
+    "gl": 1,
+    "gv": 3
+   }
+  ]
+ },
+ "564771": {
+  "obtenido": "2026-12-06T19:07:11.852958+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-08T17:30:00Z",
+    "local": "Atleti",
+    "visita": "Real Betis",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-10-27T20:00:00Z",
+    "local": "Real Betis",
+    "visita": "Atleti",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-05-18T17:00:00Z",
+    "local": "Atleti",
+    "visita": "Real Betis",
+    "gl": 4,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-10-27T17:30:00Z",
+    "local": "Real Betis",
+    "visita": "Atleti",
+    "gl": 1,
+    "gv": 0
+   }
+  ]
+ },
+ "558506": {
+  "obtenido": "2026-12-06T19:07:11.852958+00:00",
+  "h2h": [
+   {
+    "fecha": "2022-03-06T14:00:00Z",
+    "local": "Venezia FC",
+    "visita": "Sassuolo",
+    "gl": 1,
+    "gv": 4
+   },
+   {
+    "fecha": "2021-10-23T16:00:00Z",
+    "local": "Sassuolo",
+    "visita": "Venezia FC",
+    "gl": 3,
+    "gv": 1
+   }
+  ]
+ },
+ "564769": {
+  "obtenido": "2026-12-06T19:07:11.852958+00:00",
+  "h2h": []
+ },
+ "567367": {
+  "obtenido": "2026-12-06T19:07:11.852958+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-01-17T18:00:00Z",
+    "local": "Alverca",
+    "visita": "Moreirense",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-08-10T19:30:00Z",
+    "local": "Moreirense",
+    "visita": "Alverca",
+    "gl": 2,
+    "gv": 1
+   }
+  ]
+ },
+ "575414": {
+  "obtenido": "2026-12-06T19:07:11.852958+00:00",
+  "h2h": []
  }
 }
