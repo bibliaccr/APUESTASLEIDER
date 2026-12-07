@@ -1,209 +1,4 @@
 {
- "558510": {
-  "obtenido": "2026-11-30T03:56:46.141655+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-24T18:45:00Z",
-    "local": "Milan",
-    "visita": "Cagliari",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2026-01-02T19:45:00Z",
-    "local": "Cagliari",
-    "visita": "Milan",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-01-11T19:45:00Z",
-    "local": "Milan",
-    "visita": "Cagliari",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-11-09T17:00:00Z",
-    "local": "Cagliari",
-    "visita": "Milan",
-    "gl": 3,
-    "gv": 3
-   },
-   {
-    "fecha": "2024-05-11T18:45:00Z",
-    "local": "Milan",
-    "visita": "Cagliari",
-    "gl": 5,
-    "gv": 1
-   }
-  ]
- },
- "564763": {
-  "obtenido": "2026-11-30T03:56:46.141655+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-03-21T15:15:00Z",
-    "local": "Espanyol",
-    "visita": "Getafe",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-12-13T20:00:00Z",
-    "local": "Getafe",
-    "visita": "Espanyol",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-04-18T19:00:00Z",
-    "local": "Espanyol",
-    "visita": "Getafe",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-12-09T20:00:00Z",
-    "local": "Getafe",
-    "visita": "Espanyol",
-    "gl": 1,
-    "gv": 0
-   }
-  ]
- },
- "567359": {
-  "obtenido": "2026-11-30T03:56:46.141655+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-04-23T18:00:00Z",
-    "local": "Casa Pia",
-    "visita": "Braga",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-10-26T20:30:00Z",
-    "local": "Braga",
-    "visita": "Casa Pia",
-    "gl": 4,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-05-10T19:30:00Z",
-    "local": "Casa Pia",
-    "visita": "Braga",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-12-29T18:00:00Z",
-    "local": "Braga",
-    "visita": "Casa Pia",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2024-05-05T17:00:00Z",
-    "local": "Braga",
-    "visita": "Casa Pia",
-    "gl": 4,
-    "gv": 3
-   }
-  ]
- },
- "567360": {
-  "obtenido": "2026-11-30T03:56:46.141655+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-02T17:00:00Z",
-    "local": "Famalicão",
-    "visita": "SL Benfica",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-12-22T20:45:00Z",
-    "local": "SL Benfica",
-    "visita": "Famalicão",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-01-17T20:15:00Z",
-    "local": "SL Benfica",
-    "visita": "Famalicão",
-    "gl": 4,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-08-11T17:00:00Z",
-    "local": "Famalicão",
-    "visita": "SL Benfica",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-05-05T19:30:00Z",
-    "local": "Famalicão",
-    "visita": "SL Benfica",
-    "gl": 2,
-    "gv": 0
-   }
-  ]
- },
- "564855": {
-  "obtenido": "2026-11-30T03:56:46.141655+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-08-26T19:00:00Z",
-    "local": "Real Madrid",
-    "visita": "Real Sociedad",
-    "gl": 4,
-    "gv": 1
-   },
-   {
-    "fecha": "2026-02-14T20:00:00Z",
-    "local": "Real Madrid",
-    "visita": "Real Sociedad",
-    "gl": 4,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-09-13T14:15:00Z",
-    "local": "Real Sociedad",
-    "visita": "Real Madrid",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-05-24T14:15:00Z",
-    "local": "Real Madrid",
-    "visita": "Real Sociedad",
-    "gl": 2,
-    "gv": 0
-   }
-  ]
- },
- "560663": {
-  "obtenido": "2026-11-30T03:56:46.141655+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-02-11T20:15:00Z",
-    "local": "Sunderland",
-    "visita": "Liverpool",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-12-03T20:15:00Z",
-    "local": "Liverpool",
-    "visita": "Sunderland",
-    "gl": 1,
-    "gv": 1
-   }
-  ]
- },
  "560664": {
   "obtenido": "2026-11-30T23:57:46.949634+00:00",
   "h2h": [
@@ -2411,6 +2206,117 @@
  },
  "575414": {
   "obtenido": "2026-12-06T19:07:11.852958+00:00",
+  "h2h": []
+ },
+ "561990": {
+  "obtenido": "2026-12-07T03:59:56.424637+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-07T12:31:00Z",
+    "local": "Norwich",
+    "visita": "Blackburn",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-08-30T14:00:00Z",
+    "local": "Blackburn",
+    "visita": "Norwich",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-03-01T12:30:00Z",
+    "local": "Blackburn",
+    "visita": "Norwich",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-08-17T14:00:00Z",
+    "local": "Norwich",
+    "visita": "Blackburn",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-02-24T15:00:00Z",
+    "local": "Blackburn",
+    "visita": "Norwich",
+    "gl": 1,
+    "gv": 1
+   }
+  ]
+ },
+ "561992": {
+  "obtenido": "2026-12-07T03:59:56.424637+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-28T15:00:00Z",
+    "local": "Charlton",
+    "visita": "Wrexham",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-11-08T15:00:00Z",
+    "local": "Wrexham",
+    "visita": "Charlton",
+    "gl": 1,
+    "gv": 0
+   }
+  ]
+ },
+ "561993": {
+  "obtenido": "2026-12-07T03:59:56.424637+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-01-31T15:00:00Z",
+    "local": "Millwall",
+    "visita": "Sheffield Utd",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-08-23T14:00:00Z",
+    "local": "Sheffield Utd",
+    "visita": "Millwall",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-04-08T18:45:00Z",
+    "local": "Sheffield Utd",
+    "visita": "Millwall",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-12-11T19:45:00Z",
+    "local": "Millwall",
+    "visita": "Sheffield Utd",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2023-02-18T12:30:00Z",
+    "local": "Millwall",
+    "visita": "Sheffield Utd",
+    "gl": 3,
+    "gv": 2
+   }
+  ]
+ },
+ "561994": {
+  "obtenido": "2026-12-07T03:59:56.424637+00:00",
+  "h2h": []
+ },
+ "561995": {
+  "obtenido": "2026-12-07T03:59:56.424637+00:00",
+  "h2h": []
+ },
+ "575415": {
+  "obtenido": "2026-12-07T03:59:56.424637+00:00",
   "h2h": []
  }
 }
