@@ -1,209 +1,4 @@
 {
- "564857": {
-  "obtenido": "2026-12-01T11:30:54.997002+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-11-08T20:00:00Z",
-    "local": "Atleti",
-    "visita": "Barça",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2026-04-14T19:00:00Z",
-    "local": "Atleti",
-    "visita": "Barça",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2026-04-08T19:00:00Z",
-    "local": "Barça",
-    "visita": "Atleti",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "fecha": "2026-04-04T19:00:00Z",
-    "local": "Atleti",
-    "visita": "Barça",
-    "gl": 1,
-    "gv": 2
-   }
-  ]
- },
- "555110": {
-  "obtenido": "2026-12-01T11:30:54.997002+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-07-23T00:30:00Z",
-    "local": "São Paulo",
-    "visita": "Paranaense",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2024-11-10T00:00:00Z",
-    "local": "São Paulo",
-    "visita": "Paranaense",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-07-04T00:30:00Z",
-    "local": "Paranaense",
-    "visita": "São Paulo",
-    "gl": 1,
-    "gv": 2
-   }
-  ]
- },
- "555111": {
-  "obtenido": "2026-12-01T11:30:54.997002+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-07-21T22:30:00Z",
-    "local": "Mineiro",
-    "visita": "Bahia",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-11-05T23:00:00Z",
-    "local": "Mineiro",
-    "visita": "Bahia",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-07-13T00:00:00Z",
-    "local": "Bahia",
-    "visita": "Mineiro",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-09-15T21:30:00Z",
-    "local": "Bahia",
-    "visita": "Mineiro",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-06-02T19:00:00Z",
-    "local": "Mineiro",
-    "visita": "Bahia",
-    "gl": 1,
-    "gv": 1
-   }
-  ]
- },
- "555112": {
-  "obtenido": "2026-12-01T11:30:54.997002+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-07-17T23:00:00Z",
-    "local": "Fluminense",
-    "visita": "Bragantino",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-08-23T19:00:00Z",
-    "local": "Bragantino",
-    "visita": "Fluminense",
-    "gl": 4,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-04-06T19:00:00Z",
-    "local": "Fluminense",
-    "visita": "Bragantino",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-07-28T14:00:00Z",
-    "local": "Bragantino",
-    "visita": "Fluminense",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-04-14T00:00:00Z",
-    "local": "Fluminense",
-    "visita": "Bragantino",
-    "gl": 2,
-    "gv": 2
-   }
-  ]
- },
- "555113": {
-  "obtenido": "2026-12-01T11:30:54.997002+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-07-23T00:30:00Z",
-    "local": "Internacional",
-    "visita": "Cruzeiro",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-08-23T21:30:00Z",
-    "local": "Cruzeiro",
-    "visita": "Internacional",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-04-06T21:30:00Z",
-    "local": "Internacional",
-    "visita": "Cruzeiro",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-08-28T22:30:00Z",
-    "local": "Cruzeiro",
-    "visita": "Internacional",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-08-25T22:00:00Z",
-    "local": "Internacional",
-    "visita": "Cruzeiro",
-    "gl": 1,
-    "gv": 0
-   }
-  ]
- },
- "555114": {
-  "obtenido": "2026-12-01T11:30:54.997002+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-07-23T00:30:00Z",
-    "local": "Chapecoense",
-    "visita": "Flamengo",
-    "gl": 0,
-    "gv": 4
-   },
-   {
-    "fecha": "2021-11-08T23:00:00Z",
-    "local": "Chapecoense",
-    "visita": "Flamengo",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "fecha": "2021-07-11T21:15:00Z",
-    "local": "Flamengo",
-    "visita": "Chapecoense",
-    "gl": 2,
-    "gv": 1
-   }
-  ]
- },
  "555115": {
   "obtenido": "2026-12-02T08:35:18.428798+00:00",
   "h2h": [
@@ -2286,5 +2081,152 @@
  "565888": {
   "obtenido": "2026-12-08T08:01:20.813785+00:00",
   "h2h": []
+ },
+ "558491": {
+  "obtenido": "2026-12-08T22:15:58.199164+00:00",
+  "h2h": [
+   {
+    "fecha": "2024-05-26T18:45:00Z",
+    "local": "Frosinone",
+    "visita": "Udinese",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2023-09-02T16:30:00Z",
+    "local": "Udinese",
+    "visita": "Frosinone",
+    "gl": 0,
+    "gv": 0
+   }
+  ]
+ },
+ "559602": {
+  "obtenido": "2026-12-08T22:15:58.199164+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-01T16:15:00Z",
+    "local": "Toulouse",
+    "visita": "Auxerre",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-09-21T15:15:00Z",
+    "local": "Auxerre",
+    "visita": "Toulouse",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-02-09T16:15:00Z",
+    "local": "Auxerre",
+    "visita": "Toulouse",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-12-01T16:00:00Z",
+    "local": "Toulouse",
+    "visita": "Auxerre",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2023-05-27T19:00:00Z",
+    "local": "Toulouse",
+    "visita": "Auxerre",
+    "gl": 1,
+    "gv": 1
+   }
+  ]
+ },
+ "564783": {
+  "obtenido": "2026-12-08T22:15:58.199164+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-01-19T20:00:00Z",
+    "local": "Elche",
+    "visita": "Sevilla FC",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-09-12T19:00:00Z",
+    "local": "Sevilla FC",
+    "visita": "Elche",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2023-05-24T17:30:00Z",
+    "local": "Elche",
+    "visita": "Sevilla FC",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2023-01-28T17:30:00Z",
+    "local": "Sevilla FC",
+    "visita": "Elche",
+    "gl": 3,
+    "gv": 0
+   },
+   {
+    "fecha": "2022-02-11T20:00:00Z",
+    "local": "Sevilla FC",
+    "visita": "Elche",
+    "gl": 2,
+    "gv": 0
+   }
+  ]
+ },
+ "562006": {
+  "obtenido": "2026-12-08T22:15:58.199164+00:00",
+  "h2h": []
+ },
+ "567375": {
+  "obtenido": "2026-12-08T22:15:58.199164+00:00",
+  "h2h": []
+ },
+ "562003": {
+  "obtenido": "2026-12-08T22:15:58.199164+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-01-24T12:30:00Z",
+    "local": "Middlesbrough",
+    "visita": "Preston NE",
+    "gl": 4,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-09-13T11:30:00Z",
+    "local": "Preston NE",
+    "visita": "Middlesbrough",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-01-25T15:00:00Z",
+    "local": "Preston NE",
+    "visita": "Middlesbrough",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-09-14T14:00:00Z",
+    "local": "Middlesbrough",
+    "visita": "Preston NE",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-02-14T19:45:00Z",
+    "local": "Preston NE",
+    "visita": "Middlesbrough",
+    "gl": 2,
+    "gv": 1
+   }
+  ]
  }
 }
