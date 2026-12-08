@@ -2203,5 +2203,88 @@
  "561999": {
   "obtenido": "2026-12-08T00:23:59.273584+00:00",
   "h2h": []
+ },
+ "562000": {
+  "obtenido": "2026-12-08T08:01:20.813785+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-01-30T20:00:00Z",
+    "local": "Bristol City",
+    "visita": "Derby County",
+    "gl": 0,
+    "gv": 5
+   },
+   {
+    "fecha": "2025-08-22T19:00:00Z",
+    "local": "Derby County",
+    "visita": "Bristol City",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-01-04T15:00:00Z",
+    "local": "Bristol City",
+    "visita": "Derby County",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-08-31T14:00:00Z",
+    "local": "Derby County",
+    "visita": "Bristol City",
+    "gl": 3,
+    "gv": 0
+   },
+   {
+    "fecha": "2022-04-23T14:00:00Z",
+    "local": "Derby County",
+    "visita": "Bristol City",
+    "gl": 1,
+    "gv": 3
+   }
+  ]
+ },
+ "575286": {
+  "obtenido": "2026-12-08T08:01:20.813785+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-01-28T20:00:00Z",
+    "local": "Dortmund",
+    "visita": "Inter",
+    "gl": 0,
+    "gv": 2
+   }
+  ]
+ },
+ "575295": {
+  "obtenido": "2026-12-08T08:01:20.813785+00:00",
+  "h2h": [
+   {
+    "fecha": "2021-11-24T20:00:00Z",
+    "local": "Liverpool",
+    "visita": "Porto",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2021-09-28T19:00:00Z",
+    "local": "Porto",
+    "visita": "Liverpool",
+    "gl": 1,
+    "gv": 5
+   }
+  ]
+ },
+ "575315": {
+  "obtenido": "2026-12-08T08:01:20.813785+00:00",
+  "h2h": []
+ },
+ "575322": {
+  "obtenido": "2026-12-08T08:01:20.813785+00:00",
+  "h2h": []
+ },
+ "565888": {
+  "obtenido": "2026-12-08T08:01:20.813785+00:00",
+  "h2h": []
  }
 }
