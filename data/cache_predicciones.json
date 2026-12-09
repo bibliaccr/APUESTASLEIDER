@@ -2228,5 +2228,167 @@
     "gv": 1
    }
   ]
+ },
+ "562004": {
+  "obtenido": "2026-12-09T07:28:42.657117+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-04-03T14:00:00Z",
+    "local": "QPR",
+    "visita": "Watford",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-08-16T14:00:00Z",
+    "local": "Watford",
+    "visita": "QPR",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-01-01T12:30:00Z",
+    "local": "QPR",
+    "visita": "Watford",
+    "gl": 3,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-11-30T12:30:00Z",
+    "local": "Watford",
+    "visita": "QPR",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-01-14T12:00:00Z",
+    "local": "QPR",
+    "visita": "Watford",
+    "gl": 1,
+    "gv": 2
+   }
+  ]
+ },
+ "562005": {
+  "obtenido": "2026-12-09T07:28:42.657117+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-07T15:01:00Z",
+    "local": "West Brom",
+    "visita": "Stoke",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-08-30T11:30:00Z",
+    "local": "Stoke",
+    "visita": "West Brom",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-01-18T15:00:00Z",
+    "local": "West Brom",
+    "visita": "Stoke",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-08-24T14:00:00Z",
+    "local": "Stoke",
+    "visita": "West Brom",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-04-06T14:00:00Z",
+    "local": "Stoke",
+    "visita": "West Brom",
+    "gl": 2,
+    "gv": 2
+   }
+  ]
+ },
+ "564782": {
+  "obtenido": "2026-12-09T07:28:42.657117+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-27T20:00:00Z",
+    "local": "Levante",
+    "visita": "Alavés",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-08-16T19:30:00Z",
+    "local": "Alavés",
+    "visita": "Levante",
+    "gl": 2,
+    "gv": 1
+   }
+  ]
+ },
+ "565884": {
+  "obtenido": "2026-12-09T07:28:42.657117+00:00",
+  "h2h": []
+ },
+ "565887": {
+  "obtenido": "2026-12-09T07:28:42.657117+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-03-14T14:30:00Z",
+    "local": "Dortmund",
+    "visita": "Augsburg",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-10-31T19:30:00Z",
+    "local": "Augsburg",
+    "visita": "Dortmund",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-03-08T14:30:00Z",
+    "local": "Dortmund",
+    "visita": "Augsburg",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-10-26T13:30:00Z",
+    "local": "Augsburg",
+    "visita": "Dortmund",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-05-04T13:30:00Z",
+    "local": "Dortmund",
+    "visita": "Augsburg",
+    "gl": 5,
+    "gv": 1
+   }
+  ]
+ },
+ "560686": {
+  "obtenido": "2026-12-09T07:28:42.657117+00:00",
+  "h2h": [
+   {
+    "fecha": "2025-04-26T14:00:00Z",
+    "local": "Newcastle",
+    "visita": "Ipswich Town",
+    "gl": 3,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-12-21T15:00:00Z",
+    "local": "Ipswich Town",
+    "visita": "Newcastle",
+    "gl": 0,
+    "gv": 4
+   }
+  ]
  }
 }
