@@ -1,365 +1,4 @@
 {
- "555115": {
-  "obtenido": "2026-12-02T08:35:18.428798+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-07-17T23:00:00Z",
-    "local": "Mirassol",
-    "visita": "Grêmio",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-09-13T19:00:00Z",
-    "local": "Grêmio",
-    "visita": "Mirassol",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-04-16T22:00:00Z",
-    "local": "Mirassol",
-    "visita": "Grêmio",
-    "gl": 4,
-    "gv": 1
-   }
-  ]
- },
- "555116": {
-  "obtenido": "2026-12-02T08:35:18.428798+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-07-22T22:30:00Z",
-    "local": "Coritiba",
-    "visita": "Palmeiras",
-    "gl": 1,
-    "gv": 3
-   },
-   {
-    "fecha": "2023-10-22T21:30:00Z",
-    "local": "Coritiba",
-    "visita": "Palmeiras",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "fecha": "2023-06-04T21:30:00Z",
-    "local": "Palmeiras",
-    "visita": "Coritiba",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "fecha": "2022-10-06T22:00:00Z",
-    "local": "Palmeiras",
-    "visita": "Coritiba",
-    "gl": 4,
-    "gv": 0
-   },
-   {
-    "fecha": "2022-06-12T21:00:00Z",
-    "local": "Coritiba",
-    "visita": "Palmeiras",
-    "gl": 0,
-    "gv": 2
-   }
-  ]
- },
- "555117": {
-  "obtenido": "2026-12-02T08:35:18.428798+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-07-23T22:30:00Z",
-    "local": "Corinthians",
-    "visita": "Clube do Remo",
-    "gl": 3,
-    "gv": 0
-   }
-  ]
- },
- "555118": {
-  "obtenido": "2026-12-02T08:35:18.428798+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-07-16T22:30:00Z",
-    "local": "Botafogo",
-    "visita": "Santos",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-10-26T19:00:00Z",
-    "local": "Botafogo",
-    "visita": "Santos",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-06-01T19:00:00Z",
-    "local": "Santos",
-    "visita": "Botafogo",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2023-11-26T19:00:00Z",
-    "local": "Botafogo",
-    "visita": "Santos",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2023-07-23T19:00:00Z",
-    "local": "Santos",
-    "visita": "Botafogo",
-    "gl": 2,
-    "gv": 2
-   }
-  ]
- },
- "555119": {
-  "obtenido": "2026-12-02T08:35:18.428798+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-07-16T22:30:00Z",
-    "local": "Vitória",
-    "visita": "Vasco da Gama",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-10-05T19:00:00Z",
-    "local": "Vasco da Gama",
-    "visita": "Vitória",
-    "gl": 4,
-    "gv": 3
-   },
-   {
-    "fecha": "2025-05-10T21:30:00Z",
-    "local": "Vitória",
-    "visita": "Vasco da Gama",
-    "gl": 2,
-    "gv": 1
-   }
-  ]
- },
- "560662": {
-  "obtenido": "2026-12-02T08:35:18.428798+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-03-01T14:00:00Z",
-    "local": "Fulham",
-    "visita": "Tottenham",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-11-29T20:00:00Z",
-    "local": "Tottenham",
-    "visita": "Fulham",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-03-16T13:30:00Z",
-    "local": "Fulham",
-    "visita": "Tottenham",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-12-01T13:30:00Z",
-    "local": "Tottenham",
-    "visita": "Fulham",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-03-16T17:30:00Z",
-    "local": "Fulham",
-    "visita": "Tottenham",
-    "gl": 3,
-    "gv": 0
-   }
-  ]
- },
- "558812": {
-  "obtenido": "2026-12-02T17:59:54.519658+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-04-04T16:45:00Z",
-    "local": "Telstar",
-    "visita": "Groningen",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-09-20T16:45:00Z",
-    "local": "Groningen",
-    "visita": "Telstar",
-    "gl": 2,
-    "gv": 0
-   }
-  ]
- },
- "565882": {
-  "obtenido": "2026-12-02T17:59:54.519658+00:00",
-  "h2h": [
-   {
-    "fecha": "2020-02-21T19:30:00Z",
-    "local": "Bayern",
-    "visita": "SC Paderborn",
-    "gl": 3,
-    "gv": 2
-   }
-  ]
- },
- "558502": {
-  "obtenido": "2026-12-02T17:59:54.519658+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-04-25T16:00:00Z",
-    "local": "Bologna",
-    "visita": "Roma",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-08-23T18:45:00Z",
-    "local": "Roma",
-    "visita": "Bologna",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-01-12T17:00:00Z",
-    "local": "Bologna",
-    "visita": "Roma",
-    "gl": 2,
-    "gv": 2
-   }
-  ]
- },
- "559609": {
-  "obtenido": "2026-12-02T17:59:54.519658+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-04-03T18:45:00Z",
-    "local": "PSG",
-    "visita": "Toulouse",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-08-30T19:05:00Z",
-    "local": "Toulouse",
-    "visita": "PSG",
-    "gl": 3,
-    "gv": 6
-   },
-   {
-    "fecha": "2025-02-15T20:05:00Z",
-    "local": "Toulouse",
-    "visita": "PSG",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-11-22T20:00:00Z",
-    "local": "PSG",
-    "visita": "Toulouse",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-05-12T19:00:00Z",
-    "local": "PSG",
-    "visita": "Toulouse",
-    "gl": 1,
-    "gv": 3
-   }
-  ]
- },
- "564770": {
-  "obtenido": "2026-12-02T17:59:54.519658+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-01-30T20:00:00Z",
-    "local": "Espanyol",
-    "visita": "Alavés",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-11-02T15:15:00Z",
-    "local": "Alavés",
-    "visita": "Espanyol",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-02-22T13:00:00Z",
-    "local": "Alavés",
-    "visita": "Espanyol",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-09-14T14:15:00Z",
-    "local": "Espanyol",
-    "visita": "Alavés",
-    "gl": 3,
-    "gv": 2
-   },
-   {
-    "fecha": "2022-05-11T17:00:00Z",
-    "local": "Alavés",
-    "visita": "Espanyol",
-    "gl": 2,
-    "gv": 1
-   }
-  ]
- },
- "561979": {
-  "obtenido": "2026-12-02T17:59:54.519658+00:00",
-  "h2h": [
-   {
-    "fecha": "2024-01-21T14:00:00Z",
-    "local": "Sheffield Utd",
-    "visita": "West Ham",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "fecha": "2023-09-30T14:00:00Z",
-    "local": "West Ham",
-    "visita": "Sheffield Utd",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "fecha": "2021-02-15T18:00:00Z",
-    "local": "West Ham",
-    "visita": "Sheffield Utd",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "fecha": "2020-11-22T14:00:00Z",
-    "local": "Sheffield Utd",
-    "visita": "West Ham",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2020-01-10T20:00:00Z",
-    "local": "Sheffield Utd",
-    "visita": "West Ham",
-    "gl": 1,
-    "gv": 0
-   }
-  ]
- },
  "560676": {
   "obtenido": "2026-12-03T13:11:13.137798+00:00",
   "h2h": [
@@ -2390,5 +2029,188 @@
     "gv": 4
    }
   ]
+ },
+ "560690": {
+  "obtenido": "2026-12-10T01:22:01.140846+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-01-01T17:30:00Z",
+    "local": "Liverpool",
+    "visita": "Leeds United",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-12-06T17:30:00Z",
+    "local": "Leeds United",
+    "visita": "Liverpool",
+    "gl": 3,
+    "gv": 3
+   },
+   {
+    "fecha": "2023-04-17T19:00:00Z",
+    "local": "Leeds United",
+    "visita": "Liverpool",
+    "gl": 1,
+    "gv": 6
+   },
+   {
+    "fecha": "2022-10-29T18:45:00Z",
+    "local": "Liverpool",
+    "visita": "Leeds United",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2022-02-23T19:45:00Z",
+    "local": "Liverpool",
+    "visita": "Leeds United",
+    "gl": 6,
+    "gv": 0
+   }
+  ]
+ },
+ "560691": {
+  "obtenido": "2026-12-10T01:22:01.140846+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-04-18T11:30:00Z",
+    "local": "Brentford",
+    "visita": "Fulham",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-09-20T19:00:00Z",
+    "local": "Fulham",
+    "visita": "Brentford",
+    "gl": 3,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-05-18T14:00:00Z",
+    "local": "Brentford",
+    "visita": "Fulham",
+    "gl": 2,
+    "gv": 3
+   },
+   {
+    "fecha": "2024-11-04T20:00:00Z",
+    "local": "Fulham",
+    "visita": "Brentford",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-05-04T14:00:00Z",
+    "local": "Brentford",
+    "visita": "Fulham",
+    "gl": 0,
+    "gv": 0
+   }
+  ]
+ },
+ "562008": {
+  "obtenido": "2026-12-10T01:22:01.140846+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-28T12:30:00Z",
+    "local": "Derby County",
+    "visita": "Blackburn",
+    "gl": 3,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-11-08T12:30:00Z",
+    "local": "Blackburn",
+    "visita": "Derby County",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-03-08T15:00:00Z",
+    "local": "Derby County",
+    "visita": "Blackburn",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-08-09T19:00:00Z",
+    "local": "Blackburn",
+    "visita": "Derby County",
+    "gl": 4,
+    "gv": 2
+   },
+   {
+    "fecha": "2022-03-15T19:45:00Z",
+    "local": "Blackburn",
+    "visita": "Derby County",
+    "gl": 3,
+    "gv": 1
+   }
+  ]
+ },
+ "562009": {
+  "obtenido": "2026-12-10T01:22:01.140846+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-05-02T11:30:00Z",
+    "local": "Portsmouth",
+    "visita": "Birmingham",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-11-01T15:00:00Z",
+    "local": "Birmingham",
+    "visita": "Portsmouth",
+    "gl": 4,
+    "gv": 0
+   }
+  ]
+ },
+ "562010": {
+  "obtenido": "2026-12-10T01:22:01.140846+00:00",
+  "h2h": [
+   {
+    "fecha": "2025-04-21T16:30:00Z",
+    "local": "Burnley",
+    "visita": "Sheffield Utd",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-12-26T15:00:00Z",
+    "local": "Sheffield Utd",
+    "visita": "Burnley",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-04-20T14:00:00Z",
+    "local": "Sheffield Utd",
+    "visita": "Burnley",
+    "gl": 1,
+    "gv": 4
+   },
+   {
+    "fecha": "2023-12-02T15:00:00Z",
+    "local": "Burnley",
+    "visita": "Sheffield Utd",
+    "gl": 5,
+    "gv": 0
+   },
+   {
+    "fecha": "2023-04-10T19:00:00Z",
+    "local": "Burnley",
+    "visita": "Sheffield Utd",
+    "gl": 2,
+    "gv": 0
+   }
+  ]
+ },
+ "562011": {
+  "obtenido": "2026-12-10T01:22:01.140846+00:00",
+  "h2h": []
  }
 }
