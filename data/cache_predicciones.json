@@ -1,363 +1,4 @@
 {
- "560676": {
-  "obtenido": "2026-12-03T13:11:13.137798+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-09T11:30:00Z",
-    "local": "Liverpool",
-    "visita": "Chelsea",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-10-04T16:30:00Z",
-    "local": "Chelsea",
-    "visita": "Liverpool",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-05-04T15:30:00Z",
-    "local": "Chelsea",
-    "visita": "Liverpool",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-10-20T15:30:00Z",
-    "local": "Liverpool",
-    "visita": "Chelsea",
-    "gl": 2,
-    "gv": 1
-   }
-  ]
- },
- "561977": {
-  "obtenido": "2026-12-03T13:11:13.137798+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-02-21T12:30:00Z",
-    "local": "Swansea",
-    "visita": "Bristol City",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-11-22T12:30:00Z",
-    "local": "Bristol City",
-    "visita": "Swansea",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-02-09T12:00:00Z",
-    "local": "Bristol City",
-    "visita": "Swansea",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-09-29T14:00:00Z",
-    "local": "Swansea",
-    "visita": "Bristol City",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-03-10T12:30:00Z",
-    "local": "Bristol City",
-    "visita": "Swansea",
-    "gl": 1,
-    "gv": 0
-   }
-  ]
- },
- "561983": {
-  "obtenido": "2026-12-03T13:11:13.137798+00:00",
-  "h2h": []
- },
- "561984": {
-  "obtenido": "2026-12-03T13:11:13.137798+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-01-17T12:30:00Z",
-    "local": "Watford",
-    "visita": "Millwall",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-09-22T19:00:00Z",
-    "local": "Millwall",
-    "visita": "Watford",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-03-08T12:30:00Z",
-    "local": "Watford",
-    "visita": "Millwall",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2024-08-10T11:30:00Z",
-    "local": "Millwall",
-    "visita": "Watford",
-    "gl": 2,
-    "gv": 3
-   },
-   {
-    "fecha": "2024-03-02T15:00:00Z",
-    "local": "Millwall",
-    "visita": "Watford",
-    "gl": 1,
-    "gv": 0
-   }
-  ]
- },
- "561988": {
-  "obtenido": "2026-12-03T13:11:13.137798+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-01-01T15:00:00Z",
-    "local": "Derby County",
-    "visita": "Middlesbrough",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-11-29T15:00:00Z",
-    "local": "Middlesbrough",
-    "visita": "Derby County",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-03-01T15:00:00Z",
-    "local": "Middlesbrough",
-    "visita": "Derby County",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-08-17T11:30:00Z",
-    "local": "Derby County",
-    "visita": "Middlesbrough",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2022-02-12T15:00:00Z",
-    "local": "Middlesbrough",
-    "visita": "Derby County",
-    "gl": 4,
-    "gv": 1
-   }
-  ]
- },
- "558507": {
-  "obtenido": "2026-12-03T13:11:13.137798+00:00",
-  "h2h": [
-   {
-    "fecha": "2025-04-05T13:00:00Z",
-    "local": "Monza",
-    "visita": "Como 1907",
-    "gl": 1,
-    "gv": 3
-   },
-   {
-    "fecha": "2024-11-30T14:00:00Z",
-    "local": "Como 1907",
-    "visita": "Monza",
-    "gl": 1,
-    "gv": 1
-   }
-  ]
- },
- "565875": {
-  "obtenido": "2026-12-03T21:58:53.882378+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-02-14T14:30:00Z",
-    "local": "HSV",
-    "visita": "Union Berlin",
-    "gl": 3,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-09-28T17:30:00Z",
-    "local": "Union Berlin",
-    "visita": "HSV",
-    "gl": 0,
-    "gv": 0
-   }
-  ]
- },
- "565877": {
-  "obtenido": "2026-12-03T21:58:53.882378+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-02-07T17:30:00Z",
-    "local": "M'gladbach",
-    "visita": "Leverkusen",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-09-21T15:30:00Z",
-    "local": "Leverkusen",
-    "visita": "M'gladbach",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-01-18T17:30:00Z",
-    "local": "Leverkusen",
-    "visita": "M'gladbach",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-08-23T18:30:00Z",
-    "local": "M'gladbach",
-    "visita": "Leverkusen",
-    "gl": 2,
-    "gv": 3
-   },
-   {
-    "fecha": "2024-01-27T17:30:00Z",
-    "local": "Leverkusen",
-    "visita": "M'gladbach",
-    "gl": 0,
-    "gv": 0
-   }
-  ]
- },
- "565879": {
-  "obtenido": "2026-12-03T21:58:53.882378+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-01-31T14:30:00Z",
-    "local": "RB Leipzig",
-    "visita": "Mainz",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-09-13T13:30:00Z",
-    "local": "Mainz",
-    "visita": "RB Leipzig",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-03-01T14:30:00Z",
-    "local": "RB Leipzig",
-    "visita": "Mainz",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2024-10-19T13:30:00Z",
-    "local": "Mainz",
-    "visita": "RB Leipzig",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "fecha": "2024-03-30T14:30:00Z",
-    "local": "RB Leipzig",
-    "visita": "Mainz",
-    "gl": 0,
-    "gv": 0
-   }
-  ]
- },
- "565881": {
-  "obtenido": "2026-12-03T21:58:53.882378+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-02-14T14:30:00Z",
-    "local": "Hoffenheim",
-    "visita": "Freiburg",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-09-28T13:30:00Z",
-    "local": "Freiburg",
-    "visita": "Hoffenheim",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-04-19T13:30:00Z",
-    "local": "Freiburg",
-    "visita": "Hoffenheim",
-    "gl": 3,
-    "gv": 2
-   },
-   {
-    "fecha": "2024-12-08T16:30:00Z",
-    "local": "Hoffenheim",
-    "visita": "Freiburg",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-01-20T14:30:00Z",
-    "local": "Freiburg",
-    "visita": "Hoffenheim",
-    "gl": 3,
-    "gv": 2
-   }
-  ]
- },
- "565883": {
-  "obtenido": "2026-12-03T21:58:53.882378+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-02-27T19:30:00Z",
-    "local": "Augsburg",
-    "visita": "1. FC Köln",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-10-18T13:30:00Z",
-    "local": "1. FC Köln",
-    "visita": "Augsburg",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-03-31T13:30:00Z",
-    "local": "Augsburg",
-    "visita": "1. FC Köln",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2023-11-04T14:30:00Z",
-    "local": "1. FC Köln",
-    "visita": "Augsburg",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2023-04-08T13:30:00Z",
-    "local": "Augsburg",
-    "visita": "1. FC Köln",
-    "gl": 1,
-    "gv": 3
-   }
-  ]
- },
- "560673": {
-  "obtenido": "2026-12-03T21:58:53.882378+00:00",
-  "h2h": []
- },
  "560674": {
   "obtenido": "2026-12-04T11:26:15.643986+00:00",
   "h2h": [
@@ -2401,6 +2042,189 @@
  },
  "564779": {
   "obtenido": "2026-12-10T11:06:14.671892+00:00",
+  "h2h": []
+ },
+ "558809": {
+  "obtenido": "2026-12-11T04:15:55.853639+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-11T17:45:00Z",
+    "local": "Go Ahead",
+    "visita": "Heerenveen",
+    "gl": 1,
+    "gv": 3
+   },
+   {
+    "fecha": "2025-08-30T16:45:00Z",
+    "local": "Heerenveen",
+    "visita": "Go Ahead",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-05-14T18:00:00Z",
+    "local": "Go Ahead",
+    "visita": "Heerenveen",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-11-10T13:30:00Z",
+    "local": "Heerenveen",
+    "visita": "Go Ahead",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-02-17T20:00:00Z",
+    "local": "Heerenveen",
+    "visita": "Go Ahead",
+    "gl": 0,
+    "gv": 2
+   }
+  ]
+ },
+ "567374": {
+  "obtenido": "2026-12-11T04:15:55.853639+00:00",
+  "h2h": [
+   {
+    "fecha": "2023-05-07T14:30:00Z",
+    "local": "Marítimo",
+    "visita": "Rio Ave",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2022-12-23T20:15:00Z",
+    "local": "Rio Ave",
+    "visita": "Marítimo",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2021-04-21T16:00:00Z",
+    "local": "Marítimo",
+    "visita": "Rio Ave",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2020-12-28T18:45:00Z",
+    "local": "Rio Ave",
+    "visita": "Marítimo",
+    "gl": 1,
+    "gv": 3
+   },
+   {
+    "fecha": "2020-07-13T18:00:00Z",
+    "local": "Marítimo",
+    "visita": "Rio Ave",
+    "gl": 0,
+    "gv": 0
+   }
+  ]
+ },
+ "558490": {
+  "obtenido": "2026-12-11T04:15:55.853639+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-01-10T14:00:00Z",
+    "local": "Como 1907",
+    "visita": "Bologna",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-08-30T16:30:00Z",
+    "local": "Bologna",
+    "visita": "Como 1907",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-02-01T19:45:00Z",
+    "local": "Bologna",
+    "visita": "Como 1907",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-09-14T13:00:00Z",
+    "local": "Como 1907",
+    "visita": "Bologna",
+    "gl": 2,
+    "gv": 2
+   }
+  ]
+ },
+ "559595": {
+  "obtenido": "2026-12-11T04:15:55.853639+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-05-02T19:05:00Z",
+    "local": "Nice",
+    "visita": "RC Lens",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-12-14T16:15:00Z",
+    "local": "RC Lens",
+    "visita": "Nice",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-02-08T16:00:00Z",
+    "local": "Nice",
+    "visita": "RC Lens",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-09-28T15:00:00Z",
+    "local": "RC Lens",
+    "visita": "Nice",
+    "gl": 0,
+    "gv": 0
+   }
+  ]
+ },
+ "559598": {
+  "obtenido": "2026-12-11T04:15:55.853639+00:00",
+  "h2h": [
+   {
+    "fecha": "2023-03-19T14:00:00Z",
+    "local": "Troyes",
+    "visita": "Brest",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2022-11-13T14:00:00Z",
+    "local": "Brest",
+    "visita": "Troyes",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2022-02-13T14:00:00Z",
+    "local": "Brest",
+    "visita": "Troyes",
+    "gl": 5,
+    "gv": 1
+   },
+   {
+    "fecha": "2021-12-22T20:00:00Z",
+    "local": "Troyes",
+    "visita": "Brest",
+    "gl": 1,
+    "gv": 1
+   }
+  ]
+ },
+ "559599": {
+  "obtenido": "2026-12-11T04:15:55.853639+00:00",
   "h2h": []
  }
 }
