@@ -1,194 +1,4 @@
 {
- "559611": {
-  "obtenido": "2026-12-05T19:09:19.684213+00:00",
-  "h2h": []
- },
- "560677": {
-  "obtenido": "2026-12-05T19:09:19.684213+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-09T16:30:00Z",
-    "local": "Man City",
-    "visita": "Brentford",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-10-05T15:30:00Z",
-    "local": "Brentford",
-    "visita": "Man City",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-01-14T19:30:00Z",
-    "local": "Brentford",
-    "visita": "Man City",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "fecha": "2024-09-14T14:00:00Z",
-    "local": "Man City",
-    "visita": "Brentford",
-    "gl": 2,
-    "gv": 1
-   }
-  ]
- },
- "564773": {
-  "obtenido": "2026-12-05T19:09:19.684213+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-04-22T19:30:00Z",
-    "local": "Barça",
-    "visita": "Celta",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-11-09T20:00:00Z",
-    "local": "Celta",
-    "visita": "Barça",
-    "gl": 2,
-    "gv": 4
-   },
-   {
-    "fecha": "2025-04-19T14:15:00Z",
-    "local": "Barça",
-    "visita": "Celta",
-    "gl": 4,
-    "gv": 3
-   },
-   {
-    "fecha": "2024-11-23T20:00:00Z",
-    "local": "Celta",
-    "visita": "Barça",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "fecha": "2024-02-17T17:30:00Z",
-    "local": "Celta",
-    "visita": "Barça",
-    "gl": 1,
-    "gv": 2
-   }
-  ]
- },
- "558813": {
-  "obtenido": "2026-12-05T19:09:19.684213+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-10T14:45:00Z",
-    "local": "Sittard",
-    "visita": "Zwolle",
-    "gl": 3,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-12-13T20:00:00Z",
-    "local": "Zwolle",
-    "visita": "Sittard",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-01-26T11:15:00Z",
-    "local": "Sittard",
-    "visita": "Zwolle",
-    "gl": 1,
-    "gv": 4
-   },
-   {
-    "fecha": "2024-11-09T17:45:00Z",
-    "local": "Zwolle",
-    "visita": "Sittard",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-03-16T17:45:00Z",
-    "local": "Sittard",
-    "visita": "Zwolle",
-    "gl": 3,
-    "gv": 1
-   }
-  ]
- },
- "558499": {
-  "obtenido": "2026-12-05T19:09:19.684213+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-02-22T11:30:00Z",
-    "local": "Genoa",
-    "visita": "Torino",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-10-26T11:30:00Z",
-    "local": "Torino",
-    "visita": "Genoa",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-02-08T19:45:00Z",
-    "local": "Torino",
-    "visita": "Genoa",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-12-07T14:00:00Z",
-    "local": "Genoa",
-    "visita": "Torino",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-01-13T14:00:00Z",
-    "local": "Genoa",
-    "visita": "Torino",
-    "gl": 0,
-    "gv": 0
-   }
-  ]
- },
- "561987": {
-  "obtenido": "2026-12-05T19:09:19.684213+00:00",
-  "h2h": [
-   {
-    "fecha": "2025-02-15T12:30:00Z",
-    "local": "Preston NE",
-    "visita": "Burnley",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-10-05T11:30:00Z",
-    "local": "Burnley",
-    "visita": "Preston NE",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "fecha": "2023-02-11T15:00:00Z",
-    "local": "Burnley",
-    "visita": "Preston NE",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "fecha": "2022-09-13T19:00:00Z",
-    "local": "Preston NE",
-    "visita": "Burnley",
-    "gl": 1,
-    "gv": 1
-   }
-  ]
- },
  "564768": {
   "obtenido": "2026-12-06T03:41:22.573708+00:00",
   "h2h": [
@@ -2215,6 +2025,211 @@
     "visita": "Real Sociedad",
     "gl": 1,
     "gv": 1
+   }
+  ]
+ },
+ "567378": {
+  "obtenido": "2026-12-13T02:38:26.322725+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-28T20:30:00Z",
+    "local": "Vitória SC",
+    "visita": "Alverca",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-09-28T14:30:00Z",
+    "local": "Alverca",
+    "visita": "Vitória SC",
+    "gl": 2,
+    "gv": 0
+   }
+  ]
+ },
+ "565885": {
+  "obtenido": "2026-12-13T02:38:26.322725+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-01-24T14:30:00Z",
+    "local": "Leverkusen",
+    "visita": "Bremen",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-08-30T13:30:00Z",
+    "local": "Bremen",
+    "visita": "Leverkusen",
+    "gl": 3,
+    "gv": 3
+   },
+   {
+    "fecha": "2025-03-08T14:30:00Z",
+    "local": "Leverkusen",
+    "visita": "Bremen",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-10-26T16:30:00Z",
+    "local": "Bremen",
+    "visita": "Leverkusen",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-04-14T15:30:00Z",
+    "local": "Leverkusen",
+    "visita": "Bremen",
+    "gl": 5,
+    "gv": 0
+   }
+  ]
+ },
+ "560683": {
+  "obtenido": "2026-12-13T02:38:26.322725+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-03-01T14:00:00Z",
+    "local": "Man United",
+    "visita": "Crystal Palace",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-11-30T12:00:00Z",
+    "local": "Crystal Palace",
+    "visita": "Man United",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-02-02T14:00:00Z",
+    "local": "Man United",
+    "visita": "Crystal Palace",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-09-21T16:30:00Z",
+    "local": "Crystal Palace",
+    "visita": "Man United",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-05-06T19:00:00Z",
+    "local": "Crystal Palace",
+    "visita": "Man United",
+    "gl": 4,
+    "gv": 0
+   }
+  ]
+ },
+ "558801": {
+  "obtenido": "2026-12-13T02:38:26.322725+00:00",
+  "h2h": [
+   {
+    "fecha": "2023-02-05T11:15:00Z",
+    "local": "Cambuur",
+    "visita": "Ajax",
+    "gl": 0,
+    "gv": 5
+   },
+   {
+    "fecha": "2022-09-03T14:30:00Z",
+    "local": "Ajax",
+    "visita": "Cambuur",
+    "gl": 4,
+    "gv": 0
+   },
+   {
+    "fecha": "2022-03-11T19:00:00Z",
+    "local": "Cambuur",
+    "visita": "Ajax",
+    "gl": 2,
+    "gv": 3
+   },
+   {
+    "fecha": "2021-09-18T18:00:00Z",
+    "local": "Ajax",
+    "visita": "Cambuur",
+    "gl": 9,
+    "gv": 0
+   }
+  ]
+ },
+ "558489": {
+  "obtenido": "2026-12-13T02:38:26.322725+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-04-06T18:45:00Z",
+    "local": "Napoli",
+    "visita": "Milan",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-09-28T18:45:00Z",
+    "local": "Milan",
+    "visita": "Napoli",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-03-30T18:45:00Z",
+    "local": "Napoli",
+    "visita": "Milan",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-10-29T19:45:00Z",
+    "local": "Milan",
+    "visita": "Napoli",
+    "gl": 0,
+    "gv": 2
+   }
+  ]
+ },
+ "559594": {
+  "obtenido": "2026-12-13T02:38:26.322725+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-03-01T19:45:00Z",
+    "local": "Marseille",
+    "visita": "Olympique Lyon",
+    "gl": 3,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-08-31T18:45:00Z",
+    "local": "Olympique Lyon",
+    "visita": "Marseille",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-02-02T19:45:00Z",
+    "local": "Marseille",
+    "visita": "Olympique Lyon",
+    "gl": 3,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-09-22T18:45:00Z",
+    "local": "Olympique Lyon",
+    "visita": "Marseille",
+    "gl": 2,
+    "gv": 3
+   },
+   {
+    "fecha": "2024-02-04T19:45:00Z",
+    "local": "Olympique Lyon",
+    "visita": "Marseille",
+    "gl": 1,
+    "gv": 0
    }
   ]
  }
