@@ -13142,17 +13142,17 @@
    "visitante": "Athletic",
    "picks": [
     {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 74,
-     "texto": "Athletic gana o empata",
-     "nivel": "media"
-    },
-    {
      "mercado": "mas15",
      "lado": null,
      "prob": 74,
      "texto": "Más de 1.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 73,
+     "texto": "Athletic gana o empata",
      "nivel": "media"
     }
    ],
@@ -13357,7 +13357,7 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 79,
+     "prob": 80,
      "texto": "Real Sociedad gana o empata",
      "nivel": "confiada"
     },
@@ -13588,16 +13588,16 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 82,
+     "prob": 83,
      "texto": "Más de 1.5 goles",
      "nivel": "confiada"
     },
     {
      "mercado": "1x2",
      "lado": "home",
-     "prob": 74,
+     "prob": 75,
      "texto": "Gana: Real Madrid",
-     "nivel": "media"
+     "nivel": "confiada"
     },
     {
      "mercado": "doble",
