@@ -1,191 +1,4 @@
 {
- "575416": {
-  "obtenido": "2026-12-08T00:23:59.273584+00:00",
-  "h2h": [
-   {
-    "fecha": "2025-04-15T19:00:00Z",
-    "local": "Aston Villa",
-    "visita": "PSG",
-    "gl": 3,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-04-09T19:00:00Z",
-    "local": "PSG",
-    "visita": "Aston Villa",
-    "gl": 3,
-    "gv": 1
-   }
-  ]
- },
- "575421": {
-  "obtenido": "2026-12-08T00:23:59.273584+00:00",
-  "h2h": []
- },
- "561996": {
-  "obtenido": "2026-12-08T00:23:59.273584+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-01-01T15:00:00Z",
-    "local": "Watford",
-    "visita": "Birmingham",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-12-01T20:00:00Z",
-    "local": "Birmingham",
-    "visita": "Watford",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-03-16T15:00:00Z",
-    "local": "Birmingham",
-    "visita": "Watford",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2023-09-16T14:00:00Z",
-    "local": "Watford",
-    "visita": "Birmingham",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "fecha": "2023-03-14T19:45:00Z",
-    "local": "Watford",
-    "visita": "Birmingham",
-    "gl": 3,
-    "gv": 0
-   }
-  ]
- },
- "575423": {
-  "obtenido": "2026-12-08T00:23:59.273584+00:00",
-  "h2h": []
- },
- "561998": {
-  "obtenido": "2026-12-08T00:23:59.273584+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-02-07T15:01:00Z",
-    "local": "Preston NE",
-    "visita": "Portsmouth",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-08-30T14:00:00Z",
-    "local": "Portsmouth",
-    "visita": "Preston NE",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-03-15T15:00:00Z",
-    "local": "Preston NE",
-    "visita": "Portsmouth",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-11-09T15:00:00Z",
-    "local": "Portsmouth",
-    "visita": "Preston NE",
-    "gl": 3,
-    "gv": 1
-   }
-  ]
- },
- "561999": {
-  "obtenido": "2026-12-08T00:23:59.273584+00:00",
-  "h2h": []
- },
- "562000": {
-  "obtenido": "2026-12-08T08:01:20.813785+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-01-30T20:00:00Z",
-    "local": "Bristol City",
-    "visita": "Derby County",
-    "gl": 0,
-    "gv": 5
-   },
-   {
-    "fecha": "2025-08-22T19:00:00Z",
-    "local": "Derby County",
-    "visita": "Bristol City",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-01-04T15:00:00Z",
-    "local": "Bristol City",
-    "visita": "Derby County",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-08-31T14:00:00Z",
-    "local": "Derby County",
-    "visita": "Bristol City",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "fecha": "2022-04-23T14:00:00Z",
-    "local": "Derby County",
-    "visita": "Bristol City",
-    "gl": 1,
-    "gv": 3
-   }
-  ]
- },
- "575286": {
-  "obtenido": "2026-12-08T08:01:20.813785+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-01-28T20:00:00Z",
-    "local": "Dortmund",
-    "visita": "Inter",
-    "gl": 0,
-    "gv": 2
-   }
-  ]
- },
- "575295": {
-  "obtenido": "2026-12-08T08:01:20.813785+00:00",
-  "h2h": [
-   {
-    "fecha": "2021-11-24T20:00:00Z",
-    "local": "Liverpool",
-    "visita": "Porto",
-    "gl": 2,
-    "gv": 0
-   },
-   {
-    "fecha": "2021-09-28T19:00:00Z",
-    "local": "Porto",
-    "visita": "Liverpool",
-    "gl": 1,
-    "gv": 5
-   }
-  ]
- },
- "575315": {
-  "obtenido": "2026-12-08T08:01:20.813785+00:00",
-  "h2h": []
- },
- "575322": {
-  "obtenido": "2026-12-08T08:01:20.813785+00:00",
-  "h2h": []
- },
- "565888": {
-  "obtenido": "2026-12-08T08:01:20.813785+00:00",
-  "h2h": []
- },
  "558491": {
   "obtenido": "2026-12-08T22:15:58.199164+00:00",
   "h2h": [
@@ -1927,6 +1740,50 @@
     "visita": "SL Benfica",
     "gl": 1,
     "gv": 1
+   }
+  ]
+ },
+ "558794": {
+  "obtenido": "2026-12-15T08:24:14.201216+00:00",
+  "h2h": []
+ },
+ "562021": {
+  "obtenido": "2026-12-15T08:24:14.201216+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-03-07T15:00:00Z",
+    "local": "Sheffield Utd",
+    "visita": "West Brom",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-12-12T20:00:00Z",
+    "local": "West Brom",
+    "visita": "Sheffield Utd",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-12-29T12:30:00Z",
+    "local": "Sheffield Utd",
+    "visita": "West Brom",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-12-08T15:00:00Z",
+    "local": "West Brom",
+    "visita": "Sheffield Utd",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2023-04-26T19:00:00Z",
+    "local": "Sheffield Utd",
+    "visita": "West Brom",
+    "gl": 2,
+    "gv": 0
    }
   ]
  }
