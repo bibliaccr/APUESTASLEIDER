@@ -1786,5 +1786,130 @@
     "gv": 0
    }
   ]
+ },
+ "560695": {
+  "obtenido": "2026-12-15T16:25:15.099716+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-07T17:30:00Z",
+    "local": "Newcastle",
+    "visita": "Brentford",
+    "gl": 2,
+    "gv": 3
+   },
+   {
+    "fecha": "2025-11-09T14:00:00Z",
+    "local": "Brentford",
+    "visita": "Newcastle",
+    "gl": 3,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-04-02T18:45:00Z",
+    "local": "Newcastle",
+    "visita": "Brentford",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-12-07T15:00:00Z",
+    "local": "Brentford",
+    "visita": "Newcastle",
+    "gl": 4,
+    "gv": 2
+   }
+  ]
+ },
+ "562014": {
+  "obtenido": "2026-12-15T16:25:15.099716+00:00",
+  "h2h": [
+   {
+    "fecha": "2025-02-15T12:30:00Z",
+    "local": "Cardiff",
+    "visita": "Bristol City",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-10-06T14:00:00Z",
+    "local": "Bristol City",
+    "visita": "Cardiff",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-03-02T12:30:00Z",
+    "local": "Bristol City",
+    "visita": "Cardiff",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2023-10-28T14:00:00Z",
+    "local": "Cardiff",
+    "visita": "Bristol City",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2023-03-04T12:30:00Z",
+    "local": "Cardiff",
+    "visita": "Bristol City",
+    "gl": 2,
+    "gv": 0
+   }
+  ]
+ },
+ "562022": {
+  "obtenido": "2026-12-15T16:25:15.099716+00:00",
+  "h2h": []
+ },
+ "562023": {
+  "obtenido": "2026-12-15T16:25:15.099716+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-24T19:45:00Z",
+    "local": "Swansea",
+    "visita": "Preston NE",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-11-05T19:45:00Z",
+    "local": "Preston NE",
+    "visita": "Swansea",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-03-04T19:45:00Z",
+    "local": "Preston NE",
+    "visita": "Swansea",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-08-17T14:00:00Z",
+    "local": "Swansea",
+    "visita": "Preston NE",
+    "gl": 3,
+    "gv": 0
+   },
+   {
+    "fecha": "2023-12-22T19:45:00Z",
+    "local": "Swansea",
+    "visita": "Preston NE",
+    "gl": 2,
+    "gv": 1
+   }
+  ]
+ },
+ "562024": {
+  "obtenido": "2026-12-15T16:25:15.099716+00:00",
+  "h2h": []
+ },
+ "564797": {
+  "obtenido": "2026-12-15T16:25:15.099716+00:00",
+  "h2h": []
  }
 }
