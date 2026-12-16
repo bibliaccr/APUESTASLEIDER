@@ -1905,5 +1905,196 @@
     "gv": 1
    }
   ]
+ },
+ "558479": {
+  "obtenido": "2026-12-16T20:12:10.227410+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-18T19:45:00Z",
+    "local": "Milan",
+    "visita": "Como 1907",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2026-01-15T19:45:00Z",
+    "local": "Como 1907",
+    "visita": "Milan",
+    "gl": 1,
+    "gv": 3
+   },
+   {
+    "fecha": "2025-03-15T17:00:00Z",
+    "local": "Milan",
+    "visita": "Como 1907",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-01-14T17:30:00Z",
+    "local": "Como 1907",
+    "visita": "Milan",
+    "gl": 1,
+    "gv": 2
+   }
+  ]
+ },
+ "560700": {
+  "obtenido": "2026-12-16T20:12:10.227410+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-03-15T16:30:00Z",
+    "local": "Liverpool",
+    "visita": "Tottenham",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-12-20T17:30:00Z",
+    "local": "Tottenham",
+    "visita": "Liverpool",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-04-27T15:30:00Z",
+    "local": "Liverpool",
+    "visita": "Tottenham",
+    "gl": 5,
+    "gv": 1
+   }
+  ]
+ },
+ "564792": {
+  "obtenido": "2026-12-16T20:12:10.227410+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-01-31T15:15:00Z",
+    "local": "Osasuna",
+    "visita": "Villarreal",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-09-20T16:30:00Z",
+    "local": "Villarreal",
+    "visita": "Osasuna",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-05-03T14:15:00Z",
+    "local": "Villarreal",
+    "visita": "Osasuna",
+    "gl": 4,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-11-24T13:00:00Z",
+    "local": "Osasuna",
+    "visita": "Villarreal",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-05-25T12:00:00Z",
+    "local": "Osasuna",
+    "visita": "Villarreal",
+    "gl": 1,
+    "gv": 1
+   }
+  ]
+ },
+ "565898": {
+  "obtenido": "2026-12-16T20:12:10.227410+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-21T17:30:00Z",
+    "local": "RB Leipzig",
+    "visita": "Dortmund",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-10-04T13:30:00Z",
+    "local": "Dortmund",
+    "visita": "RB Leipzig",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-03-15T17:30:00Z",
+    "local": "RB Leipzig",
+    "visita": "Dortmund",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-11-02T17:30:00Z",
+    "local": "Dortmund",
+    "visita": "RB Leipzig",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-04-27T13:30:00Z",
+    "local": "RB Leipzig",
+    "visita": "Dortmund",
+    "gl": 4,
+    "gv": 1
+   }
+  ]
+ },
+ "558793": {
+  "obtenido": "2026-12-16T20:12:10.227410+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-07T20:00:00Z",
+    "local": "Sittard",
+    "visita": "Sparta",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-11-22T20:00:00Z",
+    "local": "Sparta",
+    "visita": "Sittard",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-03-29T17:45:00Z",
+    "local": "Sittard",
+    "visita": "Sparta",
+    "gl": 0,
+    "gv": 3
+   },
+   {
+    "fecha": "2024-09-28T19:00:00Z",
+    "local": "Sparta",
+    "visita": "Sittard",
+    "gl": 1,
+    "gv": 1
+   }
+  ]
+ },
+ "567388": {
+  "obtenido": "2026-12-16T20:12:10.227410+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-03-14T18:00:00Z",
+    "local": "Gil Vicente",
+    "visita": "Alverca",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-10-24T19:15:00Z",
+    "local": "Alverca",
+    "visita": "Gil Vicente",
+    "gl": 0,
+    "gv": 4
+   }
+  ]
  }
 }
