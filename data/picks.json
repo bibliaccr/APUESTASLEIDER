@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T04:58:11.372024+00:00",
+ "generado": "2026-12-16T10:05:06.029807+00:00",
  "niveles": {
   "super": 85,
   "confiada": 75,
@@ -5132,7 +5132,29 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2022-05-15T13:00:00Z",
+      "local": "Wolverhampton",
+      "visita": "Norwich",
+      "gl": 1,
+      "gv": 1
+     },
+     {
+      "fecha": "2021-11-27T15:00:00Z",
+      "local": "Norwich",
+      "visita": "Wolverhampton",
+      "gl": 0,
+      "gv": 0
+     },
+     {
+      "fecha": "2020-02-23T14:00:00Z",
+      "local": "Wolverhampton",
+      "visita": "Norwich",
+      "gl": 3,
+      "gv": 0
+     }
+    ]
    }
   },
   {
@@ -5350,7 +5372,36 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2025-01-01T15:00:00Z",
+      "local": "Burnley",
+      "visita": "Stoke",
+      "gl": 0,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-11-30T15:00:00Z",
+      "local": "Stoke",
+      "visita": "Burnley",
+      "gl": 0,
+      "gv": 2
+     },
+     {
+      "fecha": "2022-12-30T19:45:00Z",
+      "local": "Stoke",
+      "visita": "Burnley",
+      "gl": 0,
+      "gv": 1
+     },
+     {
+      "fecha": "2022-10-05T18:45:00Z",
+      "local": "Burnley",
+      "visita": "Stoke",
+      "gl": 1,
+      "gv": 1
+     }
+    ]
    }
   },
   {
@@ -5779,7 +5830,22 @@
      "away": 5,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-01-24T15:00:00Z",
+      "local": "QPR",
+      "visita": "Wrexham",
+      "gl": 2,
+      "gv": 3
+     },
+     {
+      "fecha": "2025-09-13T14:00:00Z",
+      "local": "Wrexham",
+      "visita": "QPR",
+      "gl": 1,
+      "gv": 3
+     }
+    ]
    }
   },
   {
@@ -5989,7 +6055,36 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-04-14T19:00:00Z",
+      "local": "Southampton",
+      "visita": "Blackburn",
+      "gl": 3,
+      "gv": 0
+     },
+     {
+      "fecha": "2025-10-25T14:00:00Z",
+      "local": "Blackburn",
+      "visita": "Southampton",
+      "gl": 2,
+      "gv": 1
+     },
+     {
+      "fecha": "2024-04-06T14:00:00Z",
+      "local": "Blackburn",
+      "visita": "Southampton",
+      "gl": 0,
+      "gv": 0
+     },
+     {
+      "fecha": "2023-12-16T15:00:00Z",
+      "local": "Southampton",
+      "visita": "Blackburn",
+      "gl": 4,
+      "gv": 0
+     }
+    ]
    }
   },
   {
@@ -6417,7 +6512,36 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-02-14T17:45:00Z",
+      "local": "Excelsior",
+      "visita": "AZ",
+      "gl": 1,
+      "gv": 2
+     },
+     {
+      "fecha": "2026-01-21T17:45:00Z",
+      "local": "AZ",
+      "visita": "Excelsior",
+      "gl": 1,
+      "gv": 1
+     },
+     {
+      "fecha": "2024-03-10T11:15:00Z",
+      "local": "AZ",
+      "visita": "Excelsior",
+      "gl": 4,
+      "gv": 0
+     },
+     {
+      "fecha": "2023-11-04T17:45:00Z",
+      "local": "Excelsior",
+      "visita": "AZ",
+      "gl": 1,
+      "gv": 1
+     }
+    ]
    }
   },
   {
