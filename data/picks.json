@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T03:01:27.728833+00:00",
+ "generado": "2026-12-17T17:08:32.323683+00:00",
  "niveles": {
   "super": 85,
   "confiada": 75,
@@ -9966,7 +9966,29 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2023-01-26T17:45:00Z",
+      "local": "Groningen",
+      "visita": "Cambuur",
+      "gl": 0,
+      "gv": 1
+     },
+     {
+      "fecha": "2022-09-11T12:30:00Z",
+      "local": "Cambuur",
+      "visita": "Groningen",
+      "gl": 0,
+      "gv": 1
+     },
+     {
+      "fecha": "2022-05-15T12:30:00Z",
+      "local": "Groningen",
+      "visita": "Cambuur",
+      "gl": 2,
+      "gv": 3
+     }
+    ]
    }
   },
   {
@@ -10424,7 +10446,22 @@
      "away": 5,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2025-01-16T19:30:00Z",
+      "local": "Ipswich Town",
+      "visita": "Brighton Hove",
+      "gl": 0,
+      "gv": 2
+     },
+     {
+      "fecha": "2024-09-14T14:00:00Z",
+      "local": "Brighton Hove",
+      "visita": "Ipswich Town",
+      "gl": 0,
+      "gv": 0
+     }
+    ]
    }
   },
   {
@@ -10642,7 +10679,43 @@
      "away": 5,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2025-12-30T19:30:00Z",
+      "local": "Nottingham",
+      "visita": "Everton",
+      "gl": 0,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-12-06T15:00:00Z",
+      "local": "Everton",
+      "visita": "Nottingham",
+      "gl": 3,
+      "gv": 0
+     },
+     {
+      "fecha": "2025-04-12T14:00:00Z",
+      "local": "Nottingham",
+      "visita": "Everton",
+      "gl": 0,
+      "gv": 1
+     },
+     {
+      "fecha": "2024-12-29T15:00:00Z",
+      "local": "Everton",
+      "visita": "Nottingham",
+      "gl": 0,
+      "gv": 2
+     },
+     {
+      "fecha": "2024-04-21T12:30:00Z",
+      "local": "Everton",
+      "visita": "Nottingham",
+      "gl": 2,
+      "gv": 0
+     }
+    ]
    }
   },
   {
@@ -10860,7 +10933,22 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-01-17T15:00:00Z",
+      "local": "Sunderland",
+      "visita": "Crystal Palace",
+      "gl": 2,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-09-13T14:00:00Z",
+      "local": "Crystal Palace",
+      "visita": "Sunderland",
+      "gl": 0,
+      "gv": 0
+     }
+    ]
    }
   },
   {
@@ -11078,7 +11166,43 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-05-17T18:45:00Z",
+      "local": "Cagliari",
+      "visita": "Torino",
+      "gl": 2,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-12-27T14:00:00Z",
+      "local": "Torino",
+      "visita": "Cagliari",
+      "gl": 1,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-01-24T19:45:00Z",
+      "local": "Torino",
+      "visita": "Cagliari",
+      "gl": 2,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-10-20T16:00:00Z",
+      "local": "Cagliari",
+      "visita": "Torino",
+      "gl": 3,
+      "gv": 2
+     },
+     {
+      "fecha": "2024-01-26T19:45:00Z",
+      "local": "Cagliari",
+      "visita": "Torino",
+      "gl": 1,
+      "gv": 2
+     }
+    ]
    }
   },
   {
