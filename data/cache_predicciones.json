@@ -1,187 +1,4 @@
 {
- "560690": {
-  "obtenido": "2026-12-10T01:22:01.140846+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-01-01T17:30:00Z",
-    "local": "Liverpool",
-    "visita": "Leeds United",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-12-06T17:30:00Z",
-    "local": "Leeds United",
-    "visita": "Liverpool",
-    "gl": 3,
-    "gv": 3
-   },
-   {
-    "fecha": "2023-04-17T19:00:00Z",
-    "local": "Leeds United",
-    "visita": "Liverpool",
-    "gl": 1,
-    "gv": 6
-   },
-   {
-    "fecha": "2022-10-29T18:45:00Z",
-    "local": "Liverpool",
-    "visita": "Leeds United",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2022-02-23T19:45:00Z",
-    "local": "Liverpool",
-    "visita": "Leeds United",
-    "gl": 6,
-    "gv": 0
-   }
-  ]
- },
- "560691": {
-  "obtenido": "2026-12-10T01:22:01.140846+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-04-18T11:30:00Z",
-    "local": "Brentford",
-    "visita": "Fulham",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-09-20T19:00:00Z",
-    "local": "Fulham",
-    "visita": "Brentford",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-05-18T14:00:00Z",
-    "local": "Brentford",
-    "visita": "Fulham",
-    "gl": 2,
-    "gv": 3
-   },
-   {
-    "fecha": "2024-11-04T20:00:00Z",
-    "local": "Fulham",
-    "visita": "Brentford",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-05-04T14:00:00Z",
-    "local": "Brentford",
-    "visita": "Fulham",
-    "gl": 0,
-    "gv": 0
-   }
-  ]
- },
- "562008": {
-  "obtenido": "2026-12-10T01:22:01.140846+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-02-28T12:30:00Z",
-    "local": "Derby County",
-    "visita": "Blackburn",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-11-08T12:30:00Z",
-    "local": "Blackburn",
-    "visita": "Derby County",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-03-08T15:00:00Z",
-    "local": "Derby County",
-    "visita": "Blackburn",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-08-09T19:00:00Z",
-    "local": "Blackburn",
-    "visita": "Derby County",
-    "gl": 4,
-    "gv": 2
-   },
-   {
-    "fecha": "2022-03-15T19:45:00Z",
-    "local": "Blackburn",
-    "visita": "Derby County",
-    "gl": 3,
-    "gv": 1
-   }
-  ]
- },
- "562009": {
-  "obtenido": "2026-12-10T01:22:01.140846+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-02T11:30:00Z",
-    "local": "Portsmouth",
-    "visita": "Birmingham",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-11-01T15:00:00Z",
-    "local": "Birmingham",
-    "visita": "Portsmouth",
-    "gl": 4,
-    "gv": 0
-   }
-  ]
- },
- "562010": {
-  "obtenido": "2026-12-10T01:22:01.140846+00:00",
-  "h2h": [
-   {
-    "fecha": "2025-04-21T16:30:00Z",
-    "local": "Burnley",
-    "visita": "Sheffield Utd",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-12-26T15:00:00Z",
-    "local": "Sheffield Utd",
-    "visita": "Burnley",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "fecha": "2024-04-20T14:00:00Z",
-    "local": "Sheffield Utd",
-    "visita": "Burnley",
-    "gl": 1,
-    "gv": 4
-   },
-   {
-    "fecha": "2023-12-02T15:00:00Z",
-    "local": "Burnley",
-    "visita": "Sheffield Utd",
-    "gl": 5,
-    "gv": 0
-   },
-   {
-    "fecha": "2023-04-10T19:00:00Z",
-    "local": "Burnley",
-    "visita": "Sheffield Utd",
-    "gl": 2,
-    "gv": 0
-   }
-  ]
- },
- "562011": {
-  "obtenido": "2026-12-10T01:22:01.140846+00:00",
-  "h2h": []
- },
  "564784": {
   "obtenido": "2026-12-10T11:06:14.671892+00:00",
   "h2h": [
@@ -2094,6 +1911,210 @@
     "visita": "Gil Vicente",
     "gl": 0,
     "gv": 4
+   }
+  ]
+ },
+ "558481": {
+  "obtenido": "2026-12-17T03:01:27.728833+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-03-01T19:45:00Z",
+    "local": "Roma",
+    "visita": "Juventus",
+    "gl": 3,
+    "gv": 3
+   },
+   {
+    "fecha": "2025-12-20T19:45:00Z",
+    "local": "Juventus",
+    "visita": "Roma",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-04-06T18:45:00Z",
+    "local": "Roma",
+    "visita": "Juventus",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-09-01T18:45:00Z",
+    "local": "Juventus",
+    "visita": "Roma",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-05-05T18:45:00Z",
+    "local": "Roma",
+    "visita": "Juventus",
+    "gl": 1,
+    "gv": 1
+   }
+  ]
+ },
+ "564793": {
+  "obtenido": "2026-12-17T03:01:27.728833+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-01-18T20:00:00Z",
+    "local": "Real Sociedad",
+    "visita": "Barça",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-09-28T16:30:00Z",
+    "local": "Barça",
+    "visita": "Real Sociedad",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-03-02T15:15:00Z",
+    "local": "Barça",
+    "visita": "Real Sociedad",
+    "gl": 4,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-11-10T20:00:00Z",
+    "local": "Real Sociedad",
+    "visita": "Barça",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-05-13T19:00:00Z",
+    "local": "Barça",
+    "visita": "Real Sociedad",
+    "gl": 2,
+    "gv": 0
+   }
+  ]
+ },
+ "558799": {
+  "obtenido": "2026-12-17T03:01:27.728833+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-01T15:45:00Z",
+    "local": "Heerenveen",
+    "visita": "Utrecht",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-09-28T12:30:00Z",
+    "local": "Utrecht",
+    "visita": "Heerenveen",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-03-30T10:15:00Z",
+    "local": "Utrecht",
+    "visita": "Heerenveen",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-08-17T14:30:00Z",
+    "local": "Heerenveen",
+    "visita": "Utrecht",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-04-07T18:00:00Z",
+    "local": "Heerenveen",
+    "visita": "Utrecht",
+    "gl": 2,
+    "gv": 3
+   }
+  ]
+ },
+ "567391": {
+  "obtenido": "2026-12-17T03:01:27.728833+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-14T15:30:00Z",
+    "local": "Casa Pia",
+    "visita": "Arouca",
+    "gl": 3,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-09-14T17:00:00Z",
+    "local": "Arouca",
+    "visita": "Casa Pia",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-05-04T17:00:00Z",
+    "local": "Arouca",
+    "visita": "Casa Pia",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-12-20T20:15:00Z",
+    "local": "Casa Pia",
+    "visita": "Arouca",
+    "gl": 3,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-02-18T15:30:00Z",
+    "local": "Casa Pia",
+    "visita": "Arouca",
+    "gl": 1,
+    "gv": 0
+   }
+  ]
+ },
+ "558798": {
+  "obtenido": "2026-12-17T03:01:27.728833+00:00",
+  "h2h": []
+ },
+ "558484": {
+  "obtenido": "2026-12-17T03:01:27.728833+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-01-18T14:00:00Z",
+    "local": "Bologna",
+    "visita": "Fiorentina",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-10-26T17:00:00Z",
+    "local": "Fiorentina",
+    "visita": "Bologna",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-05-18T18:45:00Z",
+    "local": "Fiorentina",
+    "visita": "Bologna",
+    "gl": 3,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-12-15T14:00:00Z",
+    "local": "Bologna",
+    "visita": "Fiorentina",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-02-14T18:00:00Z",
+    "local": "Bologna",
+    "visita": "Fiorentina",
+    "gl": 2,
+    "gv": 0
    }
   ]
  }

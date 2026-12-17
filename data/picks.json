@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T20:12:10.227410+00:00",
+ "generado": "2026-12-17T03:01:27.728833+00:00",
  "niveles": {
   "super": 85,
   "confiada": 75,
@@ -8215,7 +8215,43 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-03-01T19:45:00Z",
+      "local": "Roma",
+      "visita": "Juventus",
+      "gl": 3,
+      "gv": 3
+     },
+     {
+      "fecha": "2025-12-20T19:45:00Z",
+      "local": "Juventus",
+      "visita": "Roma",
+      "gl": 2,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-04-06T18:45:00Z",
+      "local": "Roma",
+      "visita": "Juventus",
+      "gl": 1,
+      "gv": 1
+     },
+     {
+      "fecha": "2024-09-01T18:45:00Z",
+      "local": "Juventus",
+      "visita": "Roma",
+      "gl": 0,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-05-05T18:45:00Z",
+      "local": "Roma",
+      "visita": "Juventus",
+      "gl": 1,
+      "gv": 1
+     }
+    ]
    }
   },
   {
@@ -8440,7 +8476,43 @@
      "away": 5,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-01-18T20:00:00Z",
+      "local": "Real Sociedad",
+      "visita": "Barça",
+      "gl": 2,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-09-28T16:30:00Z",
+      "local": "Barça",
+      "visita": "Real Sociedad",
+      "gl": 2,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-03-02T15:15:00Z",
+      "local": "Barça",
+      "visita": "Real Sociedad",
+      "gl": 4,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-11-10T20:00:00Z",
+      "local": "Real Sociedad",
+      "visita": "Barça",
+      "gl": 1,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-05-13T19:00:00Z",
+      "local": "Barça",
+      "visita": "Real Sociedad",
+      "gl": 2,
+      "gv": 0
+     }
+    ]
    }
   },
   {
@@ -8680,7 +8752,43 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-02-01T15:45:00Z",
+      "local": "Heerenveen",
+      "visita": "Utrecht",
+      "gl": 1,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-09-28T12:30:00Z",
+      "local": "Utrecht",
+      "visita": "Heerenveen",
+      "gl": 2,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-03-30T10:15:00Z",
+      "local": "Utrecht",
+      "visita": "Heerenveen",
+      "gl": 2,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-08-17T14:30:00Z",
+      "local": "Heerenveen",
+      "visita": "Utrecht",
+      "gl": 1,
+      "gv": 1
+     },
+     {
+      "fecha": "2024-04-07T18:00:00Z",
+      "local": "Heerenveen",
+      "visita": "Utrecht",
+      "gl": 2,
+      "gv": 3
+     }
+    ]
    }
   },
   {
@@ -8913,7 +9021,43 @@
      "away": 5,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-02-14T15:30:00Z",
+      "local": "Casa Pia",
+      "visita": "Arouca",
+      "gl": 3,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-09-14T17:00:00Z",
+      "local": "Arouca",
+      "visita": "Casa Pia",
+      "gl": 0,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-05-04T17:00:00Z",
+      "local": "Arouca",
+      "visita": "Casa Pia",
+      "gl": 0,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-12-20T20:15:00Z",
+      "local": "Casa Pia",
+      "visita": "Arouca",
+      "gl": 3,
+      "gv": 1
+     },
+     {
+      "fecha": "2024-02-18T15:30:00Z",
+      "local": "Casa Pia",
+      "visita": "Arouca",
+      "gl": 1,
+      "gv": 0
+     }
+    ]
    }
   },
   {
@@ -9342,7 +9486,43 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-01-18T14:00:00Z",
+      "local": "Bologna",
+      "visita": "Fiorentina",
+      "gl": 1,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-10-26T17:00:00Z",
+      "local": "Fiorentina",
+      "visita": "Bologna",
+      "gl": 2,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-05-18T18:45:00Z",
+      "local": "Fiorentina",
+      "visita": "Bologna",
+      "gl": 3,
+      "gv": 2
+     },
+     {
+      "fecha": "2024-12-15T14:00:00Z",
+      "local": "Bologna",
+      "visita": "Fiorentina",
+      "gl": 1,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-02-14T18:00:00Z",
+      "local": "Bologna",
+      "visita": "Fiorentina",
+      "gl": 2,
+      "gv": 0
+     }
+    ]
    }
   },
   {
@@ -14182,6 +14362,224 @@
     },
     "penal": {
      "home": 5,
+     "away": 0,
+     "global": 0
+    },
+    "h2h": []
+   }
+  },
+  {
+   "id": 567389,
+   "fecha": "2026-12-20T20:30:00Z",
+   "liga": {
+    "id": "PPL",
+    "nombre": "Primeira Liga",
+    "pais": "Portugal",
+    "logo": "https://crests.football-data.org/PPL.png"
+   },
+   "local": {
+    "id": 5530,
+    "nombre": "Santa Clara",
+    "logo": "https://crests.football-data.org/5530.png"
+   },
+   "visitante": {
+    "id": 5543,
+    "nombre": "Vitória SC",
+    "logo": "https://crests.football-data.org/5543.png"
+   },
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 74,
+     "texto": "Santa Clara gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "menos25",
+     "lado": null,
+     "prob": 70,
+     "texto": "Menos de 2.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "por_nivel": {
+    "media": [
+     {
+      "mercado": "doble",
+      "lado": "home",
+      "prob": 74,
+      "texto": "Santa Clara gana o empata",
+      "nivel": "media"
+     },
+     {
+      "mercado": "menos25",
+      "lado": null,
+      "prob": 70,
+      "texto": "Menos de 2.5 goles",
+      "nivel": "media"
+     }
+    ],
+    "confiada": [],
+    "super": [
+     {
+      "mercado": "menos35",
+      "lado": null,
+      "prob": 87,
+      "texto": "Menos de 3.5 goles",
+      "nivel": "super"
+     }
+    ]
+   },
+   "nivel_max": "media",
+   "analisis": {
+    "percent": {
+     "home": 43.0,
+     "draw": 31.0,
+     "away": 26.0
+    },
+    "mas15": 57.3,
+    "menos35": 87.1,
+    "mas25": 30.2,
+    "ambos": 37.2,
+    "goles_esp": {
+     "home": 1.12,
+     "away": 0.8
+    },
+    "ultimos5": {
+     "home": 47,
+     "away": 40
+    },
+    "forma": {
+     "home": 54,
+     "away": 46
+    },
+    "gf": {
+     "home": 1.43,
+     "away": 1.0
+    },
+    "gc": {
+     "home": 0.86,
+     "away": 1.0
+    },
+    "jugados": {
+     "home": 14,
+     "away": 14
+    },
+    "mercados": {
+     "h": 43.0,
+     "x": 31.0,
+     "a": 26.0,
+     "dc": {
+      "1x": 74.0,
+      "x2": 57.0,
+      "12": 69.0
+     },
+     "dnb": {
+      "h": 62.3,
+      "a": 37.7
+     },
+     "mas": {
+      "0": 85.4,
+      "1": 57.3,
+      "2": 30.2,
+      "3": 12.9,
+      "4": 4.6
+     },
+     "btts": 37.2,
+     "mas_local": {
+      "0": 67.4,
+      "1": 30.9,
+      "2": 10.4
+     },
+     "mas_visita": {
+      "0": 55.1,
+      "1": 19.2,
+      "2": 4.8
+     },
+     "marcadores": [
+      [
+       "1-0",
+       16.4
+      ],
+      [
+       "0-0",
+       14.6
+      ],
+      [
+       "1-1",
+       13.1
+      ],
+      [
+       "0-1",
+       11.7
+      ],
+      [
+       "2-0",
+       9.2
+      ]
+     ]
+    },
+    "mercados_1t": {
+     "h": 37.1,
+     "x": 49.3,
+     "a": 13.7,
+     "dc": {
+      "1x": 86.3,
+      "x2": 62.9,
+      "12": 50.7
+     },
+     "mas": {
+      "0": 57.6,
+      "1": 21.2,
+      "2": 5.6,
+      "3": 1.1,
+      "4": 0.2
+     },
+     "btts": 10.3,
+     "mas_local": {
+      "0": 44.9,
+      "1": 12.1,
+      "2": 2.3
+     },
+     "mas_visita": {
+      "0": 23.0,
+      "1": 2.9,
+      "2": 0.2
+     },
+     "marcadores": [
+      [
+       "0-0",
+       42.4
+      ],
+      [
+       "1-0",
+       25.3
+      ],
+      [
+       "0-1",
+       11.1
+      ],
+      [
+       "2-0",
+       7.5
+      ],
+      [
+       "1-1",
+       6.6
+      ]
+     ],
+     "goles_esp": {
+      "home": 0.6,
+      "away": 0.26
+     },
+     "jugados": {
+      "home": 14,
+      "away": 14
+     }
+    },
+    "penal": {
+     "home": 0,
      "away": 0,
      "global": 0
     },
