@@ -1,146 +1,6 @@
 {
  "partidos": [
   {
-   "id": 559629,
-   "fecha": "2026-11-22T19:45:00Z",
-   "liga": "Ligue 1",
-   "local": "Marseille",
-   "visitante": "Le Mans",
-   "picks": [
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 72,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "1x2",
-     "lado": "home",
-     "prob": 69,
-     "texto": "Gana: Marseille",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 88,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 86,
-     "texto": "Marseille gana o empata",
-     "nivel": "super",
-     "acierto": false
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-3"
-  },
-  {
-   "id": 564753,
-   "fecha": "2026-11-22T20:00:00Z",
-   "liga": "LaLiga",
-   "local": "Getafe",
-   "visitante": "Atleti",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 84,
-     "texto": "Atleti gana o empata",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 80,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 67,
-     "texto": "Más de 1.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "0-3"
-  },
-  {
-   "id": 555096,
-   "fecha": "2026-11-22T21:30:00Z",
-   "liga": "Brasileirão Serie A",
-   "local": "Fluminense",
-   "visitante": "Mirassol",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 82,
-     "texto": "Fluminense gana o empata",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 76,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 70,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-0"
-  },
-  {
-   "id": 555094,
-   "fecha": "2026-11-22T22:30:00Z",
-   "liga": "Brasileirão Serie A",
-   "local": "Bragantino",
-   "visitante": "Vasco da Gama",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 74,
-     "texto": "Más de 1.5 goles",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 71,
-     "texto": "Bragantino gana o empata",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-0"
-  },
-  {
    "id": 558519,
    "fecha": "2026-11-23T19:45:00Z",
    "liga": "Serie A",
@@ -13675,47 +13535,178 @@
     }
    ],
    "estado": "pendiente"
+  },
+  {
+   "id": 567383,
+   "fecha": "2026-12-21T18:45:00Z",
+   "liga": "Primeira Liga",
+   "local": "Rio Ave",
+   "visitante": "SL Benfica",
+   "picks": [
+    {
+     "mercado": "1x2",
+     "lado": "away",
+     "prob": 85,
+     "texto": "Gana: SL Benfica",
+     "nivel": "super"
+    },
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 77,
+     "texto": "Más de 2.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 91,
+     "texto": "Más de 1.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 560701,
+   "fecha": "2026-12-21T20:00:00Z",
+   "liga": "Premier League",
+   "local": "Chelsea",
+   "visitante": "Aston Villa",
+   "picks": [
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 77,
+     "texto": "Más de 2.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "btts_si",
+     "lado": null,
+     "prob": 75,
+     "texto": "Ambos equipos marcan",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 67,
+     "texto": "Chelsea gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 91,
+     "texto": "Más de 1.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 564788,
+   "fecha": "2026-12-21T20:00:00Z",
+   "liga": "LaLiga",
+   "local": "Athletic",
+   "visitante": "Real Betis",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 78,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 71,
+     "texto": "Athletic gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 68,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 567387,
+   "fecha": "2026-12-21T20:45:00Z",
+   "liga": "Primeira Liga",
+   "local": "Famalicão",
+   "visitante": "Porto",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 82,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "1x2",
+     "lado": "away",
+     "prob": 70,
+     "texto": "Gana: Porto",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 88,
+     "texto": "Porto gana o empata",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
   }
  ],
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 464,
-    "aciertos": 311
+    "total": 458,
+    "aciertos": 307
    },
    "confiada": {
-    "total": 362,
-    "aciertos": 278
+    "total": 358,
+    "aciertos": 275
    },
    "super": {
-    "total": 170,
-    "aciertos": 132
+    "total": 168,
+    "aciertos": 131
    }
   },
   "por_mercado": {
    "mas25": {
-    "total": 109,
-    "aciertos": 72
-   },
-   "1x2": {
-    "total": 57,
-    "aciertos": 27
-   },
-   "mas15": {
-    "total": 293,
-    "aciertos": 233
-   },
-   "doble": {
-    "total": 286,
-    "aciertos": 217
-   },
-   "menos35": {
-    "total": 153,
-    "aciertos": 110
+    "total": 108,
+    "aciertos": 71
    },
    "btts_si": {
     "total": 75,
     "aciertos": 49
+   },
+   "mas15": {
+    "total": 289,
+    "aciertos": 231
+   },
+   "menos35": {
+    "total": 151,
+    "aciertos": 108
+   },
+   "doble": {
+    "total": 282,
+    "aciertos": 214
+   },
+   "1x2": {
+    "total": 56,
+    "aciertos": 27
    },
    "menos25": {
     "total": 15,
