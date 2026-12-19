@@ -11703,24 +11703,28 @@
      "lado": "home",
      "prob": 83,
      "texto": "Brentford gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": false
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 76,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 70,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-4"
   },
   {
    "id": 562014,
@@ -11734,17 +11738,20 @@
      "lado": null,
      "prob": 83,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 68,
      "texto": "Cardiff gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-4"
   },
   {
    "id": 562016,
@@ -11758,17 +11765,20 @@
      "lado": "home",
      "prob": 74,
      "texto": "Millwall gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 74,
      "texto": "Más de 1.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-1"
   },
   {
    "id": 562022,
@@ -11782,17 +11792,20 @@
      "lado": null,
      "prob": 83,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 71,
      "texto": "Birmingham gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "0-2"
   },
   {
    "id": 562023,
@@ -11806,24 +11819,28 @@
      "lado": null,
      "prob": 80,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "1x2",
      "lado": "home",
      "prob": 67,
      "texto": "Gana: Swansea",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 86,
      "texto": "Swansea gana o empata",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-1"
   },
   {
    "id": 562024,
@@ -11837,24 +11854,28 @@
      "lado": null,
      "prob": 78,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 66,
      "texto": "Bolton gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 67,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "3-2"
   },
   {
    "id": 564797,
@@ -11868,31 +11889,36 @@
      "lado": "home",
      "prob": 79,
      "texto": "Sevilla FC gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "mas25",
      "lado": null,
      "prob": 74,
      "texto": "Más de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "btts_si",
      "lado": null,
      "prob": 69,
      "texto": "Ambos equipos marcan",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 90,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "4-0"
   },
   {
    "id": 558480,
@@ -12431,7 +12457,7 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 76,
+     "prob": 75,
      "texto": "Liverpool gana o empata",
      "nivel": "confiada"
     },
@@ -12476,7 +12502,7 @@
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 70,
+     "prob": 71,
      "texto": "Menos de 3.5 goles",
      "nivel": "media"
     }
@@ -12775,13 +12801,6 @@
      "prob": 79,
      "texto": "Rayo Vallecano gana o empata",
      "nivel": "confiada"
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 65,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media"
     }
    ],
    "estado": "pendiente"
@@ -12941,7 +12960,7 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 70,
+     "prob": 69,
      "texto": "Sunderland gana o empata",
      "nivel": "media"
     },
@@ -13251,9 +13270,9 @@
     {
      "mercado": "doble",
      "lado": "away",
-     "prob": 75,
+     "prob": 74,
      "texto": "Levante gana o empata",
-     "nivel": "confiada"
+     "nivel": "media"
     },
     {
      "mercado": "mas15",
@@ -13273,17 +13292,17 @@
    "visitante": "Elche",
    "picks": [
     {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 77,
+     "texto": "Alavés gana o empata",
+     "nivel": "confiada"
+    },
+    {
      "mercado": "mas15",
      "lado": null,
      "prob": 77,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 76,
-     "texto": "Alavés gana o empata",
      "nivel": "confiada"
     },
     {
@@ -13451,7 +13470,7 @@
     {
      "mercado": "doble",
      "lado": "away",
-     "prob": 86,
+     "prob": 85,
      "texto": "Real Madrid gana o empata",
      "nivel": "super"
     }
@@ -13575,7 +13594,7 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 71,
+     "prob": 72,
      "texto": "Athletic gana o empata",
      "nivel": "media"
     },
@@ -13686,41 +13705,41 @@
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 468,
-    "aciertos": 316
+    "total": 478,
+    "aciertos": 320
    },
    "confiada": {
-    "total": 357,
-    "aciertos": 276
+    "total": 364,
+    "aciertos": 282
    },
    "super": {
-    "total": 171,
-    "aciertos": 134
+    "total": 173,
+    "aciertos": 136
    }
   },
   "por_mercado": {
    "mas15": {
-    "total": 292,
-    "aciertos": 234
+    "total": 299,
+    "aciertos": 241
    },
    "doble": {
-    "total": 286,
-    "aciertos": 218
+    "total": 293,
+    "aciertos": 222
    },
    "menos35": {
-    "total": 151,
+    "total": 153,
     "aciertos": 109
    },
    "mas25": {
-    "total": 110,
-    "aciertos": 72
+    "total": 111,
+    "aciertos": 73
    },
    "btts_si": {
-    "total": 76,
+    "total": 77,
     "aciertos": 51
    },
    "1x2": {
-    "total": 58,
+    "total": 59,
     "aciertos": 29
    },
    "menos25": {
