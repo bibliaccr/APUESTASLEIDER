@@ -12842,17 +12842,20 @@
      "lado": null,
      "prob": 81,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 71,
      "texto": "NEC gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "3-0"
   },
   {
    "id": 558484,
@@ -12866,24 +12869,28 @@
      "lado": null,
      "prob": 76,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 70,
      "texto": "Bologna gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 71,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-3"
   },
   {
    "id": 564795,
@@ -12897,24 +12904,28 @@
      "lado": null,
      "prob": 80,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 79,
      "texto": "Rayo Vallecano gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 65,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "3-2"
   },
   {
    "id": 558792,
@@ -12928,24 +12939,28 @@
      "lado": null,
      "prob": 87,
      "texto": "Más de 2.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     },
     {
      "mercado": "btts_si",
      "lado": null,
      "prob": 84,
      "texto": "Ambos equipos marcan",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 65,
      "texto": "Groningen gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-2"
   },
   {
    "id": 558797,
@@ -12959,31 +12974,36 @@
      "lado": null,
      "prob": 74,
      "texto": "Más de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "btts_si",
      "lado": null,
      "prob": 72,
      "texto": "Ambos equipos marcan",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 71,
      "texto": "Twente gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 90,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-4"
   },
   {
    "id": 560693,
@@ -13350,7 +13370,7 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 73,
+     "prob": 72,
      "texto": "Genoa gana o empata",
      "nivel": "media"
     },
@@ -13381,9 +13401,9 @@
     {
      "mercado": "doble",
      "lado": "away",
-     "prob": 75,
+     "prob": 74,
      "texto": "Levante gana o empata",
-     "nivel": "confiada"
+     "nivel": "media"
     },
     {
      "mercado": "mas15",
@@ -13581,7 +13601,7 @@
     {
      "mercado": "doble",
      "lado": "away",
-     "prob": 86,
+     "prob": 85,
      "texto": "Real Madrid gana o empata",
      "nivel": "super"
     }
@@ -13816,38 +13836,38 @@
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 515,
-    "aciertos": 342
+    "total": 523,
+    "aciertos": 348
    },
    "confiada": {
-    "total": 391,
-    "aciertos": 307
+    "total": 396,
+    "aciertos": 312
    },
    "super": {
-    "total": 187,
-    "aciertos": 149
+    "total": 189,
+    "aciertos": 151
    }
   },
   "por_mercado": {
    "mas15": {
-    "total": 319,
-    "aciertos": 258
+    "total": 323,
+    "aciertos": 262
    },
    "doble": {
-    "total": 317,
-    "aciertos": 243
+    "total": 322,
+    "aciertos": 248
    },
    "menos35": {
-    "total": 165,
+    "total": 167,
     "aciertos": 119
    },
    "mas25": {
-    "total": 117,
-    "aciertos": 77
+    "total": 119,
+    "aciertos": 79
    },
    "btts_si": {
-    "total": 82,
-    "aciertos": 54
+    "total": 84,
+    "aciertos": 56
    },
    "1x2": {
     "total": 65,

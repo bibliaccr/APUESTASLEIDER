@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T01:41:02.845732+00:00",
+ "generado": "2026-12-20T15:59:52.013809+00:00",
  "niveles": {
   "super": 85,
   "confiada": 75,
@@ -8,3357 +8,6 @@
  "llamadas_usadas": 10,
  "avisos": [],
  "partidos": [
-  {
-   "id": 558798,
-   "fecha": "2026-12-20T11:15:00Z",
-   "liga": {
-    "id": "DED",
-    "nombre": "Eredivisie",
-    "pais": "Países Bajos",
-    "logo": "https://crests.football-data.org/ED.png"
-   },
-   "local": {
-    "id": 1915,
-    "nombre": "NEC",
-    "logo": "https://crests.football-data.org/1915.png"
-   },
-   "visitante": {
-    "id": 680,
-    "nombre": "Den Haag",
-    "logo": "https://crests.football-data.org/680.png"
-   },
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 81,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 71,
-     "texto": "NEC gana o empata",
-     "nivel": "media"
-    }
-   ],
-   "por_nivel": {
-    "media": [
-     {
-      "mercado": "doble",
-      "lado": "home",
-      "prob": 71,
-      "texto": "NEC gana o empata",
-      "nivel": "media"
-     }
-    ],
-    "confiada": [
-     {
-      "mercado": "mas15",
-      "lado": null,
-      "prob": 81,
-      "texto": "Más de 1.5 goles",
-      "nivel": "confiada"
-     }
-    ],
-    "super": []
-   },
-   "nivel_max": "confiada",
-   "analisis": {
-    "percent": {
-     "home": 47.4,
-     "draw": 23.4,
-     "away": 29.2
-    },
-    "mas15": 81.3,
-    "menos35": 62.8,
-    "mas25": 59.6,
-    "ambos": 60.9,
-    "goles_esp": {
-     "home": 1.75,
-     "away": 1.33
-    },
-    "ultimos5": {
-     "home": 60,
-     "away": 27
-    },
-    "forma": {
-     "home": 69,
-     "away": 31
-    },
-    "gf": {
-     "home": 1.56,
-     "away": 1.27
-    },
-    "gc": {
-     "home": 1.62,
-     "away": 2.13
-    },
-    "jugados": {
-     "home": 16,
-     "away": 15
-    },
-    "mercados": {
-     "h": 47.4,
-     "x": 23.4,
-     "a": 29.2,
-     "dc": {
-      "1x": 70.8,
-      "x2": 52.6,
-      "12": 76.6
-     },
-     "dnb": {
-      "h": 61.9,
-      "a": 38.1
-     },
-     "mas": {
-      "0": 95.4,
-      "1": 81.3,
-      "2": 59.6,
-      "3": 37.2,
-      "4": 19.9
-     },
-     "btts": 60.9,
-     "mas_local": {
-      "0": 82.7,
-      "1": 52.3,
-      "2": 25.7
-     },
-     "mas_visita": {
-      "0": 73.6,
-      "1": 38.4,
-      "2": 15.0
-     },
-     "marcadores": [
-      [
-       "1-1",
-       10.7
-      ],
-      [
-       "2-1",
-       9.4
-      ],
-      [
-       "1-0",
-       8.0
-      ],
-      [
-       "1-2",
-       7.1
-      ],
-      [
-       "2-0",
-       7.0
-      ]
-     ]
-    },
-    "mercados_1t": {
-     "h": 41.7,
-     "x": 36.1,
-     "a": 22.3,
-     "dc": {
-      "1x": 77.7,
-      "x2": 58.3,
-      "12": 63.9
-     },
-     "mas": {
-      "0": 77.5,
-      "1": 44.0,
-      "2": 18.9,
-      "3": 6.5,
-      "4": 1.8
-     },
-     "btts": 26.3,
-     "mas_local": {
-      "0": 59.8,
-      "1": 23.2,
-      "2": 6.5
-     },
-     "mas_visita": {
-      "0": 44.0,
-      "1": 11.5,
-      "2": 2.1
-     },
-     "marcadores": [
-      [
-       "0-0",
-       22.5
-      ],
-      [
-       "1-0",
-       20.5
-      ],
-      [
-       "0-1",
-       13.0
-      ],
-      [
-       "1-1",
-       11.9
-      ],
-      [
-       "2-0",
-       9.4
-      ]
-     ],
-     "goles_esp": {
-      "home": 0.91,
-      "away": 0.58
-     },
-     "jugados": {
-      "home": 16,
-      "away": 15
-     }
-    },
-    "penal": {
-     "home": 0,
-     "away": 5,
-     "global": 0
-    },
-    "h2h": []
-   }
-  },
-  {
-   "id": 558484,
-   "fecha": "2026-12-20T11:30:00Z",
-   "liga": {
-    "id": "SA",
-    "nombre": "Serie A",
-    "pais": "Italia",
-    "logo": "https://crests.football-data.org/c111.png"
-   },
-   "local": {
-    "id": 99,
-    "nombre": "Fiorentina",
-    "logo": "https://crests.football-data.org/99.png"
-   },
-   "visitante": {
-    "id": 103,
-    "nombre": "Bologna",
-    "logo": "https://crests.football-data.org/103.png"
-   },
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 76,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 70,
-     "texto": "Bologna gana o empata",
-     "nivel": "media"
-    }
-   ],
-   "por_nivel": {
-    "media": [
-     {
-      "mercado": "menos35",
-      "lado": null,
-      "prob": 71,
-      "texto": "Menos de 3.5 goles",
-      "nivel": "media"
-     },
-     {
-      "mercado": "doble",
-      "lado": "away",
-      "prob": 70,
-      "texto": "Bologna gana o empata",
-      "nivel": "media"
-     }
-    ],
-    "confiada": [
-     {
-      "mercado": "mas15",
-      "lado": null,
-      "prob": 76,
-      "texto": "Más de 1.5 goles",
-      "nivel": "confiada"
-     }
-    ],
-    "super": []
-   },
-   "nivel_max": "confiada",
-   "analisis": {
-    "percent": {
-     "home": 29.5,
-     "draw": 25.2,
-     "away": 45.2
-    },
-    "mas15": 75.6,
-    "menos35": 70.8,
-    "mas25": 51.3,
-    "ambos": 54.6,
-    "goles_esp": {
-     "home": 1.19,
-     "away": 1.53
-    },
-    "ultimos5": {
-     "home": 27,
-     "away": 53
-    },
-    "forma": {
-     "home": 33,
-     "away": 67
-    },
-    "gf": {
-     "home": 1.33,
-     "away": 1.27
-    },
-    "gc": {
-     "home": 2.07,
-     "away": 1.13
-    },
-    "jugados": {
-     "home": 15,
-     "away": 15
-    },
-    "mercados": {
-     "h": 29.5,
-     "x": 25.2,
-     "a": 45.2,
-     "dc": {
-      "1x": 54.8,
-      "x2": 70.5,
-      "12": 74.8
-     },
-     "dnb": {
-      "h": 39.5,
-      "a": 60.5
-     },
-     "mas": {
-      "0": 93.5,
-      "1": 75.6,
-      "2": 51.3,
-      "3": 29.2,
-      "4": 14.1
-     },
-     "btts": 54.6,
-     "mas_local": {
-      "0": 69.6,
-      "1": 33.4,
-      "2": 11.9
-     },
-     "mas_visita": {
-      "0": 78.5,
-      "1": 45.4,
-      "2": 20.0
-     },
-     "marcadores": [
-      [
-       "1-1",
-       12.0
-      ],
-      [
-       "0-1",
-       10.0
-      ],
-      [
-       "1-2",
-       9.2
-      ],
-      [
-       "1-0",
-       7.8
-      ],
-      [
-       "0-2",
-       7.7
-      ]
-     ]
-    },
-    "mercados_1t": {
-     "h": 17.6,
-     "x": 42.6,
-     "a": 39.9,
-     "dc": {
-      "1x": 60.1,
-      "x2": 82.4,
-      "12": 57.4
-     },
-     "mas": {
-      "0": 67.3,
-      "1": 30.8,
-      "2": 10.3,
-      "3": 2.7,
-      "4": 0.6
-     },
-     "btts": 16.7,
-     "mas_local": {
-      "0": 32.1,
-      "1": 5.8,
-      "2": 0.7
-     },
-     "mas_visita": {
-      "0": 51.9,
-      "1": 16.7,
-      "2": 3.8
-     },
-     "marcadores": [
-      [
-       "0-0",
-       32.7
-      ],
-      [
-       "0-1",
-       23.9
-      ],
-      [
-       "1-0",
-       12.6
-      ],
-      [
-       "1-1",
-       9.3
-      ],
-      [
-       "0-2",
-       8.8
-      ]
-     ],
-     "goles_esp": {
-      "home": 0.39,
-      "away": 0.73
-     },
-     "jugados": {
-      "home": 15,
-      "away": 15
-     }
-    },
-    "penal": {
-     "home": 5,
-     "away": 0,
-     "global": 0
-    },
-    "h2h": [
-     {
-      "fecha": "2026-01-18T14:00:00Z",
-      "local": "Bologna",
-      "visita": "Fiorentina",
-      "gl": 1,
-      "gv": 2
-     },
-     {
-      "fecha": "2025-10-26T17:00:00Z",
-      "local": "Fiorentina",
-      "visita": "Bologna",
-      "gl": 2,
-      "gv": 2
-     },
-     {
-      "fecha": "2025-05-18T18:45:00Z",
-      "local": "Fiorentina",
-      "visita": "Bologna",
-      "gl": 3,
-      "gv": 2
-     },
-     {
-      "fecha": "2024-12-15T14:00:00Z",
-      "local": "Bologna",
-      "visita": "Fiorentina",
-      "gl": 1,
-      "gv": 0
-     },
-     {
-      "fecha": "2024-02-14T18:00:00Z",
-      "local": "Bologna",
-      "visita": "Fiorentina",
-      "gl": 2,
-      "gv": 0
-     }
-    ]
-   }
-  },
-  {
-   "id": 564795,
-   "fecha": "2026-12-20T13:00:00Z",
-   "liga": {
-    "id": "PD",
-    "nombre": "LaLiga",
-    "pais": "España",
-    "logo": "https://crests.football-data.org/laliga.png"
-   },
-   "local": {
-    "id": 87,
-    "nombre": "Rayo Vallecano",
-    "logo": "https://crests.football-data.org/87.png"
-   },
-   "visitante": {
-    "id": 84,
-    "nombre": "Málaga",
-    "logo": "https://crests.football-data.org/84.png"
-   },
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 80,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 79,
-     "texto": "Rayo Vallecano gana o empata",
-     "nivel": "confiada"
-    }
-   ],
-   "por_nivel": {
-    "media": [
-     {
-      "mercado": "menos35",
-      "lado": null,
-      "prob": 65,
-      "texto": "Menos de 3.5 goles",
-      "nivel": "media"
-     }
-    ],
-    "confiada": [
-     {
-      "mercado": "mas15",
-      "lado": null,
-      "prob": 80,
-      "texto": "Más de 1.5 goles",
-      "nivel": "confiada"
-     },
-     {
-      "mercado": "doble",
-      "lado": "home",
-      "prob": 79,
-      "texto": "Rayo Vallecano gana o empata",
-      "nivel": "confiada"
-     }
-    ],
-    "super": []
-   },
-   "nivel_max": "confiada",
-   "analisis": {
-    "percent": {
-     "home": 57.3,
-     "draw": 21.9,
-     "away": 20.7
-    },
-    "mas15": 80.2,
-    "menos35": 64.6,
-    "mas25": 57.9,
-    "ambos": 56.3,
-    "goles_esp": {
-     "home": 1.93,
-     "away": 1.08
-    },
-    "ultimos5": {
-     "home": 40,
-     "away": 0
-    },
-    "forma": {
-     "home": 100,
-     "away": 0
-    },
-    "gf": {
-     "home": 1.12,
-     "away": 0.81
-    },
-    "gc": {
-     "home": 1.88,
-     "away": 2.5
-    },
-    "jugados": {
-     "home": 16,
-     "away": 16
-    },
-    "mercados": {
-     "h": 57.3,
-     "x": 21.9,
-     "a": 20.7,
-     "dc": {
-      "1x": 79.3,
-      "x2": 42.7,
-      "12": 78.1
-     },
-     "dnb": {
-      "h": 73.5,
-      "a": 26.5
-     },
-     "mas": {
-      "0": 95.1,
-      "1": 80.2,
-      "2": 57.9,
-      "3": 35.4,
-      "4": 18.6
-     },
-     "btts": 56.3,
-     "mas_local": {
-      "0": 85.5,
-      "1": 57.5,
-      "2": 30.5
-     },
-     "mas_visita": {
-      "0": 65.9,
-      "1": 29.2,
-      "2": 9.5
-     },
-     "marcadores": [
-      [
-       "1-1",
-       10.3
-      ],
-      [
-       "2-1",
-       9.9
-      ],
-      [
-       "1-0",
-       9.5
-      ],
-      [
-       "2-0",
-       9.2
-      ],
-      [
-       "3-1",
-       6.4
-      ]
-     ]
-    },
-    "mercados_1t": {
-     "h": 47.8,
-     "x": 33.4,
-     "a": 18.8,
-     "dc": {
-      "1x": 81.2,
-      "x2": 52.2,
-      "12": 66.6
-     },
-     "mas": {
-      "0": 80.0,
-      "1": 47.8,
-      "2": 21.9,
-      "3": 8.0,
-      "4": 2.4
-     },
-     "btts": 27.6,
-     "mas_local": {
-      "0": 65.4,
-      "1": 28.7,
-      "2": 9.2
-     },
-     "mas_visita": {
-      "0": 42.2,
-      "1": 10.5,
-      "2": 1.8
-     },
-     "marcadores": [
-      [
-       "1-0",
-       21.2
-      ],
-      [
-       "0-0",
-       20.0
-      ],
-      [
-       "1-1",
-       11.6
-      ],
-      [
-       "2-0",
-       11.3
-      ],
-      [
-       "0-1",
-       10.9
-      ]
-     ],
-     "goles_esp": {
-      "home": 1.06,
-      "away": 0.55
-     },
-     "jugados": {
-      "home": 16,
-      "away": 16
-     }
-    },
-    "penal": {
-     "home": 0,
-     "away": 0,
-     "global": 0
-    },
-    "h2h": []
-   }
-  },
-  {
-   "id": 558792,
-   "fecha": "2026-12-20T13:30:00Z",
-   "liga": {
-    "id": "DED",
-    "nombre": "Eredivisie",
-    "pais": "Países Bajos",
-    "logo": "https://crests.football-data.org/ED.png"
-   },
-   "local": {
-    "id": 1909,
-    "nombre": "Cambuur",
-    "logo": "https://crests.football-data.org/1909.png"
-   },
-   "visitante": {
-    "id": 677,
-    "nombre": "Groningen",
-    "logo": "https://crests.football-data.org/677.png"
-   },
-   "picks": [
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 87,
-     "texto": "Más de 2.5 goles",
-     "nivel": "super"
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 84,
-     "texto": "Ambos equipos marcan",
-     "nivel": "confiada"
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 65,
-     "texto": "Groningen gana o empata",
-     "nivel": "media"
-    }
-   ],
-   "por_nivel": {
-    "media": [
-     {
-      "mercado": "doble",
-      "lado": "away",
-      "prob": 65,
-      "texto": "Groningen gana o empata",
-      "nivel": "media"
-     }
-    ],
-    "confiada": [
-     {
-      "mercado": "btts_si",
-      "lado": null,
-      "prob": 84,
-      "texto": "Ambos equipos marcan",
-      "nivel": "confiada"
-     }
-    ],
-    "super": [
-     {
-      "mercado": "mas25",
-      "lado": null,
-      "prob": 87,
-      "texto": "Más de 2.5 goles",
-      "nivel": "super"
-     }
-    ]
-   },
-   "nivel_max": "super",
-   "analisis": {
-    "percent": {
-     "home": 34.7,
-     "draw": 18.2,
-     "away": 47.1
-    },
-    "mas15": 95.9,
-    "menos35": 26.9,
-    "mas25": 87.3,
-    "ambos": 83.8,
-    "goles_esp": {
-     "home": 2.31,
-     "away": 2.66
-    },
-    "ultimos5": {
-     "home": 27,
-     "away": 33
-    },
-    "forma": {
-     "home": 44,
-     "away": 56
-    },
-    "gf": {
-     "home": 2.0,
-     "away": 2.38
-    },
-    "gc": {
-     "home": 2.19,
-     "away": 2.38
-    },
-    "jugados": {
-     "home": 16,
-     "away": 16
-    },
-    "mercados": {
-     "h": 34.7,
-     "x": 18.2,
-     "a": 47.1,
-     "dc": {
-      "1x": 52.9,
-      "x2": 65.3,
-      "12": 81.8
-     },
-     "dnb": {
-      "h": 42.4,
-      "a": 57.6
-     },
-     "mas": {
-      "0": 99.3,
-      "1": 95.9,
-      "2": 87.3,
-      "3": 73.1,
-      "4": 55.4
-     },
-     "btts": 83.8,
-     "mas_local": {
-      "0": 90.0,
-      "1": 67.0,
-      "2": 40.5
-     },
-     "mas_visita": {
-      "0": 93.0,
-      "1": 74.5,
-      "2": 49.8
-     },
-     "marcadores": [
-      [
-       "2-2",
-       6.6
-      ],
-      [
-       "2-3",
-       5.8
-      ],
-      [
-       "1-2",
-       5.7
-      ],
-      [
-       "1-3",
-       5.0
-      ],
-      [
-       "3-2",
-       5.0
-      ]
-     ]
-    },
-    "mercados_1t": {
-     "h": 23.0,
-     "x": 26.0,
-     "a": 51.0,
-     "dc": {
-      "1x": 49.0,
-      "x2": 77.0,
-      "12": 74.0
-     },
-     "mas": {
-      "0": 91.2,
-      "1": 69.7,
-      "2": 43.7,
-      "3": 22.7,
-      "4": 9.9
-     },
-     "btts": 46.8,
-     "mas_local": {
-      "0": 60.1,
-      "1": 23.4,
-      "2": 6.6
-     },
-     "mas_visita": {
-      "0": 77.9,
-      "1": 44.5,
-      "2": 19.3
-     },
-     "marcadores": [
-      [
-       "0-1",
-       13.3
-      ],
-      [
-       "1-1",
-       12.2
-      ],
-      [
-       "0-2",
-       10.0
-      ],
-      [
-       "1-2",
-       9.2
-      ],
-      [
-       "0-0",
-       8.8
-      ]
-     ],
-     "goles_esp": {
-      "home": 0.92,
-      "away": 1.51
-     },
-     "jugados": {
-      "home": 16,
-      "away": 16
-     }
-    },
-    "penal": {
-     "home": 0,
-     "away": 0,
-     "global": 0
-    },
-    "h2h": [
-     {
-      "fecha": "2023-01-26T17:45:00Z",
-      "local": "Groningen",
-      "visita": "Cambuur",
-      "gl": 0,
-      "gv": 1
-     },
-     {
-      "fecha": "2022-09-11T12:30:00Z",
-      "local": "Cambuur",
-      "visita": "Groningen",
-      "gl": 0,
-      "gv": 1
-     },
-     {
-      "fecha": "2022-05-15T12:30:00Z",
-      "local": "Groningen",
-      "visita": "Cambuur",
-      "gl": 2,
-      "gv": 3
-     }
-    ]
-   }
-  },
-  {
-   "id": 558797,
-   "fecha": "2026-12-20T13:30:00Z",
-   "liga": {
-    "id": "DED",
-    "nombre": "Eredivisie",
-    "pais": "Países Bajos",
-    "logo": "https://crests.football-data.org/ED.png"
-   },
-   "local": {
-    "id": 675,
-    "nombre": "Feyenoord",
-    "logo": "https://crests.football-data.org/675.png"
-   },
-   "visitante": {
-    "id": 666,
-    "nombre": "Twente",
-    "logo": "https://crests.football-data.org/666.png"
-   },
-   "picks": [
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 74,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media"
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 72,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media"
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 71,
-     "texto": "Twente gana o empata",
-     "nivel": "media"
-    }
-   ],
-   "por_nivel": {
-    "media": [
-     {
-      "mercado": "mas25",
-      "lado": null,
-      "prob": 74,
-      "texto": "Más de 2.5 goles",
-      "nivel": "media"
-     },
-     {
-      "mercado": "btts_si",
-      "lado": null,
-      "prob": 72,
-      "texto": "Ambos equipos marcan",
-      "nivel": "media"
-     },
-     {
-      "mercado": "doble",
-      "lado": "away",
-      "prob": 71,
-      "texto": "Twente gana o empata",
-      "nivel": "media"
-     }
-    ],
-    "confiada": [],
-    "super": [
-     {
-      "mercado": "mas15",
-      "lado": null,
-      "prob": 90,
-      "texto": "Más de 1.5 goles",
-      "nivel": "super"
-     }
-    ]
-   },
-   "nivel_max": "media",
-   "analisis": {
-    "percent": {
-     "home": 29.4,
-     "draw": 20.4,
-     "away": 50.2
-    },
-    "mas15": 89.9,
-    "menos35": 45.8,
-    "mas25": 74.3,
-    "ambos": 72.2,
-    "goles_esp": {
-     "home": 1.67,
-     "away": 2.21
-    },
-    "ultimos5": {
-     "home": 7,
-     "away": 67
-    },
-    "forma": {
-     "home": 9,
-     "away": 91
-    },
-    "gf": {
-     "home": 2.75,
-     "away": 2.33
-    },
-    "gc": {
-     "home": 1.75,
-     "away": 1.07
-    },
-    "jugados": {
-     "home": 16,
-     "away": 15
-    },
-    "mercados": {
-     "h": 29.4,
-     "x": 20.4,
-     "a": 50.2,
-     "dc": {
-      "1x": 49.8,
-      "x2": 70.6,
-      "12": 79.6
-     },
-     "dnb": {
-      "h": 36.9,
-      "a": 63.1
-     },
-     "mas": {
-      "0": 97.9,
-      "1": 89.9,
-      "2": 74.3,
-      "3": 54.2,
-      "4": 34.7
-     },
-     "btts": 72.2,
-     "mas_local": {
-      "0": 81.2,
-      "1": 49.7,
-      "2": 23.5
-     },
-     "mas_visita": {
-      "0": 89.0,
-      "1": 64.7,
-      "2": 37.9
-     },
-     "marcadores": [
-      [
-       "1-2",
-       8.4
-      ],
-      [
-       "1-1",
-       7.6
-      ],
-      [
-       "2-2",
-       7.0
-      ],
-      [
-       "2-1",
-       6.4
-      ],
-      [
-       "1-3",
-       6.2
-      ]
-     ]
-    },
-    "mercados_1t": {
-     "h": 31.3,
-     "x": 33.0,
-     "a": 35.7,
-     "dc": {
-      "1x": 64.3,
-      "x2": 68.7,
-      "12": 67.0
-     },
-     "mas": {
-      "0": 83.2,
-      "1": 53.2,
-      "2": 26.5,
-      "3": 10.6,
-      "4": 3.5
-     },
-     "btts": 34.8,
-     "mas_local": {
-      "0": 57.3,
-      "1": 21.0,
-      "2": 5.5
-     },
-     "mas_visita": {
-      "0": 60.6,
-      "1": 23.9,
-      "2": 6.8
-     },
-     "marcadores": [
-      [
-       "0-0",
-       16.8
-      ],
-      [
-       "0-1",
-       15.7
-      ],
-      [
-       "1-0",
-       14.3
-      ],
-      [
-       "1-1",
-       13.3
-      ],
-      [
-       "0-2",
-       7.3
-      ]
-     ],
-     "goles_esp": {
-      "home": 0.85,
-      "away": 0.93
-     },
-     "jugados": {
-      "home": 16,
-      "away": 15
-     }
-    },
-    "penal": {
-     "home": 5,
-     "away": 0,
-     "global": 0
-    },
-    "h2h": []
-   }
-  },
-  {
-   "id": 560693,
-   "fecha": "2026-12-20T14:00:00Z",
-   "liga": {
-    "id": "PL",
-    "nombre": "Premier League",
-    "pais": "Inglaterra",
-    "logo": "https://crests.football-data.org/PL.png"
-   },
-   "local": {
-    "id": 397,
-    "nombre": "Brighton Hove",
-    "logo": "https://crests.football-data.org/397.png"
-   },
-   "visitante": {
-    "id": 349,
-    "nombre": "Ipswich Town",
-    "logo": "https://crests.football-data.org/349.png"
-   },
-   "picks": [
-    {
-     "mercado": "1x2",
-     "lado": "home",
-     "prob": 78,
-     "texto": "Gana: Brighton Hove",
-     "nivel": "confiada"
-    },
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 65,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media"
-    }
-   ],
-   "por_nivel": {
-    "media": [
-     {
-      "mercado": "mas25",
-      "lado": null,
-      "prob": 65,
-      "texto": "Más de 2.5 goles",
-      "nivel": "media"
-     }
-    ],
-    "confiada": [
-     {
-      "mercado": "1x2",
-      "lado": "home",
-      "prob": 78,
-      "texto": "Gana: Brighton Hove",
-      "nivel": "confiada"
-     }
-    ],
-    "super": [
-     {
-      "mercado": "doble",
-      "lado": "home",
-      "prob": 92,
-      "texto": "Brighton Hove gana o empata",
-      "nivel": "super"
-     },
-     {
-      "mercado": "mas15",
-      "lado": null,
-      "prob": 85,
-      "texto": "Más de 1.5 goles",
-      "nivel": "super"
-     }
-    ]
-   },
-   "nivel_max": "confiada",
-   "analisis": {
-    "percent": {
-     "home": 78.4,
-     "draw": 13.9,
-     "away": 7.7
-    },
-    "mas15": 84.8,
-    "menos35": 56.9,
-    "mas25": 65.1,
-    "ambos": 47.3,
-    "goles_esp": {
-     "home": 2.64,
-     "away": 0.71
-    },
-    "ultimos5": {
-     "home": 33,
-     "away": 7
-    },
-    "forma": {
-     "home": 83,
-     "away": 17
-    },
-    "gf": {
-     "home": 1.87,
-     "away": 1.2
-    },
-    "gc": {
-     "home": 0.73,
-     "away": 2.07
-    },
-    "jugados": {
-     "home": 15,
-     "away": 15
-    },
-    "mercados": {
-     "h": 78.4,
-     "x": 13.9,
-     "a": 7.7,
-     "dc": {
-      "1x": 92.3,
-      "x2": 21.6,
-      "12": 86.1
-     },
-     "dnb": {
-      "h": 91.1,
-      "a": 8.9
-     },
-     "mas": {
-      "0": 96.5,
-      "1": 84.8,
-      "2": 65.1,
-      "3": 43.1,
-      "4": 24.7
-     },
-     "btts": 47.3,
-     "mas_local": {
-      "0": 92.9,
-      "1": 74.0,
-      "2": 49.1
-     },
-     "mas_visita": {
-      "0": 51.0,
-      "1": 16.0,
-      "2": 3.6
-     },
-     "marcadores": [
-      [
-       "2-0",
-       12.2
-      ],
-      [
-       "3-0",
-       10.7
-      ],
-      [
-       "1-0",
-       9.2
-      ],
-      [
-       "2-1",
-       8.7
-      ],
-      [
-       "3-1",
-       7.6
-      ]
-     ]
-    },
-    "mercados_1t": {
-     "h": 69.1,
-     "x": 22.7,
-     "a": 8.2,
-     "dc": {
-      "1x": 91.8,
-      "x2": 30.9,
-      "12": 77.3
-     },
-     "mas": {
-      "0": 87.1,
-      "1": 60.6,
-      "2": 33.6,
-      "3": 15.1,
-      "4": 5.7
-     },
-     "btts": 26.1,
-     "mas_local": {
-      "0": 80.9,
-      "1": 49.3,
-      "2": 23.1
-     },
-     "mas_visita": {
-      "0": 32.2,
-      "1": 5.9,
-      "2": 0.7
-     },
-     "marcadores": [
-      [
-       "1-0",
-       21.4
-      ],
-      [
-       "2-0",
-       17.8
-      ],
-      [
-       "0-0",
-       12.9
-      ],
-      [
-       "3-0",
-       9.8
-      ],
-      [
-       "1-1",
-       8.3
-      ]
-     ],
-     "goles_esp": {
-      "home": 1.66,
-      "away": 0.39
-     },
-     "jugados": {
-      "home": 15,
-      "away": 15
-     }
-    },
-    "penal": {
-     "home": 0,
-     "away": 5,
-     "global": 0
-    },
-    "h2h": [
-     {
-      "fecha": "2025-01-16T19:30:00Z",
-      "local": "Ipswich Town",
-      "visita": "Brighton Hove",
-      "gl": 0,
-      "gv": 2
-     },
-     {
-      "fecha": "2024-09-14T14:00:00Z",
-      "local": "Brighton Hove",
-      "visita": "Ipswich Town",
-      "gl": 0,
-      "gv": 0
-     }
-    ]
-   }
-  },
-  {
-   "id": 560694,
-   "fecha": "2026-12-20T14:00:00Z",
-   "liga": {
-    "id": "PL",
-    "nombre": "Premier League",
-    "pais": "Inglaterra",
-    "logo": "https://crests.football-data.org/PL.png"
-   },
-   "local": {
-    "id": 351,
-    "nombre": "Nottingham",
-    "logo": "https://crests.football-data.org/351.png"
-   },
-   "visitante": {
-    "id": 62,
-    "nombre": "Everton",
-    "logo": "https://crests.football-data.org/62.png"
-   },
-   "picks": [
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 81,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 69,
-     "texto": "Nottingham gana o empata",
-     "nivel": "media"
-    }
-   ],
-   "por_nivel": {
-    "media": [
-     {
-      "mercado": "doble",
-      "lado": "home",
-      "prob": 69,
-      "texto": "Nottingham gana o empata",
-      "nivel": "media"
-     },
-     {
-      "mercado": "mas15",
-      "lado": null,
-      "prob": 66,
-      "texto": "Más de 1.5 goles",
-      "nivel": "media"
-     }
-    ],
-    "confiada": [
-     {
-      "mercado": "menos35",
-      "lado": null,
-      "prob": 81,
-      "texto": "Menos de 3.5 goles",
-      "nivel": "confiada"
-     }
-    ],
-    "super": []
-   },
-   "nivel_max": "confiada",
-   "analisis": {
-    "percent": {
-     "home": 40.6,
-     "draw": 28.6,
-     "away": 30.8
-    },
-    "mas15": 65.7,
-    "menos35": 81.0,
-    "mas25": 39.0,
-    "ambos": 45.3,
-    "goles_esp": {
-     "home": 1.22,
-     "away": 1.03
-    },
-    "ultimos5": {
-     "home": 40,
-     "away": 13
-    },
-    "forma": {
-     "home": 75,
-     "away": 25
-    },
-    "gf": {
-     "home": 1.0,
-     "away": 1.13
-    },
-    "gc": {
-     "home": 1.33,
-     "away": 1.4
-    },
-    "jugados": {
-     "home": 15,
-     "away": 15
-    },
-    "mercados": {
-     "h": 40.6,
-     "x": 28.6,
-     "a": 30.8,
-     "dc": {
-      "1x": 69.2,
-      "x2": 59.4,
-      "12": 71.4
-     },
-     "dnb": {
-      "h": 56.9,
-      "a": 43.1
-     },
-     "mas": {
-      "0": 89.4,
-      "1": 65.7,
-      "2": 39.0,
-      "3": 19.0,
-      "4": 7.8
-     },
-     "btts": 45.3,
-     "mas_local": {
-      "0": 70.6,
-      "1": 34.6,
-      "2": 12.5
-     },
-     "mas_visita": {
-      "0": 64.1,
-      "1": 27.4,
-      "2": 8.5
-     },
-     "marcadores": [
-      [
-       "1-1",
-       13.2
-      ],
-      [
-       "1-0",
-       12.9
-      ],
-      [
-       "0-1",
-       10.8
-      ],
-      [
-       "0-0",
-       10.6
-      ],
-      [
-       "2-1",
-       8.1
-      ]
-     ]
-    },
-    "mercados_1t": {
-     "h": 33.6,
-     "x": 49.2,
-     "a": 17.2,
-     "dc": {
-      "1x": 82.8,
-      "x2": 66.4,
-      "12": 50.8
-     },
-     "mas": {
-      "0": 58.6,
-      "1": 22.1,
-      "2": 6.0,
-      "3": 1.3,
-      "4": 0.2
-     },
-     "btts": 11.8,
-     "mas_local": {
-      "0": 42.8,
-      "1": 10.8,
-      "2": 1.9
-     },
-     "mas_visita": {
-      "0": 27.6,
-      "1": 4.2,
-      "2": 0.4
-     },
-     "marcadores": [
-      [
-       "0-0",
-       41.4
-      ],
-      [
-       "1-0",
-       23.1
-      ],
-      [
-       "0-1",
-       13.4
-      ],
-      [
-       "1-1",
-       7.5
-      ],
-      [
-       "2-0",
-       6.5
-      ]
-     ],
-     "goles_esp": {
-      "home": 0.56,
-      "away": 0.32
-     },
-     "jugados": {
-      "home": 15,
-      "away": 15
-     }
-    },
-    "penal": {
-     "home": 0,
-     "away": 5,
-     "global": 0
-    },
-    "h2h": [
-     {
-      "fecha": "2025-12-30T19:30:00Z",
-      "local": "Nottingham",
-      "visita": "Everton",
-      "gl": 0,
-      "gv": 2
-     },
-     {
-      "fecha": "2025-12-06T15:00:00Z",
-      "local": "Everton",
-      "visita": "Nottingham",
-      "gl": 3,
-      "gv": 0
-     },
-     {
-      "fecha": "2025-04-12T14:00:00Z",
-      "local": "Nottingham",
-      "visita": "Everton",
-      "gl": 0,
-      "gv": 1
-     },
-     {
-      "fecha": "2024-12-29T15:00:00Z",
-      "local": "Everton",
-      "visita": "Nottingham",
-      "gl": 0,
-      "gv": 2
-     },
-     {
-      "fecha": "2024-04-21T12:30:00Z",
-      "local": "Everton",
-      "visita": "Nottingham",
-      "gl": 2,
-      "gv": 0
-     }
-    ]
-   }
-  },
-  {
-   "id": 560697,
-   "fecha": "2026-12-20T14:00:00Z",
-   "liga": {
-    "id": "PL",
-    "nombre": "Premier League",
-    "pais": "Inglaterra",
-    "logo": "https://crests.football-data.org/PL.png"
-   },
-   "local": {
-    "id": 71,
-    "nombre": "Sunderland",
-    "logo": "https://crests.football-data.org/71.png"
-   },
-   "visitante": {
-    "id": 354,
-    "nombre": "Crystal Palace",
-    "logo": "https://crests.football-data.org/354.png"
-   },
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 79,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 70,
-     "texto": "Sunderland gana o empata",
-     "nivel": "media"
-    }
-   ],
-   "por_nivel": {
-    "media": [
-     {
-      "mercado": "doble",
-      "lado": "home",
-      "prob": 70,
-      "texto": "Sunderland gana o empata",
-      "nivel": "media"
-     },
-     {
-      "mercado": "menos35",
-      "lado": null,
-      "prob": 67,
-      "texto": "Menos de 3.5 goles",
-      "nivel": "media"
-     }
-    ],
-    "confiada": [
-     {
-      "mercado": "mas15",
-      "lado": null,
-      "prob": 79,
-      "texto": "Más de 1.5 goles",
-      "nivel": "confiada"
-     }
-    ],
-    "super": []
-   },
-   "nivel_max": "confiada",
-   "analisis": {
-    "percent": {
-     "home": 45.4,
-     "draw": 24.4,
-     "away": 30.3
-    },
-    "mas15": 78.6,
-    "menos35": 66.9,
-    "mas25": 55.5,
-    "ambos": 58.0,
-    "goles_esp": {
-     "home": 1.62,
-     "away": 1.28
-    },
-    "ultimos5": {
-     "home": 33,
-     "away": 27
-    },
-    "forma": {
-     "home": 56,
-     "away": 44
-    },
-    "gf": {
-     "home": 0.8,
-     "away": 1.33
-    },
-    "gc": {
-     "home": 1.53,
-     "away": 2.4
-    },
-    "jugados": {
-     "home": 15,
-     "away": 15
-    },
-    "mercados": {
-     "h": 45.4,
-     "x": 24.4,
-     "a": 30.3,
-     "dc": {
-      "1x": 69.7,
-      "x2": 54.6,
-      "12": 75.6
-     },
-     "dnb": {
-      "h": 60.0,
-      "a": 40.0
-     },
-     "mas": {
-      "0": 94.5,
-      "1": 78.6,
-      "2": 55.5,
-      "3": 33.1,
-      "4": 16.9
-     },
-     "btts": 58.0,
-     "mas_local": {
-      "0": 80.2,
-      "1": 48.2,
-      "2": 22.2
-     },
-     "mas_visita": {
-      "0": 72.3,
-      "1": 36.7,
-      "2": 13.9
-     },
-     "marcadores": [
-      [
-       "1-1",
-       11.4
-      ],
-      [
-       "2-1",
-       9.2
-      ],
-      [
-       "1-0",
-       8.9
-      ],
-      [
-       "1-2",
-       7.3
-      ],
-      [
-       "2-0",
-       7.2
-      ]
-     ]
-    },
-    "mercados_1t": {
-     "h": 40.3,
-     "x": 37.2,
-     "a": 22.5,
-     "dc": {
-      "1x": 77.5,
-      "x2": 59.7,
-      "12": 62.8
-     },
-     "mas": {
-      "0": 75.9,
-      "1": 41.6,
-      "2": 17.2,
-      "3": 5.6,
-      "4": 1.5
-     },
-     "btts": 24.8,
-     "mas_local": {
-      "0": 57.7,
-      "1": 21.3,
-      "2": 5.7
-     },
-     "mas_visita": {
-      "0": 43.0,
-      "1": 11.0,
-      "2": 2.0
-     },
-     "marcadores": [
-      [
-       "0-0",
-       24.1
-      ],
-      [
-       "1-0",
-       20.7
-      ],
-      [
-       "0-1",
-       13.5
-      ],
-      [
-       "1-1",
-       11.7
-      ],
-      [
-       "2-0",
-       8.9
-      ]
-     ],
-     "goles_esp": {
-      "home": 0.86,
-      "away": 0.56
-     },
-     "jugados": {
-      "home": 15,
-      "away": 15
-     }
-    },
-    "penal": {
-     "home": 0,
-     "away": 0,
-     "global": 0
-    },
-    "h2h": [
-     {
-      "fecha": "2026-01-17T15:00:00Z",
-      "local": "Sunderland",
-      "visita": "Crystal Palace",
-      "gl": 2,
-      "gv": 1
-     },
-     {
-      "fecha": "2025-09-13T14:00:00Z",
-      "local": "Crystal Palace",
-      "visita": "Sunderland",
-      "gl": 0,
-      "gv": 0
-     }
-    ]
-   }
-  },
-  {
-   "id": 558487,
-   "fecha": "2026-12-20T14:00:00Z",
-   "liga": {
-    "id": "SA",
-    "nombre": "Serie A",
-    "pais": "Italia",
-    "logo": "https://crests.football-data.org/c111.png"
-   },
-   "local": {
-    "id": 586,
-    "nombre": "Torino",
-    "logo": "https://crests.football-data.org/586.png"
-   },
-   "visitante": {
-    "id": 104,
-    "nombre": "Cagliari",
-    "logo": "https://crests.football-data.org/104.png"
-   },
-   "picks": [
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 79,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 76,
-     "texto": "Torino gana o empata",
-     "nivel": "confiada"
-    }
-   ],
-   "por_nivel": {
-    "media": [
-     {
-      "mercado": "mas15",
-      "lado": null,
-      "prob": 68,
-      "texto": "Más de 1.5 goles",
-      "nivel": "media"
-     }
-    ],
-    "confiada": [
-     {
-      "mercado": "menos35",
-      "lado": null,
-      "prob": 79,
-      "texto": "Menos de 3.5 goles",
-      "nivel": "confiada"
-     },
-     {
-      "mercado": "doble",
-      "lado": "home",
-      "prob": 76,
-      "texto": "Torino gana o empata",
-      "nivel": "confiada"
-     }
-    ],
-    "super": []
-   },
-   "nivel_max": "confiada",
-   "analisis": {
-    "percent": {
-     "home": 49.2,
-     "draw": 26.9,
-     "away": 23.9
-    },
-    "mas15": 67.9,
-    "menos35": 79.0,
-    "mas25": 41.5,
-    "ambos": 45.5,
-    "goles_esp": {
-     "home": 1.43,
-     "away": 0.91
-    },
-    "ultimos5": {
-     "home": 20,
-     "away": 27
-    },
-    "forma": {
-     "home": 43,
-     "away": 57
-    },
-    "gf": {
-     "home": 1.4,
-     "away": 0.73
-    },
-    "gc": {
-     "home": 1.67,
-     "away": 1.4
-    },
-    "jugados": {
-     "home": 15,
-     "away": 15
-    },
-    "mercados": {
-     "h": 49.2,
-     "x": 26.9,
-     "a": 23.9,
-     "dc": {
-      "1x": 76.1,
-      "x2": 50.8,
-      "12": 73.1
-     },
-     "dnb": {
-      "h": 67.3,
-      "a": 32.7
-     },
-     "mas": {
-      "0": 90.4,
-      "1": 67.9,
-      "2": 41.5,
-      "3": 21.0,
-      "4": 8.9
-     },
-     "btts": 45.5,
-     "mas_local": {
-      "0": 76.1,
-      "1": 42.0,
-      "2": 17.5
-     },
-     "mas_visita": {
-      "0": 59.8,
-      "1": 23.1,
-      "2": 6.5
-     },
-     "marcadores": [
-      [
-       "1-0",
-       13.8
-      ],
-      [
-       "1-1",
-       12.5
-      ],
-      [
-       "2-0",
-       9.9
-      ],
-      [
-       "0-0",
-       9.6
-      ],
-      [
-       "2-1",
-       9.0
-      ]
-     ]
-    },
-    "mercados_1t": {
-     "h": 35.5,
-     "x": 44.0,
-     "a": 20.5,
-     "dc": {
-      "1x": 79.5,
-      "x2": 64.5,
-      "12": 56.0
-     },
-     "mas": {
-      "0": 66.2,
-      "1": 29.6,
-      "2": 9.7,
-      "3": 2.5,
-      "4": 0.5
-     },
-     "btts": 16.8,
-     "mas_local": {
-      "0": 48.2,
-      "1": 14.1,
-      "2": 2.9
-     },
-     "mas_visita": {
-      "0": 34.8,
-      "1": 6.9,
-      "2": 1.0
-     },
-     "marcadores": [
-      [
-       "0-0",
-       33.8
-      ],
-      [
-       "1-0",
-       22.2
-      ],
-      [
-       "0-1",
-       14.5
-      ],
-      [
-       "1-1",
-       9.5
-      ],
-      [
-       "2-0",
-       7.3
-      ]
-     ],
-     "goles_esp": {
-      "home": 0.66,
-      "away": 0.43
-     },
-     "jugados": {
-      "home": 15,
-      "away": 15
-     }
-    },
-    "penal": {
-     "home": 0,
-     "away": 0,
-     "global": 0
-    },
-    "h2h": [
-     {
-      "fecha": "2026-05-17T18:45:00Z",
-      "local": "Cagliari",
-      "visita": "Torino",
-      "gl": 2,
-      "gv": 1
-     },
-     {
-      "fecha": "2025-12-27T14:00:00Z",
-      "local": "Torino",
-      "visita": "Cagliari",
-      "gl": 1,
-      "gv": 2
-     },
-     {
-      "fecha": "2025-01-24T19:45:00Z",
-      "local": "Torino",
-      "visita": "Cagliari",
-      "gl": 2,
-      "gv": 0
-     },
-     {
-      "fecha": "2024-10-20T16:00:00Z",
-      "local": "Cagliari",
-      "visita": "Torino",
-      "gl": 3,
-      "gv": 2
-     },
-     {
-      "fecha": "2024-01-26T19:45:00Z",
-      "local": "Cagliari",
-      "visita": "Torino",
-      "gl": 1,
-      "gv": 2
-     }
-    ]
-   }
-  },
-  {
-   "id": 558488,
-   "fecha": "2026-12-20T14:00:00Z",
-   "liga": {
-    "id": "SA",
-    "nombre": "Serie A",
-    "pais": "Italia",
-    "logo": "https://crests.football-data.org/c111.png"
-   },
-   "local": {
-    "id": 454,
-    "nombre": "Venezia FC",
-    "logo": "https://crests.football-data.org/454.png"
-   },
-   "visitante": {
-    "id": 5911,
-    "nombre": "Monza",
-    "logo": "https://crests.football-data.org/5911.png"
-   },
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 76,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 72,
-     "texto": "Monza gana o empata",
-     "nivel": "media"
-    }
-   ],
-   "por_nivel": {
-    "media": [
-     {
-      "mercado": "doble",
-      "lado": "away",
-      "prob": 72,
-      "texto": "Monza gana o empata",
-      "nivel": "media"
-     },
-     {
-      "mercado": "menos35",
-      "lado": null,
-      "prob": 70,
-      "texto": "Menos de 3.5 goles",
-      "nivel": "media"
-     }
-    ],
-    "confiada": [
-     {
-      "mercado": "mas15",
-      "lado": null,
-      "prob": 76,
-      "texto": "Más de 1.5 goles",
-      "nivel": "confiada"
-     }
-    ],
-    "super": []
-   },
-   "nivel_max": "confiada",
-   "analisis": {
-    "percent": {
-     "home": 27.9,
-     "draw": 24.9,
-     "away": 47.2
-    },
-    "mas15": 76.0,
-    "menos35": 70.3,
-    "mas25": 51.8,
-    "ambos": 54.7,
-    "goles_esp": {
-     "home": 1.16,
-     "away": 1.59
-    },
-    "ultimos5": {
-     "home": 53,
-     "away": 60
-    },
-    "forma": {
-     "home": 47,
-     "away": 53
-    },
-    "gf": {
-     "home": 0.67,
-     "away": 1.6
-    },
-    "gc": {
-     "home": 1.73,
-     "away": 2.0
-    },
-    "jugados": {
-     "home": 15,
-     "away": 15
-    },
-    "mercados": {
-     "h": 27.9,
-     "x": 24.9,
-     "a": 47.2,
-     "dc": {
-      "1x": 52.8,
-      "x2": 72.1,
-      "12": 75.1
-     },
-     "dnb": {
-      "h": 37.2,
-      "a": 62.8
-     },
-     "mas": {
-      "0": 93.6,
-      "1": 76.0,
-      "2": 51.8,
-      "3": 29.7,
-      "4": 14.4
-     },
-     "btts": 54.7,
-     "mas_local": {
-      "0": 68.7,
-      "1": 32.4,
-      "2": 11.3
-     },
-     "mas_visita": {
-      "0": 79.5,
-      "1": 47.1,
-      "2": 21.3
-     },
-     "marcadores": [
-      [
-       "1-1",
-       11.8
-      ],
-      [
-       "0-1",
-       10.2
-      ],
-      [
-       "1-2",
-       9.4
-      ],
-      [
-       "0-2",
-       8.1
-      ],
-      [
-       "1-0",
-       7.4
-      ]
-     ]
-    },
-    "mercados_1t": {
-     "h": 24.2,
-     "x": 45.4,
-     "a": 30.4,
-     "dc": {
-      "1x": 69.6,
-      "x2": 75.8,
-      "12": 54.6
-     },
-     "mas": {
-      "0": 64.8,
-      "1": 28.0,
-      "2": 8.9,
-      "3": 2.2,
-      "4": 0.4
-     },
-     "btts": 16.4,
-     "mas_local": {
-      "0": 37.8,
-      "1": 8.3,
-      "2": 1.3
-     },
-     "mas_visita": {
-      "0": 43.4,
-      "1": 11.2,
-      "2": 2.0
-     },
-     "marcadores": [
-      [
-       "0-0",
-       35.2
-      ],
-      [
-       "0-1",
-       20.0
-      ],
-      [
-       "1-0",
-       16.7
-      ],
-      [
-       "1-1",
-       9.5
-      ],
-      [
-       "0-2",
-       5.7
-      ]
-     ],
-     "goles_esp": {
-      "home": 0.48,
-      "away": 0.57
-     },
-     "jugados": {
-      "home": 15,
-      "away": 15
-     }
-    },
-    "penal": {
-     "home": 0,
-     "away": 0,
-     "global": 0
-    },
-    "h2h": [
-     {
-      "fecha": "2025-04-12T13:00:00Z",
-      "local": "Venezia FC",
-      "visita": "Monza",
-      "gl": 1,
-      "gv": 0
-     },
-     {
-      "fecha": "2024-10-27T14:00:00Z",
-      "local": "Monza",
-      "visita": "Venezia FC",
-      "gl": 2,
-      "gv": 2
-     }
-    ]
-   }
-  },
-  {
-   "id": 565897,
-   "fecha": "2026-12-20T14:30:00Z",
-   "liga": {
-    "id": "BL1",
-    "nombre": "Bundesliga",
-    "pais": "Alemania",
-    "logo": "https://crests.football-data.org/BL1.png"
-   },
-   "local": {
-    "id": 17,
-    "nombre": "Freiburg",
-    "logo": "https://crests.football-data.org/17.png"
-   },
-   "visitante": {
-    "id": 10,
-    "nombre": "Stuttgart",
-    "logo": "https://crests.football-data.org/10.png"
-   },
-   "picks": [
-    {
-     "mercado": "1x2",
-     "lado": "home",
-     "prob": 70,
-     "texto": "Gana: Freiburg",
-     "nivel": "media"
-    },
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 67,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media"
-    }
-   ],
-   "por_nivel": {
-    "media": [
-     {
-      "mercado": "1x2",
-      "lado": "home",
-      "prob": 70,
-      "texto": "Gana: Freiburg",
-      "nivel": "media"
-     },
-     {
-      "mercado": "mas25",
-      "lado": null,
-      "prob": 67,
-      "texto": "Más de 2.5 goles",
-      "nivel": "media"
-     }
-    ],
-    "confiada": [],
-    "super": [
-     {
-      "mercado": "doble",
-      "lado": "home",
-      "prob": 87,
-      "texto": "Freiburg gana o empata",
-      "nivel": "super"
-     },
-     {
-      "mercado": "mas15",
-      "lado": null,
-      "prob": 86,
-      "texto": "Más de 1.5 goles",
-      "nivel": "super"
-     }
-    ]
-   },
-   "nivel_max": "media",
-   "analisis": {
-    "percent": {
-     "home": 70.5,
-     "draw": 16.9,
-     "away": 12.7
-    },
-    "mas15": 85.6,
-    "menos35": 55.2,
-    "mas25": 66.6,
-    "ambos": 56.4,
-    "goles_esp": {
-     "home": 2.47,
-     "away": 0.96
-    },
-    "ultimos5": {
-     "home": 73,
-     "away": 53
-    },
-    "forma": {
-     "home": 58,
-     "away": 42
-    },
-    "gf": {
-     "home": 2.15,
-     "away": 1.62
-    },
-    "gc": {
-     "home": 1.08,
-     "away": 1.77
-    },
-    "jugados": {
-     "home": 13,
-     "away": 13
-    },
-    "mercados": {
-     "h": 70.5,
-     "x": 16.9,
-     "a": 12.7,
-     "dc": {
-      "1x": 87.3,
-      "x2": 29.5,
-      "12": 83.1
-     },
-     "dnb": {
-      "h": 84.7,
-      "a": 15.3
-     },
-     "mas": {
-      "0": 96.8,
-      "1": 85.6,
-      "2": 66.6,
-      "3": 44.8,
-      "4": 26.1
-     },
-     "btts": 56.4,
-     "mas_local": {
-      "0": 91.5,
-      "1": 70.6,
-      "2": 44.8
-     },
-     "mas_visita": {
-      "0": 61.6,
-      "1": 24.9,
-      "2": 7.3
-     },
-     "marcadores": [
-      [
-       "2-0",
-       9.9
-      ],
-      [
-       "2-1",
-       9.5
-      ],
-      [
-       "3-0",
-       8.1
-      ],
-      [
-       "1-0",
-       8.0
-      ],
-      [
-       "3-1",
-       7.8
-      ]
-     ]
-    },
-    "mercados_1t": {
-     "h": 46.9,
-     "x": 35.2,
-     "a": 17.9,
-     "dc": {
-      "1x": 82.1,
-      "x2": 53.1,
-      "12": 64.8
-     },
-     "mas": {
-      "0": 77.3,
-      "1": 43.7,
-      "2": 18.7,
-      "3": 6.4,
-      "4": 1.8
-     },
-     "btts": 24.5,
-     "mas_local": {
-      "0": 62.9,
-      "1": 26.1,
-      "2": 7.9
-     },
-     "mas_visita": {
-      "0": 38.9,
-      "1": 8.8,
-      "2": 1.4
-     },
-     "marcadores": [
-      [
-       "0-0",
-       22.7
-      ],
-      [
-       "1-0",
-       22.5
-      ],
-      [
-       "0-1",
-       11.2
-      ],
-      [
-       "2-0",
-       11.1
-      ],
-      [
-       "1-1",
-       11.1
-      ]
-     ],
-     "goles_esp": {
-      "home": 0.99,
-      "away": 0.49
-     },
-     "jugados": {
-      "home": 13,
-      "away": 13
-     }
-    },
-    "penal": {
-     "home": 0,
-     "away": 0,
-     "global": 0
-    },
-    "h2h": []
-   }
-  },
-  {
-   "id": 564794,
-   "fecha": "2026-12-20T15:15:00Z",
-   "liga": {
-    "id": "PD",
-    "nombre": "LaLiga",
-    "pais": "España",
-    "logo": "https://crests.football-data.org/laliga.png"
-   },
-   "local": {
-    "id": 558,
-    "nombre": "Celta",
-    "logo": "https://crests.football-data.org/558.png"
-   },
-   "visitante": {
-    "id": 78,
-    "nombre": "Atleti",
-    "logo": "https://crests.football-data.org/78.png"
-   },
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 77,
-     "texto": "Atleti gana o empata",
-     "nivel": "confiada"
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 75,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
-    }
-   ],
-   "por_nivel": {
-    "media": [
-     {
-      "mercado": "mas15",
-      "lado": null,
-      "prob": 72,
-      "texto": "Más de 1.5 goles",
-      "nivel": "media"
-     }
-    ],
-    "confiada": [
-     {
-      "mercado": "doble",
-      "lado": "away",
-      "prob": 77,
-      "texto": "Atleti gana o empata",
-      "nivel": "confiada"
-     },
-     {
-      "mercado": "menos35",
-      "lado": null,
-      "prob": 75,
-      "texto": "Menos de 3.5 goles",
-      "nivel": "confiada"
-     }
-    ],
-    "super": []
-   },
-   "nivel_max": "confiada",
-   "analisis": {
-    "percent": {
-     "home": 23.3,
-     "draw": 25.3,
-     "away": 51.4
-    },
-    "mas15": 72.1,
-    "menos35": 74.9,
-    "mas25": 46.6,
-    "ambos": 49.1,
-    "goles_esp": {
-     "home": 0.97,
-     "away": 1.57
-    },
-    "ultimos5": {
-     "home": 13,
-     "away": 47
-    },
-    "forma": {
-     "home": 22,
-     "away": 78
-    },
-    "gf": {
-     "home": 0.88,
-     "away": 2.18
-    },
-    "gc": {
-     "home": 1.19,
-     "away": 1.29
-    },
-    "jugados": {
-     "home": 16,
-     "away": 17
-    },
-    "mercados": {
-     "h": 23.3,
-     "x": 25.3,
-     "a": 51.4,
-     "dc": {
-      "1x": 48.6,
-      "x2": 76.7,
-      "12": 74.7
-     },
-     "dnb": {
-      "h": 31.2,
-      "a": 68.8
-     },
-     "mas": {
-      "0": 92.1,
-      "1": 72.1,
-      "2": 46.6,
-      "3": 25.1,
-      "4": 11.4
-     },
-     "btts": 49.1,
-     "mas_local": {
-      "0": 62.0,
-      "1": 25.3,
-      "2": 7.5
-     },
-     "mas_visita": {
-      "0": 79.2,
-      "1": 46.6,
-      "2": 20.9
-     },
-     "marcadores": [
-      [
-       "0-1",
-       12.4
-      ],
-      [
-       "1-1",
-       12.0
-      ],
-      [
-       "0-2",
-       9.7
-      ],
-      [
-       "1-2",
-       9.4
-      ],
-      [
-       "0-0",
-       7.9
-      ]
-     ]
-    },
-    "mercados_1t": {
-     "h": 18.0,
-     "x": 46.0,
-     "a": 36.0,
-     "dc": {
-      "1x": 64.0,
-      "x2": 82.0,
-      "12": 54.0
-     },
-     "mas": {
-      "0": 63.0,
-      "1": 26.2,
-      "2": 7.9,
-      "3": 1.9,
-      "4": 0.4
-     },
-     "btts": 14.3,
-     "mas_local": {
-      "0": 30.5,
-      "1": 5.2,
-      "2": 0.6
-     },
-     "mas_visita": {
-      "0": 46.8,
-      "1": 13.2,
-      "2": 2.6
-     },
-     "marcadores": [
-      [
-       "0-0",
-       37.0
-      ],
-      [
-       "0-1",
-       23.3
-      ],
-      [
-       "1-0",
-       13.4
-      ],
-      [
-       "1-1",
-       8.5
-      ],
-      [
-       "0-2",
-       7.4
-      ]
-     ],
-     "goles_esp": {
-      "home": 0.36,
-      "away": 0.63
-     },
-     "jugados": {
-      "home": 16,
-      "away": 17
-     }
-    },
-    "penal": {
-     "home": 5,
-     "away": 0,
-     "global": 0
-    },
-    "h2h": [
-     {
-      "fecha": "2026-05-09T16:30:00Z",
-      "local": "Atleti",
-      "visita": "Celta",
-      "gl": 0,
-      "gv": 1
-     },
-     {
-      "fecha": "2025-10-05T19:00:00Z",
-      "local": "Celta",
-      "visita": "Atleti",
-      "gl": 1,
-      "gv": 1
-     },
-     {
-      "fecha": "2025-02-15T17:30:00Z",
-      "local": "Atleti",
-      "visita": "Celta",
-      "gl": 1,
-      "gv": 1
-     },
-     {
-      "fecha": "2024-09-26T19:00:00Z",
-      "local": "Celta",
-      "visita": "Atleti",
-      "gl": 0,
-      "gv": 1
-     },
-     {
-      "fecha": "2024-05-12T14:15:00Z",
-      "local": "Atleti",
-      "visita": "Celta",
-      "gl": 1,
-      "gv": 0
-     }
-    ]
-   }
-  },
-  {
-   "id": 567390,
-   "fecha": "2026-12-20T15:30:00Z",
-   "liga": {
-    "id": "PPL",
-    "nombre": "Primeira Liga",
-    "pais": "Portugal",
-    "logo": "https://crests.football-data.org/PPL.png"
-   },
-   "local": {
-    "id": 5529,
-    "nombre": "CD Nacional",
-    "logo": "https://crests.football-data.org/5529.png"
-   },
-   "visitante": {
-    "id": 583,
-    "nombre": "Moreirense",
-    "logo": "https://crests.football-data.org/583.png"
-   },
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 78,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
-    }
-   ],
-   "por_nivel": {
-    "media": [
-     {
-      "mercado": "menos35",
-      "lado": null,
-      "prob": 67,
-      "texto": "Menos de 3.5 goles",
-      "nivel": "media"
-     }
-    ],
-    "confiada": [
-     {
-      "mercado": "mas15",
-      "lado": null,
-      "prob": 78,
-      "texto": "Más de 1.5 goles",
-      "nivel": "confiada"
-     }
-    ],
-    "super": []
-   },
-   "nivel_max": "confiada",
-   "analisis": {
-    "percent": {
-     "home": 34.5,
-     "draw": 24.8,
-     "away": 40.7
-    },
-    "mas15": 78.2,
-    "menos35": 67.4,
-    "mas25": 55.0,
-    "ambos": 58.1,
-    "goles_esp": {
-     "home": 1.37,
-     "away": 1.51
-    },
-    "ultimos5": {
-     "home": 60,
-     "away": 27
-    },
-    "forma": {
-     "home": 69,
-     "away": 31
-    },
-    "gf": {
-     "home": 1.0,
-     "away": 1.21
-    },
-    "gc": {
-     "home": 1.71,
-     "away": 1.86
-    },
-    "jugados": {
-     "home": 14,
-     "away": 14
-    },
-    "mercados": {
-     "h": 34.5,
-     "x": 24.8,
-     "a": 40.7,
-     "dc": {
-      "1x": 59.3,
-      "x2": 65.5,
-      "12": 75.2
-     },
-     "dnb": {
-      "h": 45.9,
-      "a": 54.1
-     },
-     "mas": {
-      "0": 94.4,
-      "1": 78.2,
-      "2": 55.0,
-      "3": 32.6,
-      "4": 16.5
-     },
-     "btts": 58.1,
-     "mas_local": {
-      "0": 74.7,
-      "1": 39.9,
-      "2": 16.0
-     },
-     "mas_visita": {
-      "0": 77.9,
-      "1": 44.5,
-      "2": 19.3
-     },
-     "marcadores": [
-      [
-       "1-1",
-       11.6
-      ],
-      [
-       "1-2",
-       8.8
-      ],
-      [
-       "0-1",
-       8.5
-      ],
-      [
-       "2-1",
-       8.0
-      ],
-      [
-       "1-0",
-       7.7
-      ]
-     ]
-    },
-    "mercados_1t": {
-     "h": 22.2,
-     "x": 34.5,
-     "a": 43.3,
-     "dc": {
-      "1x": 56.7,
-      "x2": 77.8,
-      "12": 65.5
-     },
-     "mas": {
-      "0": 79.7,
-      "1": 47.3,
-      "2": 21.5,
-      "3": 7.8,
-      "4": 2.3
-     },
-     "btts": 28.6,
-     "mas_local": {
-      "0": 45.7,
-      "1": 12.6,
-      "2": 2.4
-     },
-     "mas_visita": {
-      "0": 62.5,
-      "1": 25.8,
-      "2": 7.7
-     },
-     "marcadores": [
-      [
-       "0-0",
-       20.3
-      ],
-      [
-       "0-1",
-       20.0
-      ],
-      [
-       "1-0",
-       12.4
-      ],
-      [
-       "1-1",
-       12.2
-      ],
-      [
-       "0-2",
-       9.8
-      ]
-     ],
-     "goles_esp": {
-      "home": 0.61,
-      "away": 0.98
-     },
-     "jugados": {
-      "home": 14,
-      "away": 14
-     }
-    },
-    "penal": {
-     "home": 0,
-     "away": 5,
-     "global": 0
-    },
-    "h2h": [
-     {
-      "fecha": "2026-03-07T15:30:00Z",
-      "local": "Moreirense",
-      "visita": "CD Nacional",
-      "gl": 1,
-      "gv": 1
-     },
-     {
-      "fecha": "2025-10-04T14:30:00Z",
-      "local": "CD Nacional",
-      "visita": "Moreirense",
-      "gl": 3,
-      "gv": 2
-     },
-     {
-      "fecha": "2025-04-27T14:30:00Z",
-      "local": "Moreirense",
-      "visita": "CD Nacional",
-      "gl": 1,
-      "gv": 1
-     },
-     {
-      "fecha": "2024-12-14T18:00:00Z",
-      "local": "CD Nacional",
-      "visita": "Moreirense",
-      "gl": 1,
-      "gv": 0
-     }
-    ]
-   }
-  },
-  {
-   "id": 558796,
-   "fecha": "2026-12-20T15:45:00Z",
-   "liga": {
-    "id": "DED",
-    "nombre": "Eredivisie",
-    "pais": "Países Bajos",
-    "logo": "https://crests.football-data.org/ED.png"
-   },
-   "local": {
-    "id": 718,
-    "nombre": "Go Ahead",
-    "logo": "https://crests.football-data.org/718.png"
-   },
-   "visitante": {
-    "id": 678,
-    "nombre": "Ajax",
-    "logo": "https://crests.football-data.org/678.png"
-   },
-   "picks": [
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 78,
-     "texto": "Más de 2.5 goles",
-     "nivel": "confiada"
-    },
-    {
-     "mercado": "1x2",
-     "lado": "away",
-     "prob": 75,
-     "texto": "Gana: Ajax",
-     "nivel": "confiada"
-    }
-   ],
-   "por_nivel": {
-    "media": [],
-    "confiada": [
-     {
-      "mercado": "mas25",
-      "lado": null,
-      "prob": 78,
-      "texto": "Más de 2.5 goles",
-      "nivel": "confiada"
-     },
-     {
-      "mercado": "1x2",
-      "lado": "away",
-      "prob": 75,
-      "texto": "Gana: Ajax",
-      "nivel": "confiada"
-     }
-    ],
-    "super": [
-     {
-      "mercado": "mas15",
-      "lado": null,
-      "prob": 92,
-      "texto": "Más de 1.5 goles",
-      "nivel": "super"
-     },
-     {
-      "mercado": "doble",
-      "lado": "away",
-      "prob": 89,
-      "texto": "Ajax gana o empata",
-      "nivel": "super"
-     }
-    ]
-   },
-   "nivel_max": "confiada",
-   "analisis": {
-    "percent": {
-     "home": 10.9,
-     "draw": 13.7,
-     "away": 75.4
-    },
-    "mas15": 91.9,
-    "menos35": 40.6,
-    "mas25": 78.2,
-    "ambos": 64.2,
-    "goles_esp": {
-     "home": 1.12,
-     "away": 3.02
-    },
-    "ultimos5": {
-     "home": 40,
-     "away": 73
-    },
-    "forma": {
-     "home": 35,
-     "away": 65
-    },
-    "gf": {
-     "home": 1.69,
-     "away": 2.62
-    },
-    "gc": {
-     "home": 2.31,
-     "away": 1.06
-    },
-    "jugados": {
-     "home": 16,
-     "away": 16
-    },
-    "mercados": {
-     "h": 10.9,
-     "x": 13.7,
-     "a": 75.4,
-     "dc": {
-      "1x": 24.6,
-      "x2": 89.1,
-      "12": 86.3
-     },
-     "dnb": {
-      "h": 12.7,
-      "a": 87.3
-     },
-     "mas": {
-      "0": 98.4,
-      "1": 91.9,
-      "2": 78.2,
-      "3": 59.4,
-      "4": 39.9
-     },
-     "btts": 64.2,
-     "mas_local": {
-      "0": 67.5,
-      "1": 31.0,
-      "2": 10.5
-     },
-     "mas_visita": {
-      "0": 95.1,
-      "1": 80.4,
-      "2": 58.1
-     },
-     "marcadores": [
-      [
-       "1-3",
-       8.2
-      ],
-      [
-       "1-2",
-       8.1
-      ],
-      [
-       "0-3",
-       7.3
-      ],
-      [
-       "0-2",
-       7.2
-      ],
-      [
-       "1-4",
-       6.2
-      ]
-     ]
-    },
-    "mercados_1t": {
-     "h": 11.3,
-     "x": 28.9,
-     "a": 59.8,
-     "dc": {
-      "1x": 40.2,
-      "x2": 88.7,
-      "12": 71.1
-     },
-     "mas": {
-      "0": 81.9,
-      "1": 50.9,
-      "2": 24.5,
-      "3": 9.4,
-      "4": 3.0
-     },
-     "btts": 24.1,
-     "mas_local": {
-      "0": 33.0,
-      "1": 6.2,
-      "2": 0.8
-     },
-     "mas_visita": {
-      "0": 72.9,
-      "1": 37.6,
-      "2": 14.5
-     },
-     "marcadores": [
-      [
-       "0-1",
-       23.7
-      ],
-      [
-       "0-0",
-       18.1
-      ],
-      [
-       "0-2",
-       15.5
-      ],
-      [
-       "1-1",
-       9.5
-      ],
-      [
-       "1-0",
-       7.3
-      ]
-     ],
-     "goles_esp": {
-      "home": 0.4,
-      "away": 1.31
-     },
-     "jugados": {
-      "home": 16,
-      "away": 16
-     }
-    },
-    "penal": {
-     "home": 5,
-     "away": 0,
-     "global": 0
-    },
-    "h2h": [
-     {
-      "fecha": "2026-01-17T15:30:00Z",
-      "local": "Ajax",
-      "visita": "Go Ahead",
-      "gl": 2,
-      "gv": 2
-     },
-     {
-      "fecha": "2025-08-17T10:15:00Z",
-      "local": "Go Ahead",
-      "visita": "Ajax",
-      "gl": 2,
-      "gv": 2
-     },
-     {
-      "fecha": "2025-02-23T13:30:00Z",
-      "local": "Ajax",
-      "visita": "Go Ahead",
-      "gl": 2,
-      "gv": 0
-     },
-     {
-      "fecha": "2024-09-21T18:00:00Z",
-      "local": "Go Ahead",
-      "visita": "Ajax",
-      "gl": 1,
-      "gv": 1
-     },
-     {
-      "fecha": "2024-04-04T19:00:00Z",
-      "local": "Ajax",
-      "visita": "Go Ahead",
-      "gl": 1,
-      "gv": 1
-     }
-    ]
-   }
-  },
   {
    "id": 560699,
    "fecha": "2026-12-20T16:30:00Z",
@@ -3884,7 +533,7 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 73,
+     "prob": 72,
      "texto": "Genoa gana o empata",
      "nivel": "media"
     }
@@ -3894,7 +543,7 @@
      {
       "mercado": "doble",
       "lado": "home",
-      "prob": 73,
+      "prob": 72,
       "texto": "Genoa gana o empata",
       "nivel": "media"
      },
@@ -3920,17 +569,17 @@
    "nivel_max": "confiada",
    "analisis": {
     "percent": {
-     "home": 47.9,
-     "draw": 24.7,
-     "away": 27.3
+     "home": 47.6,
+     "draw": 24.8,
+     "away": 27.6
     },
-    "mas15": 76.2,
-    "menos35": 70.1,
-    "mas25": 52.1,
+    "mas15": 76.1,
+    "menos35": 70.2,
+    "mas25": 52.0,
     "ambos": 54.7,
     "goles_esp": {
-     "home": 1.61,
-     "away": 1.15
+     "home": 1.6,
+     "away": 1.16
     },
     "ultimos5": {
      "home": 27,
@@ -3953,40 +602,40 @@
      "away": 15
     },
     "mercados": {
-     "h": 47.9,
-     "x": 24.7,
-     "a": 27.3,
+     "h": 47.6,
+     "x": 24.8,
+     "a": 27.6,
      "dc": {
-      "1x": 72.7,
-      "x2": 52.1,
-      "12": 75.3
+      "1x": 72.4,
+      "x2": 52.4,
+      "12": 75.2
      },
      "dnb": {
-      "h": 63.7,
-      "a": 36.3
+      "h": 63.3,
+      "a": 36.7
      },
      "mas": {
-      "0": 93.7,
-      "1": 76.2,
-      "2": 52.1,
-      "3": 29.9,
+      "0": 93.6,
+      "1": 76.1,
+      "2": 52.0,
+      "3": 29.8,
       "4": 14.6
      },
      "btts": 54.7,
      "mas_local": {
-      "0": 80.0,
-      "1": 47.7,
-      "2": 21.9
+      "0": 79.8,
+      "1": 47.5,
+      "2": 21.6
      },
      "mas_visita": {
-      "0": 68.4,
-      "1": 32.0,
-      "2": 11.0
+      "0": 68.6,
+      "1": 32.2,
+      "2": 11.1
      },
      "marcadores": [
       [
        "1-1",
-       11.7
+       11.8
       ],
       [
        "1-0",
@@ -3998,40 +647,40 @@
       ],
       [
        "2-0",
-       8.2
+       8.1
       ],
       [
        "0-1",
-       7.3
+       7.4
       ]
      ]
     },
     "mercados_1t": {
-     "h": 40.8,
-     "x": 33.6,
-     "a": 25.6,
+     "h": 41.0,
+     "x": 33.5,
+     "a": 25.5,
      "dc": {
-      "1x": 74.4,
-      "x2": 59.2,
-      "12": 66.4
+      "1x": 74.5,
+      "x2": 59.0,
+      "12": 66.5
      },
      "mas": {
       "0": 81.7,
-      "1": 50.6,
-      "2": 24.2,
+      "1": 50.7,
+      "2": 24.3,
       "3": 9.3,
       "4": 3.0
      },
      "btts": 32.0,
      "mas_local": {
-      "0": 62.7,
-      "1": 25.9,
+      "0": 62.8,
+      "1": 26.1,
       "2": 7.8
      },
      "mas_visita": {
-      "0": 51.0,
-      "1": 16.0,
-      "2": 3.6
+      "0": 50.9,
+      "1": 15.9,
+      "2": 3.5
      },
      "marcadores": [
       [
@@ -4040,7 +689,7 @@
       ],
       [
        "1-0",
-       18.0
+       18.1
       ],
       [
        "0-1",
@@ -4048,7 +697,7 @@
       ],
       [
        "1-1",
-       12.9
+       12.8
       ],
       [
        "2-0",
@@ -4138,13 +787,20 @@
     {
      "mercado": "doble",
      "lado": "away",
-     "prob": 75,
+     "prob": 74,
      "texto": "Levante gana o empata",
-     "nivel": "confiada"
+     "nivel": "media"
     }
    ],
    "por_nivel": {
     "media": [
+     {
+      "mercado": "doble",
+      "lado": "away",
+      "prob": 74,
+      "texto": "Levante gana o empata",
+      "nivel": "media"
+     },
      {
       "mercado": "mas15",
       "lado": null,
@@ -4160,13 +816,6 @@
       "prob": 80,
       "texto": "Menos de 3.5 goles",
       "nivel": "confiada"
-     },
-     {
-      "mercado": "doble",
-      "lado": "away",
-      "prob": 75,
-      "texto": "Levante gana o empata",
-      "nivel": "confiada"
      }
     ],
     "super": []
@@ -4176,12 +825,12 @@
     "percent": {
      "home": 25.4,
      "draw": 27.4,
-     "away": 47.3
+     "away": 47.1
     },
-    "mas15": 67.2,
-    "menos35": 79.7,
-    "mas25": 40.7,
-    "ambos": 45.4,
+    "mas15": 67.1,
+    "menos35": 79.8,
+    "mas25": 40.6,
+    "ambos": 45.3,
     "goles_esp": {
      "home": 0.93,
      "away": 1.38
@@ -4209,33 +858,33 @@
     "mercados": {
      "h": 25.4,
      "x": 27.4,
-     "a": 47.3,
+     "a": 47.1,
      "dc": {
-      "1x": 52.7,
+      "1x": 52.9,
       "x2": 74.6,
       "12": 72.6
      },
      "dnb": {
-      "h": 34.9,
-      "a": 65.1
+      "h": 35.1,
+      "a": 64.9
      },
      "mas": {
-      "0": 90.1,
-      "1": 67.2,
-      "2": 40.7,
-      "3": 20.3,
+      "0": 90.0,
+      "1": 67.1,
+      "2": 40.6,
+      "3": 20.2,
       "4": 8.5
      },
-     "btts": 45.4,
+     "btts": 45.3,
      "mas_local": {
       "0": 60.6,
       "1": 23.9,
       "2": 6.8
      },
      "mas_visita": {
-      "0": 74.8,
-      "1": 40.1,
-      "2": 16.2
+      "0": 74.7,
+      "1": 40.0,
+      "2": 16.1
      },
      "marcadores": [
       [
@@ -4244,11 +893,11 @@
       ],
       [
        "1-1",
-       12.7
+       12.8
       ],
       [
        "0-0",
-       9.9
+       10.0
       ],
       [
        "0-2",
@@ -4256,16 +905,16 @@
       ],
       [
        "1-0",
-       9.2
+       9.3
       ]
      ]
     },
     "mercados_1t": {
      "h": 15.6,
      "x": 48.9,
-     "a": 35.6,
+     "a": 35.5,
      "dc": {
-      "1x": 64.4,
+      "1x": 64.5,
       "x2": 84.4,
       "12": 51.1
      },
@@ -4311,7 +960,7 @@
      ],
      "goles_esp": {
       "home": 0.3,
-      "away": 0.59
+      "away": 0.58
      },
      "jugados": {
       "home": 16,
@@ -4425,10 +1074,10 @@
      "draw": 23.7,
      "away": 23.5
     },
-    "mas15": 77.2,
-    "menos35": 68.8,
-    "mas25": 53.4,
-    "ambos": 54.4,
+    "mas15": 77.1,
+    "menos35": 68.9,
+    "mas25": 53.3,
+    "ambos": 54.3,
     "goles_esp": {
      "home": 1.74,
      "away": 1.08
@@ -4468,20 +1117,20 @@
      },
      "mas": {
       "0": 94.0,
-      "1": 77.2,
-      "2": 53.4,
-      "3": 31.2,
-      "4": 15.5
+      "1": 77.1,
+      "2": 53.3,
+      "3": 31.1,
+      "4": 15.4
      },
-     "btts": 54.4,
+     "btts": 54.3,
      "mas_local": {
       "0": 82.4,
       "1": 51.8,
-      "2": 25.3
+      "2": 25.2
      },
      "mas_visita": {
-      "0": 66.0,
-      "1": 29.3,
+      "0": 65.9,
+      "1": 29.2,
       "2": 9.5
      },
      "marcadores": [
@@ -4499,7 +1148,7 @@
       ],
       [
        "2-0",
-       9.0
+       9.1
       ],
       [
        "0-1",
@@ -4509,23 +1158,23 @@
     },
     "mercados_1t": {
      "h": 37.5,
-     "x": 42.9,
+     "x": 43.0,
      "a": 19.6,
      "dc": {
       "1x": 80.4,
       "x2": 62.5,
-      "12": 57.1
+      "12": 57.0
      },
      "mas": {
       "0": 67.4,
-      "1": 30.9,
+      "1": 30.8,
       "2": 10.4,
       "3": 2.7,
       "4": 0.6
      },
      "btts": 17.3,
      "mas_local": {
-      "0": 50.3,
+      "0": 50.2,
       "1": 15.5,
       "2": 3.4
      },
@@ -5169,16 +1818,16 @@
    "nivel_max": "confiada",
    "analisis": {
     "percent": {
-     "home": 76.4,
+     "home": 76.3,
      "draw": 14.1,
      "away": 9.6
     },
-    "mas15": 88.4,
+    "mas15": 88.3,
     "menos35": 49.5,
     "mas25": 71.4,
     "ambos": 56.1,
     "goles_esp": {
-     "home": 2.79,
+     "home": 2.78,
      "away": 0.91
     },
     "ultimos5": {
@@ -5202,21 +1851,21 @@
      "away": 16
     },
     "mercados": {
-     "h": 76.4,
+     "h": 76.3,
      "x": 14.1,
      "a": 9.6,
      "dc": {
       "1x": 90.4,
-      "x2": 23.6,
+      "x2": 23.7,
       "12": 85.9
      },
      "dnb": {
-      "h": 88.9,
-      "a": 11.1
+      "h": 88.8,
+      "a": 11.2
      },
      "mas": {
       "0": 97.5,
-      "1": 88.4,
+      "1": 88.3,
       "2": 71.4,
       "3": 50.5,
       "4": 31.2
@@ -5224,12 +1873,12 @@
      "btts": 56.1,
      "mas_local": {
       "0": 93.8,
-      "1": 76.7,
+      "1": 76.6,
       "2": 52.7
      },
      "mas_visita": {
       "0": 59.8,
-      "1": 23.1,
+      "1": 23.2,
       "2": 6.5
      },
      "marcadores": [
@@ -5256,56 +1905,56 @@
      ]
     },
     "mercados_1t": {
-     "h": 59.1,
-     "x": 28.3,
-     "a": 12.7,
+     "h": 59.8,
+     "x": 27.9,
+     "a": 12.3,
      "dc": {
-      "1x": 87.3,
-      "x2": 40.9,
-      "12": 71.7
+      "1x": 87.7,
+      "x2": 40.2,
+      "12": 72.1
      },
      "mas": {
-      "0": 83.6,
-      "1": 54.0,
-      "2": 27.2,
-      "3": 11.0,
-      "4": 3.7
+      "0": 83.9,
+      "1": 54.6,
+      "2": 27.7,
+      "3": 11.3,
+      "4": 3.8
      },
      "btts": 27.4,
      "mas_local": {
-      "0": 74.0,
-      "1": 39.0,
-      "2": 15.4
+      "0": 74.6,
+      "1": 39.8,
+      "2": 15.9
      },
      "mas_visita": {
-      "0": 37.0,
-      "1": 7.9,
-      "2": 1.2
+      "0": 36.8,
+      "1": 7.8,
+      "2": 1.1
      },
      "marcadores": [
       [
        "1-0",
-       22.1
+       22.0
       ],
       [
        "0-0",
-       16.4
+       16.1
       ],
       [
        "2-0",
-       14.9
+       15.1
       ],
       [
        "1-1",
-       10.2
+       10.1
       ],
       [
        "0-1",
-       7.6
+       7.4
       ]
      ],
      "goles_esp": {
-      "home": 1.35,
+      "home": 1.37,
       "away": 0.46
      },
      "jugados": {
@@ -5409,16 +2058,16 @@
    "nivel_max": "confiada",
    "analisis": {
     "percent": {
-     "home": 38.6,
+     "home": 38.3,
      "draw": 24.8,
-     "away": 36.6
+     "away": 36.9
     },
     "mas15": 78.5,
     "menos35": 67.0,
     "mas25": 55.4,
     "ambos": 58.6,
     "goles_esp": {
-     "home": 1.47,
+     "home": 1.46,
      "away": 1.43
     },
     "ultimos5": {
@@ -5442,17 +2091,17 @@
      "away": 15
     },
     "mercados": {
-     "h": 38.6,
+     "h": 38.3,
      "x": 24.8,
-     "a": 36.6,
+     "a": 36.9,
      "dc": {
-      "1x": 63.4,
-      "x2": 61.4,
+      "1x": 63.1,
+      "x2": 61.7,
       "12": 75.2
      },
      "dnb": {
-      "h": 51.3,
-      "a": 48.7
+      "h": 50.9,
+      "a": 49.1
      },
      "mas": {
       "0": 94.5,
@@ -5463,14 +2112,14 @@
      },
      "btts": 58.6,
      "mas_local": {
-      "0": 77.1,
-      "1": 43.3,
-      "2": 18.4
+      "0": 76.9,
+      "1": 43.0,
+      "2": 18.2
      },
      "mas_visita": {
-      "0": 76.0,
-      "1": 41.8,
-      "2": 17.3
+      "0": 76.2,
+      "1": 42.0,
+      "2": 17.5
      },
      "marcadores": [
       [
@@ -5496,16 +2145,16 @@
      ]
     },
     "mercados_1t": {
-     "h": 32.4,
+     "h": 32.5,
      "x": 43.1,
-     "a": 24.5,
+     "a": 24.4,
      "dc": {
-      "1x": 75.5,
-      "x2": 67.6,
+      "1x": 75.6,
+      "x2": 67.5,
       "12": 56.9
      },
      "mas": {
-      "0": 68.0,
+      "0": 68.1,
       "1": 31.6,
       "2": 10.8,
       "3": 2.9,
@@ -5513,19 +2162,19 @@
      },
      "btts": 18.7,
      "mas_local": {
-      "0": 46.8,
-      "1": 13.2,
-      "2": 2.6
+      "0": 46.9,
+      "1": 13.3,
+      "2": 2.7
      },
      "mas_visita": {
-      "0": 39.9,
+      "0": 39.8,
       "1": 9.3,
       "2": 1.5
      },
      "marcadores": [
       [
        "0-0",
-       32.0
+       31.9
       ],
       [
        "1-0",
@@ -5533,7 +2182,7 @@
       ],
       [
        "0-1",
-       16.3
+       16.2
       ],
       [
        "1-1",
@@ -5655,7 +2304,7 @@
      {
       "mercado": "doble",
       "lado": "away",
-      "prob": 86,
+      "prob": 85,
       "texto": "Real Madrid gana o empata",
       "nivel": "super"
      }
@@ -5664,17 +2313,17 @@
    "nivel_max": "confiada",
    "analisis": {
     "percent": {
-     "home": 14.6,
+     "home": 14.7,
      "draw": 19.4,
-     "away": 66.1
+     "away": 65.9
     },
-    "mas15": 81.0,
-    "menos35": 63.4,
-    "mas25": 59.0,
-    "ambos": 52.6,
+    "mas15": 80.9,
+    "menos35": 63.5,
+    "mas25": 58.9,
+    "ambos": 52.5,
     "goles_esp": {
      "home": 0.9,
-     "away": 2.16
+     "away": 2.15
     },
     "ultimos5": {
      "home": 33,
@@ -5697,35 +2346,35 @@
      "away": 17
     },
     "mercados": {
-     "h": 14.6,
+     "h": 14.7,
      "x": 19.4,
-     "a": 66.1,
+     "a": 65.9,
      "dc": {
-      "1x": 33.9,
-      "x2": 85.4,
+      "1x": 34.1,
+      "x2": 85.3,
       "12": 80.6
      },
      "dnb": {
-      "h": 18.1,
-      "a": 81.9
+      "h": 18.2,
+      "a": 81.8
      },
      "mas": {
       "0": 95.3,
-      "1": 81.0,
-      "2": 59.0,
-      "3": 36.6,
-      "4": 19.5
+      "1": 80.9,
+      "2": 58.9,
+      "3": 36.5,
+      "4": 19.4
      },
-     "btts": 52.6,
+     "btts": 52.5,
      "mas_local": {
       "0": 59.5,
       "1": 22.9,
       "2": 6.3
      },
      "mas_visita": {
-      "0": 88.4,
-      "1": 63.5,
-      "2": 36.6
+      "0": 88.3,
+      "1": 63.3,
+      "2": 36.4
      },
      "marcadores": [
       [
@@ -5738,11 +2387,11 @@
       ],
       [
        "1-2",
-       9.8
+       9.9
       ],
       [
        "1-1",
-       9.1
+       9.2
       ],
       [
        "0-3",
@@ -5761,7 +2410,7 @@
      },
      "mas": {
       "0": 72.8,
-      "1": 37.4,
+      "1": 37.3,
       "2": 14.3,
       "3": 4.3,
       "4": 1.1
@@ -5773,7 +2422,7 @@
       "2": 0.5
      },
      "mas_visita": {
-      "0": 61.5,
+      "0": 61.4,
       "1": 24.7,
       "2": 7.2
      },
@@ -6624,16 +3273,16 @@
    "analisis": {
     "percent": {
      "home": 47.1,
-     "draw": 24.4,
-     "away": 28.5
+     "draw": 24.5,
+     "away": 28.4
     },
-    "mas15": 77.7,
-    "menos35": 68.2,
-    "mas25": 54.1,
-    "ambos": 56.6,
+    "mas15": 77.6,
+    "menos35": 68.3,
+    "mas25": 54.0,
+    "ambos": 56.5,
     "goles_esp": {
      "home": 1.63,
-     "away": 1.22
+     "away": 1.21
     },
     "ultimos5": {
      "home": 53,
@@ -6657,34 +3306,34 @@
     },
     "mercados": {
      "h": 47.1,
-     "x": 24.4,
-     "a": 28.5,
+     "x": 24.5,
+     "a": 28.4,
      "dc": {
-      "1x": 71.5,
+      "1x": 71.6,
       "x2": 52.9,
-      "12": 75.6
+      "12": 75.5
      },
      "dnb": {
-      "h": 62.3,
-      "a": 37.7
+      "h": 62.4,
+      "a": 37.6
      },
      "mas": {
       "0": 94.2,
-      "1": 77.7,
-      "2": 54.1,
-      "3": 31.8,
-      "4": 16.0
+      "1": 77.6,
+      "2": 54.0,
+      "3": 31.7,
+      "4": 15.9
      },
-     "btts": 56.6,
+     "btts": 56.5,
      "mas_local": {
       "0": 80.4,
       "1": 48.5,
-      "2": 22.5
+      "2": 22.4
      },
      "mas_visita": {
-      "0": 70.3,
-      "1": 34.3,
-      "2": 12.4
+      "0": 70.2,
+      "1": 34.1,
+      "2": 12.3
      },
      "marcadores": [
       [
@@ -6701,7 +3350,7 @@
       ],
       [
        "2-0",
-       7.7
+       7.8
       ],
       [
        "0-1",
@@ -6719,16 +3368,16 @@
       "12": 57.3
      },
      "mas": {
-      "0": 68.7,
+      "0": 68.6,
       "1": 32.3,
       "2": 11.2,
       "3": 3.0,
       "4": 0.7
      },
-     "btts": 19.3,
+     "btts": 19.2,
      "mas_local": {
-      "0": 46.6,
-      "1": 13.1,
+      "0": 46.5,
+      "1": 13.0,
       "2": 2.6
      },
      "mas_visita": {
@@ -6739,7 +3388,7 @@
      "marcadores": [
       [
        "0-0",
-       31.3
+       31.4
       ],
       [
        "1-0",
