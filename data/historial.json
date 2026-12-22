@@ -13733,24 +13733,28 @@
      "lado": "away",
      "prob": 86,
      "texto": "Gana: SL Benfica",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     },
     {
      "mercado": "mas25",
      "lado": null,
      "prob": 77,
      "texto": "Más de 2.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 92,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "2-5"
   },
   {
    "id": 560701,
@@ -13764,31 +13768,36 @@
      "lado": null,
      "prob": 76,
      "texto": "Más de 2.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": false
     },
     {
      "mercado": "btts_si",
      "lado": null,
      "prob": 74,
      "texto": "Ambos equipos marcan",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 68,
      "texto": "Chelsea gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 91,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "0-2"
   },
   {
    "id": 564788,
@@ -13802,24 +13811,28 @@
      "lado": null,
      "prob": 78,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 71,
      "texto": "Athletic gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 68,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "2-1"
   },
   {
    "id": 567387,
@@ -13833,24 +13846,28 @@
      "lado": null,
      "prob": 83,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "1x2",
      "lado": "away",
      "prob": 71,
      "texto": "Gana: Porto",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 88,
      "texto": "Porto gana o empata",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "3-4"
   },
   {
    "id": 567384,
@@ -13862,15 +13879,22 @@
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 74,
+     "prob": 75,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "confiada"
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 66,
      "texto": "Braga gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 72,
+     "texto": "Más de 1.5 goles",
      "nivel": "media"
     }
    ],
@@ -13886,21 +13910,21 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 82,
+     "prob": 81,
      "texto": "Más de 1.5 goles",
      "nivel": "confiada"
     },
     {
      "mercado": "1x2",
      "lado": "home",
-     "prob": 75,
+     "prob": 74,
      "texto": "Gana: Sporting CP",
-     "nivel": "confiada"
+     "nivel": "media"
     },
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 91,
+     "prob": 90,
      "texto": "Sporting CP gana o empata",
      "nivel": "super"
     }
@@ -13911,42 +13935,42 @@
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 552,
-    "aciertos": 369
+    "total": 557,
+    "aciertos": 372
    },
    "confiada": {
-    "total": 417,
-    "aciertos": 331
+    "total": 421,
+    "aciertos": 334
    },
    "super": {
-    "total": 201,
-    "aciertos": 161
+    "total": 205,
+    "aciertos": 165
    }
   },
   "por_mercado": {
    "mas15": {
-    "total": 342,
-    "aciertos": 277
+    "total": 346,
+    "aciertos": 281
    },
    "doble": {
-    "total": 340,
-    "aciertos": 264
+    "total": 343,
+    "aciertos": 266
    },
    "menos35": {
-    "total": 179,
-    "aciertos": 129
+    "total": 180,
+    "aciertos": 130
    },
    "mas25": {
-    "total": 124,
-    "aciertos": 81
+    "total": 126,
+    "aciertos": 82
    },
    "btts_si": {
-    "total": 85,
+    "total": 86,
     "aciertos": 57
    },
    "1x2": {
-    "total": 71,
-    "aciertos": 37
+    "total": 73,
+    "aciertos": 39
    },
    "menos25": {
     "total": 20,
