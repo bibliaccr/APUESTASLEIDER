@@ -1,307 +1,4 @@
 {
- "565896": {
-  "obtenido": "2026-12-16T04:58:11.372024+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-01-31T14:30:00Z",
-    "local": "Frankfurt",
-    "visita": "Leverkusen",
-    "gl": 1,
-    "gv": 3
-   },
-   {
-    "fecha": "2025-09-12T18:30:00Z",
-    "local": "Leverkusen",
-    "visita": "Frankfurt",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-03-01T17:30:00Z",
-    "local": "Frankfurt",
-    "visita": "Leverkusen",
-    "gl": 1,
-    "gv": 4
-   },
-   {
-    "fecha": "2024-10-19T13:30:00Z",
-    "local": "Leverkusen",
-    "visita": "Frankfurt",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-05-05T15:30:00Z",
-    "local": "Frankfurt",
-    "visita": "Leverkusen",
-    "gl": 1,
-    "gv": 5
-   }
-  ]
- },
- "565901": {
-  "obtenido": "2026-12-16T04:58:11.372024+00:00",
-  "h2h": [
-   {
-    "fecha": "2020-05-27T18:30:00Z",
-    "local": "Augsburg",
-    "visita": "SC Paderborn",
-    "gl": 0,
-    "gv": 0
-   }
-  ]
- },
- "560692": {
-  "obtenido": "2026-12-16T04:58:11.372024+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-01-17T15:00:00Z",
-    "local": "Leeds United",
-    "visita": "Fulham",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-09-13T14:00:00Z",
-    "local": "Fulham",
-    "visita": "Leeds United",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2023-04-22T11:30:00Z",
-    "local": "Fulham",
-    "visita": "Leeds United",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2022-10-23T13:00:00Z",
-    "local": "Leeds United",
-    "visita": "Fulham",
-    "gl": 2,
-    "gv": 3
-   }
-  ]
- },
- "560696": {
-  "obtenido": "2026-12-16T04:58:11.372024+00:00",
-  "h2h": []
- },
- "560698": {
-  "obtenido": "2026-12-16T04:58:11.372024+00:00",
-  "h2h": [
-   {
-    "fecha": "2022-04-18T14:00:00Z",
-    "local": "Coventry City",
-    "visita": "Bournemouth",
-    "gl": 0,
-    "gv": 3
-   },
-   {
-    "fecha": "2021-11-27T15:00:00Z",
-    "local": "Bournemouth",
-    "visita": "Coventry City",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "fecha": "2021-04-10T14:00:00Z",
-    "local": "Bournemouth",
-    "visita": "Coventry City",
-    "gl": 4,
-    "gv": 1
-   },
-   {
-    "fecha": "2020-10-02T18:45:00Z",
-    "local": "Coventry City",
-    "visita": "Bournemouth",
-    "gl": 1,
-    "gv": 3
-   }
-  ]
- },
- "562013": {
-  "obtenido": "2026-12-16T04:58:11.372024+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-04-11T14:00:00Z",
-    "local": "Middlesbrough",
-    "visita": "Portsmouth",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-10-04T14:00:00Z",
-    "local": "Portsmouth",
-    "visita": "Middlesbrough",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-01-18T15:00:00Z",
-    "local": "Portsmouth",
-    "visita": "Middlesbrough",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-08-24T14:00:00Z",
-    "local": "Middlesbrough",
-    "visita": "Portsmouth",
-    "gl": 2,
-    "gv": 2
-   }
-  ]
- },
- "562015": {
-  "obtenido": "2026-12-16T10:05:06.029807+00:00",
-  "h2h": [
-   {
-    "fecha": "2022-05-15T13:00:00Z",
-    "local": "Wolverhampton",
-    "visita": "Norwich",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2021-11-27T15:00:00Z",
-    "local": "Norwich",
-    "visita": "Wolverhampton",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "fecha": "2020-02-23T14:00:00Z",
-    "local": "Wolverhampton",
-    "visita": "Norwich",
-    "gl": 3,
-    "gv": 0
-   }
-  ]
- },
- "562017": {
-  "obtenido": "2026-12-16T10:05:06.029807+00:00",
-  "h2h": [
-   {
-    "fecha": "2025-01-01T15:00:00Z",
-    "local": "Burnley",
-    "visita": "Stoke",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "fecha": "2024-11-30T15:00:00Z",
-    "local": "Stoke",
-    "visita": "Burnley",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "fecha": "2022-12-30T19:45:00Z",
-    "local": "Stoke",
-    "visita": "Burnley",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2022-10-05T18:45:00Z",
-    "local": "Burnley",
-    "visita": "Stoke",
-    "gl": 1,
-    "gv": 1
-   }
-  ]
- },
- "562018": {
-  "obtenido": "2026-12-16T10:05:06.029807+00:00",
-  "h2h": []
- },
- "562019": {
-  "obtenido": "2026-12-16T10:05:06.029807+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-01-24T15:00:00Z",
-    "local": "QPR",
-    "visita": "Wrexham",
-    "gl": 2,
-    "gv": 3
-   },
-   {
-    "fecha": "2025-09-13T14:00:00Z",
-    "local": "Wrexham",
-    "visita": "QPR",
-    "gl": 1,
-    "gv": 3
-   }
-  ]
- },
- "562020": {
-  "obtenido": "2026-12-16T10:05:06.029807+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-04-14T19:00:00Z",
-    "local": "Southampton",
-    "visita": "Blackburn",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-10-25T14:00:00Z",
-    "local": "Blackburn",
-    "visita": "Southampton",
-    "gl": 2,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-04-06T14:00:00Z",
-    "local": "Blackburn",
-    "visita": "Southampton",
-    "gl": 0,
-    "gv": 0
-   },
-   {
-    "fecha": "2023-12-16T15:00:00Z",
-    "local": "Southampton",
-    "visita": "Blackburn",
-    "gl": 4,
-    "gv": 0
-   }
-  ]
- },
- "558800": {
-  "obtenido": "2026-12-16T10:05:06.029807+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-02-14T17:45:00Z",
-    "local": "Excelsior",
-    "visita": "AZ",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2026-01-21T17:45:00Z",
-    "local": "AZ",
-    "visita": "Excelsior",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-03-10T11:15:00Z",
-    "local": "AZ",
-    "visita": "Excelsior",
-    "gl": 4,
-    "gv": 0
-   },
-   {
-    "fecha": "2023-11-04T17:45:00Z",
-    "local": "Excelsior",
-    "visita": "AZ",
-    "gl": 1,
-    "gv": 1
-   }
-  ]
- },
  "558479": {
   "obtenido": "2026-12-16T20:12:10.227410+00:00",
   "h2h": [
@@ -1826,6 +1523,139 @@
     "visita": "Wrexham",
     "gl": 1,
     "gv": 0
+   }
+  ]
+ },
+ "562034": {
+  "obtenido": "2026-12-23T17:47:02.957334+00:00",
+  "h2h": []
+ },
+ "562035": {
+  "obtenido": "2026-12-23T17:47:02.957334+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-01-17T15:00:00Z",
+    "local": "Preston NE",
+    "visita": "Derby County",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-09-20T14:00:00Z",
+    "local": "Derby County",
+    "visita": "Preston NE",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-04-02T18:45:00Z",
+    "local": "Derby County",
+    "visita": "Preston NE",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-11-23T15:00:00Z",
+    "local": "Preston NE",
+    "visita": "Derby County",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2022-04-02T14:00:00Z",
+    "local": "Derby County",
+    "visita": "Preston NE",
+    "gl": 1,
+    "gv": 0
+   }
+  ]
+ },
+ "560710": {
+  "obtenido": "2026-12-23T17:47:02.957334+00:00",
+  "h2h": []
+ },
+ "560707": {
+  "obtenido": "2026-12-23T17:47:02.957334+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-21T20:00:00Z",
+    "local": "Man City",
+    "visita": "Newcastle",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-11-22T17:30:00Z",
+    "local": "Newcastle",
+    "visita": "Man City",
+    "gl": 2,
+    "gv": 1
+   }
+  ]
+ },
+ "567395": {
+  "obtenido": "2026-12-23T17:47:02.957334+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-07T15:30:00Z",
+    "local": "Amadora",
+    "visita": "Santa Clara",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-08-31T19:30:00Z",
+    "local": "Santa Clara",
+    "visita": "Amadora",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-02-23T15:30:00Z",
+    "local": "Amadora",
+    "visita": "Santa Clara",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-09-21T14:30:00Z",
+    "local": "Santa Clara",
+    "visita": "Amadora",
+    "gl": 1,
+    "gv": 0
+   }
+  ]
+ },
+ "560703": {
+  "obtenido": "2026-12-23T17:47:02.957334+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-05-17T11:30:00Z",
+    "local": "Man United",
+    "visita": "Nottingham",
+    "gl": 3,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-11-01T15:00:00Z",
+    "local": "Nottingham",
+    "visita": "Man United",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-04-01T19:00:00Z",
+    "local": "Nottingham",
+    "visita": "Man United",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-12-07T17:30:00Z",
+    "local": "Man United",
+    "visita": "Nottingham",
+    "gl": 2,
+    "gv": 3
    }
   ]
  }

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T03:06:02.756765+00:00",
+ "generado": "2026-12-23T17:47:02.957334+00:00",
  "niveles": {
   "super": 85,
   "confiada": 75,
@@ -3804,7 +3804,43 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-01-17T15:00:00Z",
+      "local": "Preston NE",
+      "visita": "Derby County",
+      "gl": 0,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-09-20T14:00:00Z",
+      "local": "Derby County",
+      "visita": "Preston NE",
+      "gl": 0,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-04-02T18:45:00Z",
+      "local": "Derby County",
+      "visita": "Preston NE",
+      "gl": 2,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-11-23T15:00:00Z",
+      "local": "Preston NE",
+      "visita": "Derby County",
+      "gl": 1,
+      "gv": 1
+     },
+     {
+      "fecha": "2022-04-02T14:00:00Z",
+      "local": "Derby County",
+      "visita": "Preston NE",
+      "gl": 1,
+      "gv": 0
+     }
+    ]
    }
   },
   {
@@ -4421,7 +4457,734 @@
      "away": 0,
      "global": 0
     },
+    "h2h": [
+     {
+      "fecha": "2026-02-21T20:00:00Z",
+      "local": "Man City",
+      "visita": "Newcastle",
+      "gl": 2,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-11-22T17:30:00Z",
+      "local": "Newcastle",
+      "visita": "Man City",
+      "gl": 2,
+      "gv": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": 560706,
+   "fecha": "2026-12-27T14:00:00Z",
+   "liga": {
+    "id": "PL",
+    "nombre": "Premier League",
+    "pais": "Inglaterra",
+    "logo": "https://crests.football-data.org/PL.png"
+   },
+   "local": {
+    "id": 1076,
+    "nombre": "Coventry City",
+    "logo": "https://crests.football-data.org/1076.png"
+   },
+   "visitante": {
+    "id": 61,
+    "nombre": "Chelsea",
+    "logo": "https://crests.football-data.org/61.png"
+   },
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 72,
+     "texto": "Chelsea gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 72,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "btts_si",
+     "lado": null,
+     "prob": 70,
+     "texto": "Ambos equipos marcan",
+     "nivel": "media"
+    }
+   ],
+   "por_nivel": {
+    "media": [
+     {
+      "mercado": "doble",
+      "lado": "away",
+      "prob": 72,
+      "texto": "Chelsea gana o empata",
+      "nivel": "media"
+     },
+     {
+      "mercado": "mas25",
+      "lado": null,
+      "prob": 72,
+      "texto": "Más de 2.5 goles",
+      "nivel": "media"
+     },
+     {
+      "mercado": "btts_si",
+      "lado": null,
+      "prob": 70,
+      "texto": "Ambos equipos marcan",
+      "nivel": "media"
+     }
+    ],
+    "confiada": [],
+    "super": [
+     {
+      "mercado": "mas15",
+      "lado": null,
+      "prob": 88,
+      "texto": "Más de 1.5 goles",
+      "nivel": "super"
+     }
+    ]
+   },
+   "nivel_max": "media",
+   "analisis": {
+    "percent": {
+     "home": 27.8,
+     "draw": 20.7,
+     "away": 51.5
+    },
+    "mas15": 88.5,
+    "menos35": 49.2,
+    "mas25": 71.6,
+    "ambos": 69.7,
+    "goles_esp": {
+     "home": 1.55,
+     "away": 2.15
+    },
+    "ultimos5": {
+     "home": 27,
+     "away": 47
+    },
+    "forma": {
+     "home": 36,
+     "away": 64
+    },
+    "gf": {
+     "home": 1.06,
+     "away": 1.88
+    },
+    "gc": {
+     "home": 2.12,
+     "away": 1.81
+    },
+    "jugados": {
+     "home": 16,
+     "away": 16
+    },
+    "mercados": {
+     "h": 27.8,
+     "x": 20.7,
+     "a": 51.5,
+     "dc": {
+      "1x": 48.5,
+      "x2": 72.2,
+      "12": 79.3
+     },
+     "dnb": {
+      "h": 35.1,
+      "a": 64.9
+     },
+     "mas": {
+      "0": 97.5,
+      "1": 88.5,
+      "2": 71.6,
+      "3": 50.8,
+      "4": 31.4
+     },
+     "btts": 69.7,
+     "mas_local": {
+      "0": 78.9,
+      "1": 46.0,
+      "2": 20.5
+     },
+     "mas_visita": {
+      "0": 88.4,
+      "1": 63.4,
+      "2": 36.5
+     },
+     "marcadores": [
+      [
+       "1-2",
+       8.8
+      ],
+      [
+       "1-1",
+       8.2
+      ],
+      [
+       "2-2",
+       6.9
+      ],
+      [
+       "2-1",
+       6.4
+      ],
+      [
+       "1-3",
+       6.3
+      ]
+     ]
+    },
+    "mercados_1t": {
+     "h": 22.7,
+     "x": 39.1,
+     "a": 38.3,
+     "dc": {
+      "1x": 61.7,
+      "x2": 77.3,
+      "12": 60.9
+     },
+     "mas": {
+      "0": 73.4,
+      "1": 38.2,
+      "2": 14.9,
+      "3": 4.6,
+      "4": 1.1
+     },
+     "btts": 22.6,
+     "mas_local": {
+      "0": 41.4,
+      "1": 10.1,
+      "2": 1.7
+     },
+     "mas_visita": {
+      "0": 54.6,
+      "1": 18.7,
+      "2": 4.6
+     },
+     "marcadores": [
+      [
+       "0-0",
+       26.6
+      ],
+      [
+       "0-1",
+       21.0
+      ],
+      [
+       "1-0",
+       14.2
+      ],
+      [
+       "1-1",
+       11.2
+      ],
+      [
+       "0-2",
+       8.3
+      ]
+     ],
+     "goles_esp": {
+      "home": 0.53,
+      "away": 0.79
+     },
+     "jugados": {
+      "home": 16,
+      "away": 16
+     }
+    },
+    "penal": {
+     "home": 5,
+     "away": 0,
+     "global": 0
+    },
     "h2h": []
+   }
+  },
+  {
+   "id": 567395,
+   "fecha": "2026-12-27T15:30:00Z",
+   "liga": {
+    "id": "PPL",
+    "nombre": "Primeira Liga",
+    "pais": "Portugal",
+    "logo": "https://crests.football-data.org/PPL.png"
+   },
+   "local": {
+    "id": 5530,
+    "nombre": "Santa Clara",
+    "logo": "https://crests.football-data.org/5530.png"
+   },
+   "visitante": {
+    "id": 9136,
+    "nombre": "Amadora",
+    "logo": "https://crests.football-data.org/9136.png"
+   },
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 76,
+     "texto": "Santa Clara gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 76,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    }
+   ],
+   "por_nivel": {
+    "media": [
+     {
+      "mercado": "menos35",
+      "lado": null,
+      "prob": 71,
+      "texto": "Menos de 3.5 goles",
+      "nivel": "media"
+     }
+    ],
+    "confiada": [
+     {
+      "mercado": "doble",
+      "lado": "home",
+      "prob": 76,
+      "texto": "Santa Clara gana o empata",
+      "nivel": "confiada"
+     },
+     {
+      "mercado": "mas15",
+      "lado": null,
+      "prob": 76,
+      "texto": "Más de 1.5 goles",
+      "nivel": "confiada"
+     }
+    ],
+    "super": []
+   },
+   "nivel_max": "confiada",
+   "analisis": {
+    "percent": {
+     "home": 52.1,
+     "draw": 24.2,
+     "away": 23.7
+    },
+    "mas15": 75.6,
+    "menos35": 70.8,
+    "mas25": 51.3,
+    "ambos": 52.9,
+    "goles_esp": {
+     "home": 1.68,
+     "away": 1.05
+    },
+    "ultimos5": {
+     "home": 33,
+     "away": 33
+    },
+    "forma": {
+     "home": 50,
+     "away": 50
+    },
+    "gf": {
+     "home": 1.4,
+     "away": 1.47
+    },
+    "gc": {
+     "home": 0.87,
+     "away": 1.8
+    },
+    "jugados": {
+     "home": 15,
+     "away": 15
+    },
+    "mercados": {
+     "h": 52.1,
+     "x": 24.2,
+     "a": 23.7,
+     "dc": {
+      "1x": 76.3,
+      "x2": 47.9,
+      "12": 75.8
+     },
+     "dnb": {
+      "h": 68.7,
+      "a": 31.3
+     },
+     "mas": {
+      "0": 93.5,
+      "1": 75.6,
+      "2": 51.3,
+      "3": 29.2,
+      "4": 14.1
+     },
+     "btts": 52.9,
+     "mas_local": {
+      "0": 81.3,
+      "1": 50.0,
+      "2": 23.7
+     },
+     "mas_visita": {
+      "0": 65.0,
+      "1": 28.3,
+      "2": 9.0
+     },
+     "marcadores": [
+      [
+       "1-1",
+       11.5
+      ],
+      [
+       "1-0",
+       11.0
+      ],
+      [
+       "2-1",
+       9.7
+      ],
+      [
+       "2-0",
+       9.2
+      ],
+      [
+       "0-1",
+       6.9
+      ]
+     ]
+    },
+    "mercados_1t": {
+     "h": 46.9,
+     "x": 41.4,
+     "a": 11.7,
+     "dc": {
+      "1x": 88.3,
+      "x2": 53.1,
+      "12": 58.6
+     },
+     "mas": {
+      "0": 66.6,
+      "1": 29.9,
+      "2": 9.9,
+      "3": 2.5,
+      "4": 0.5
+     },
+     "btts": 13.4,
+     "mas_local": {
+      "0": 56.0,
+      "1": 19.9,
+      "2": 5.1
+     },
+     "mas_visita": {
+      "0": 23.9,
+      "1": 3.1,
+      "2": 0.3
+     },
+     "marcadores": [
+      [
+       "0-0",
+       33.4
+      ],
+      [
+       "1-0",
+       27.5
+      ],
+      [
+       "2-0",
+       11.3
+      ],
+      [
+       "0-1",
+       9.1
+      ],
+      [
+       "1-1",
+       7.5
+      ]
+     ],
+     "goles_esp": {
+      "home": 0.82,
+      "away": 0.27
+     },
+     "jugados": {
+      "home": 15,
+      "away": 15
+     }
+    },
+    "penal": {
+     "home": 0,
+     "away": 0,
+     "global": 0
+    },
+    "h2h": [
+     {
+      "fecha": "2026-02-07T15:30:00Z",
+      "local": "Amadora",
+      "visita": "Santa Clara",
+      "gl": 1,
+      "gv": 0
+     },
+     {
+      "fecha": "2025-08-31T19:30:00Z",
+      "local": "Santa Clara",
+      "visita": "Amadora",
+      "gl": 0,
+      "gv": 0
+     },
+     {
+      "fecha": "2025-02-23T15:30:00Z",
+      "local": "Amadora",
+      "visita": "Santa Clara",
+      "gl": 0,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-09-21T14:30:00Z",
+      "local": "Santa Clara",
+      "visita": "Amadora",
+      "gl": 1,
+      "gv": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": 560703,
+   "fecha": "2026-12-27T16:30:00Z",
+   "liga": {
+    "id": "PL",
+    "nombre": "Premier League",
+    "pais": "Inglaterra",
+    "logo": "https://crests.football-data.org/PL.png"
+   },
+   "local": {
+    "id": 66,
+    "nombre": "Man United",
+    "logo": "https://crests.football-data.org/66.png"
+   },
+   "visitante": {
+    "id": 351,
+    "nombre": "Nottingham",
+    "logo": "https://crests.football-data.org/351.png"
+   },
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 78,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    }
+   ],
+   "por_nivel": {
+    "media": [
+     {
+      "mercado": "menos35",
+      "lado": null,
+      "prob": 68,
+      "texto": "Menos de 3.5 goles",
+      "nivel": "media"
+     }
+    ],
+    "confiada": [
+     {
+      "mercado": "mas15",
+      "lado": null,
+      "prob": 78,
+      "texto": "Más de 1.5 goles",
+      "nivel": "confiada"
+     }
+    ],
+    "super": []
+   },
+   "nivel_max": "confiada",
+   "analisis": {
+    "percent": {
+     "home": 37.0,
+     "draw": 25.1,
+     "away": 38.0
+    },
+    "mas15": 77.6,
+    "menos35": 68.2,
+    "mas25": 54.1,
+    "ambos": 57.6,
+    "goles_esp": {
+     "home": 1.41,
+     "away": 1.43
+    },
+    "ultimos5": {
+     "home": 20,
+     "away": 60
+    },
+    "forma": {
+     "home": 25,
+     "away": 75
+    },
+    "gf": {
+     "home": 1.31,
+     "away": 1.06
+    },
+    "gc": {
+     "home": 2.19,
+     "away": 1.31
+    },
+    "jugados": {
+     "home": 16,
+     "away": 16
+    },
+    "mercados": {
+     "h": 37.0,
+     "x": 25.1,
+     "a": 38.0,
+     "dc": {
+      "1x": 62.0,
+      "x2": 63.0,
+      "12": 74.9
+     },
+     "dnb": {
+      "h": 49.3,
+      "a": 50.7
+     },
+     "mas": {
+      "0": 94.2,
+      "1": 77.6,
+      "2": 54.1,
+      "3": 31.8,
+      "4": 15.9
+     },
+     "btts": 57.6,
+     "mas_local": {
+      "0": 75.6,
+      "1": 41.2,
+      "2": 16.9
+     },
+     "mas_visita": {
+      "0": 76.1,
+      "1": 42.0,
+      "2": 17.5
+     },
+     "marcadores": [
+      [
+       "1-1",
+       11.8
+      ],
+      [
+       "1-2",
+       8.4
+      ],
+      [
+       "0-1",
+       8.3
+      ],
+      [
+       "2-1",
+       8.3
+      ],
+      [
+       "1-0",
+       8.2
+      ]
+     ]
+    },
+    "mercados_1t": {
+     "h": 25.8,
+     "x": 41.9,
+     "a": 32.3,
+     "dc": {
+      "1x": 67.7,
+      "x2": 74.2,
+      "12": 58.1
+     },
+     "mas": {
+      "0": 69.8,
+      "1": 33.7,
+      "2": 12.0,
+      "3": 3.4,
+      "4": 0.8
+     },
+     "btts": 20.2,
+     "mas_local": {
+      "0": 42.2,
+      "1": 10.5,
+      "2": 1.8
+     },
+     "mas_visita": {
+      "0": 47.8,
+      "1": 13.9,
+      "2": 2.8
+     },
+     "marcadores": [
+      [
+       "0-0",
+       30.2
+      ],
+      [
+       "0-1",
+       19.6
+      ],
+      [
+       "1-0",
+       16.5
+      ],
+      [
+       "1-1",
+       10.7
+      ],
+      [
+       "0-2",
+       6.4
+      ]
+     ],
+     "goles_esp": {
+      "home": 0.55,
+      "away": 0.65
+     },
+     "jugados": {
+      "home": 16,
+      "away": 16
+     }
+    },
+    "penal": {
+     "home": 5,
+     "away": 0,
+     "global": 0
+    },
+    "h2h": [
+     {
+      "fecha": "2026-05-17T11:30:00Z",
+      "local": "Man United",
+      "visita": "Nottingham",
+      "gl": 3,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-11-01T15:00:00Z",
+      "local": "Nottingham",
+      "visita": "Man United",
+      "gl": 2,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-04-01T19:00:00Z",
+      "local": "Nottingham",
+      "visita": "Man United",
+      "gl": 1,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-12-07T17:30:00Z",
+      "local": "Man United",
+      "visita": "Nottingham",
+      "gl": 2,
+      "gv": 3
+     }
+    ]
    }
   }
  ]

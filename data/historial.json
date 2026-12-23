@@ -1,127 +1,6 @@
 {
  "partidos": [
   {
-   "id": 575403,
-   "fecha": "2026-11-24T20:00:00Z",
-   "liga": "Champions League",
-   "local": "Como 1907",
-   "visitante": "PAE AEK",
-   "picks": [
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 87,
-     "texto": "Más de 2.5 goles",
-     "nivel": "super",
-     "acierto": false
-    },
-    {
-     "mercado": "1x2",
-     "lado": "home",
-     "prob": 82,
-     "texto": "Gana: Como 1907",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 66,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 89,
-     "texto": "Como 1907 gana o empata",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-0"
-  },
-  {
-   "id": 561957,
-   "fecha": "2026-11-24T20:00:00Z",
-   "liga": "Championship",
-   "local": "Wolverhampton",
-   "visitante": "Derby County",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 83,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "1x2",
-     "lado": "home",
-     "prob": 74,
-     "texto": "Gana: Wolverhampton",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 90,
-     "texto": "Wolverhampton gana o empata",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "3-0"
-  },
-  {
-   "id": 555102,
-   "fecha": "2026-11-24T21:00:00Z",
-   "liga": "Brasileirão Serie A",
-   "local": "Chapecoense",
-   "visitante": "Palmeiras",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 78,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "1x2",
-     "lado": "away",
-     "prob": 72,
-     "texto": "Gana: Palmeiras",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 68,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 90,
-     "texto": "Palmeiras gana o empata",
-     "nivel": "super",
-     "acierto": false
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "3-0"
-  },
-  {
    "id": 575404,
    "fecha": "2026-11-25T17:45:00Z",
    "liga": "Champions League",
@@ -13873,47 +13752,140 @@
     }
    ],
    "estado": "pendiente"
+  },
+  {
+   "id": 560706,
+   "fecha": "2026-12-27T14:00:00Z",
+   "liga": "Premier League",
+   "local": "Coventry City",
+   "visitante": "Chelsea",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 72,
+     "texto": "Chelsea gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 72,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "btts_si",
+     "lado": null,
+     "prob": 70,
+     "texto": "Ambos equipos marcan",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 88,
+     "texto": "Más de 1.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 567395,
+   "fecha": "2026-12-27T15:30:00Z",
+   "liga": "Primeira Liga",
+   "local": "Santa Clara",
+   "visitante": "Amadora",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 76,
+     "texto": "Santa Clara gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 76,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 71,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 560703,
+   "fecha": "2026-12-27T16:30:00Z",
+   "liga": "Premier League",
+   "local": "Man United",
+   "visitante": "Nottingham",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 78,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 68,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
   }
  ],
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 535,
-    "aciertos": 357
+    "total": 531,
+    "aciertos": 355
    },
    "confiada": {
-    "total": 401,
-    "aciertos": 319
+    "total": 398,
+    "aciertos": 316
    },
    "super": {
-    "total": 200,
-    "aciertos": 163
+    "total": 196,
+    "aciertos": 161
    }
   },
   "por_mercado": {
+   "doble": {
+    "total": 327,
+    "aciertos": 254
+   },
    "mas25": {
-    "total": 120,
+    "total": 119,
     "aciertos": 79
    },
-   "1x2": {
-    "total": 72,
-    "aciertos": 40
-   },
    "btts_si": {
-    "total": 82,
+    "total": 81,
     "aciertos": 55
    },
-   "doble": {
-    "total": 330,
-    "aciertos": 256
-   },
    "mas15": {
-    "total": 329,
-    "aciertos": 268
+    "total": 327,
+    "aciertos": 266
    },
    "menos35": {
-    "total": 174,
-    "aciertos": 125
+    "total": 173,
+    "aciertos": 124
+   },
+   "1x2": {
+    "total": 69,
+    "aciertos": 38
    },
    "menos25": {
     "total": 20,
