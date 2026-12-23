@@ -1673,5 +1673,160 @@
     "gv": 1
    }
   ]
+ },
+ "560711": {
+  "obtenido": "2026-12-23T03:06:02.756765+00:00",
+  "h2h": [
+   {
+    "fecha": "2025-05-10T14:00:00Z",
+    "local": "Ipswich Town",
+    "visita": "Brentford",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-10-26T14:00:00Z",
+    "local": "Brentford",
+    "visita": "Ipswich Town",
+    "gl": 4,
+    "gv": 3
+   }
+  ]
+ },
+ "562027": {
+  "obtenido": "2026-12-23T03:06:02.756765+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-01-21T19:45:00Z",
+    "local": "Watford",
+    "visita": "Portsmouth",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-10-01T18:45:00Z",
+    "local": "Portsmouth",
+    "visita": "Watford",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-04-21T14:00:00Z",
+    "local": "Portsmouth",
+    "visita": "Watford",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-12-26T15:00:00Z",
+    "local": "Watford",
+    "visita": "Portsmouth",
+    "gl": 2,
+    "gv": 1
+   }
+  ]
+ },
+ "562028": {
+  "obtenido": "2026-12-23T03:06:02.756765+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-04-03T14:00:00Z",
+    "local": "Birmingham",
+    "visita": "Blackburn",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-08-16T14:00:00Z",
+    "local": "Blackburn",
+    "visita": "Birmingham",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-02-13T19:45:00Z",
+    "local": "Birmingham",
+    "visita": "Blackburn",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2023-11-29T19:45:00Z",
+    "local": "Blackburn",
+    "visita": "Birmingham",
+    "gl": 4,
+    "gv": 2
+   },
+   {
+    "fecha": "2023-04-01T14:00:00Z",
+    "local": "Birmingham",
+    "visita": "Blackburn",
+    "gl": 1,
+    "gv": 0
+   }
+  ]
+ },
+ "562030": {
+  "obtenido": "2026-12-23T03:06:02.756765+00:00",
+  "h2h": []
+ },
+ "562031": {
+  "obtenido": "2026-12-23T03:06:02.756765+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-04-11T11:30:00Z",
+    "local": "QPR",
+    "visita": "Bristol City",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-10-04T14:00:00Z",
+    "local": "Bristol City",
+    "visita": "QPR",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-04-12T14:00:00Z",
+    "local": "QPR",
+    "visita": "Bristol City",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-12-14T12:30:00Z",
+    "local": "Bristol City",
+    "visita": "QPR",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-02-17T15:00:00Z",
+    "local": "Bristol City",
+    "visita": "QPR",
+    "gl": 0,
+    "gv": 1
+   }
+  ]
+ },
+ "562032": {
+  "obtenido": "2026-12-23T03:06:02.756765+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-04-18T14:00:00Z",
+    "local": "Wrexham",
+    "visita": "Stoke",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-10-18T14:00:00Z",
+    "local": "Stoke",
+    "visita": "Wrexham",
+    "gl": 1,
+    "gv": 0
+   }
+  ]
  }
 }

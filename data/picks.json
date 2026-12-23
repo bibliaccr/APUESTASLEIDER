@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T17:53:36.836818+00:00",
+ "generado": "2026-12-23T03:06:02.756765+00:00",
  "niveles": {
   "super": 85,
   "confiada": 75,
@@ -8,479 +8,6 @@
  "llamadas_usadas": 16,
  "avisos": [],
  "partidos": [
-  {
-   "id": 567384,
-   "fecha": "2026-12-22T18:45:00Z",
-   "liga": {
-    "id": "PPL",
-    "nombre": "Primeira Liga",
-    "pais": "Portugal",
-    "logo": "https://crests.football-data.org/PPL.png"
-   },
-   "local": {
-    "id": 5613,
-    "nombre": "Braga",
-    "logo": "https://crests.football-data.org/5613.png"
-   },
-   "visitante": {
-    "id": 5527,
-    "nombre": "Acad. Viseu",
-    "logo": "https://crests.football-data.org/5527.png"
-   },
-   "picks": [
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 75,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 66,
-     "texto": "Braga gana o empata",
-     "nivel": "media"
-    }
-   ],
-   "por_nivel": {
-    "media": [
-     {
-      "mercado": "mas15",
-      "lado": null,
-      "prob": 72,
-      "texto": "Más de 1.5 goles",
-      "nivel": "media"
-     },
-     {
-      "mercado": "doble",
-      "lado": "home",
-      "prob": 66,
-      "texto": "Braga gana o empata",
-      "nivel": "media"
-     }
-    ],
-    "confiada": [
-     {
-      "mercado": "menos35",
-      "lado": null,
-      "prob": 75,
-      "texto": "Menos de 3.5 goles",
-      "nivel": "confiada"
-     }
-    ],
-    "super": []
-   },
-   "nivel_max": "confiada",
-   "analisis": {
-    "percent": {
-     "home": 38.9,
-     "draw": 26.8,
-     "away": 34.3
-    },
-    "mas15": 71.9,
-    "menos35": 75.1,
-    "mas25": 46.4,
-    "ambos": 51.5,
-    "goles_esp": {
-     "home": 1.31,
-     "away": 1.22
-    },
-    "ultimos5": {
-     "home": 67,
-     "away": 27
-    },
-    "forma": {
-     "home": 71,
-     "away": 29
-    },
-    "gf": {
-     "home": 1.36,
-     "away": 1.29
-    },
-    "gc": {
-     "home": 1.21,
-     "away": 1.36
-    },
-    "jugados": {
-     "home": 14,
-     "away": 14
-    },
-    "mercados": {
-     "h": 38.9,
-     "x": 26.8,
-     "a": 34.3,
-     "dc": {
-      "1x": 65.7,
-      "x2": 61.1,
-      "12": 73.2
-     },
-     "dnb": {
-      "h": 53.1,
-      "a": 46.9
-     },
-     "mas": {
-      "0": 92.1,
-      "1": 71.9,
-      "2": 46.4,
-      "3": 24.9,
-      "4": 11.3
-     },
-     "btts": 51.5,
-     "mas_local": {
-      "0": 73.1,
-      "1": 37.8,
-      "2": 14.6
-     },
-     "mas_visita": {
-      "0": 70.4,
-      "1": 34.4,
-      "2": 12.4
-     },
-     "marcadores": [
-      [
-       "1-1",
-       12.7
-      ],
-      [
-       "1-0",
-       10.4
-      ],
-      [
-       "0-1",
-       9.7
-      ],
-      [
-       "2-1",
-       8.4
-      ],
-      [
-       "0-0",
-       7.9
-      ]
-     ]
-    },
-    "mercados_1t": {
-     "h": 26.8,
-     "x": 46.6,
-     "a": 26.6,
-     "dc": {
-      "1x": 73.4,
-      "x2": 73.2,
-      "12": 53.4
-     },
-     "mas": {
-      "0": 63.2,
-      "1": 26.4,
-      "2": 8.0,
-      "3": 1.9,
-      "4": 0.4
-     },
-     "btts": 15.5,
-     "mas_local": {
-      "0": 39.4,
-      "1": 9.0,
-      "2": 1.4
-     },
-     "mas_visita": {
-      "0": 39.3,
-      "1": 9.0,
-      "2": 1.4
-     },
-     "marcadores": [
-      [
-       "0-0",
-       36.8
-      ],
-      [
-       "1-0",
-       18.4
-      ],
-      [
-       "0-1",
-       18.4
-      ],
-      [
-       "1-1",
-       9.2
-      ],
-      [
-       "2-0",
-       4.6
-      ]
-     ],
-     "goles_esp": {
-      "home": 0.5,
-      "away": 0.5
-     },
-     "jugados": {
-      "home": 14,
-      "away": 14
-     }
-    },
-    "penal": {
-     "home": 0,
-     "away": 5,
-     "global": 0
-    },
-    "h2h": []
-   }
-  },
-  {
-   "id": 567385,
-   "fecha": "2026-12-22T20:45:00Z",
-   "liga": {
-    "id": "PPL",
-    "nombre": "Primeira Liga",
-    "pais": "Portugal",
-    "logo": "https://crests.football-data.org/PPL.png"
-   },
-   "local": {
-    "id": 498,
-    "nombre": "Sporting CP",
-    "logo": "https://crests.football-data.org/498.png"
-   },
-   "visitante": {
-    "id": 582,
-    "nombre": "Estoril Praia",
-    "logo": "https://crests.football-data.org/582.png"
-   },
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 81,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
-    },
-    {
-     "mercado": "1x2",
-     "lado": "home",
-     "prob": 74,
-     "texto": "Gana: Sporting CP",
-     "nivel": "media"
-    }
-   ],
-   "por_nivel": {
-    "media": [
-     {
-      "mercado": "1x2",
-      "lado": "home",
-      "prob": 74,
-      "texto": "Gana: Sporting CP",
-      "nivel": "media"
-     }
-    ],
-    "confiada": [
-     {
-      "mercado": "mas15",
-      "lado": null,
-      "prob": 81,
-      "texto": "Más de 1.5 goles",
-      "nivel": "confiada"
-     }
-    ],
-    "super": [
-     {
-      "mercado": "doble",
-      "lado": "home",
-      "prob": 90,
-      "texto": "Sporting CP gana o empata",
-      "nivel": "super"
-     }
-    ]
-   },
-   "nivel_max": "confiada",
-   "analisis": {
-    "percent": {
-     "home": 74.0,
-     "draw": 16.5,
-     "away": 9.5
-    },
-    "mas15": 80.8,
-    "menos35": 63.6,
-    "mas25": 58.7,
-    "ambos": 45.8,
-    "goles_esp": {
-     "home": 2.34,
-     "away": 0.71
-    },
-    "ultimos5": {
-     "home": 80,
-     "away": 27
-    },
-    "forma": {
-     "home": 75,
-     "away": 25
-    },
-    "gf": {
-     "home": 2.21,
-     "away": 0.62
-    },
-    "gc": {
-     "home": 1.07,
-     "away": 1.77
-    },
-    "jugados": {
-     "home": 14,
-     "away": 13
-    },
-    "mercados": {
-     "h": 74.0,
-     "x": 16.5,
-     "a": 9.5,
-     "dc": {
-      "1x": 90.5,
-      "x2": 26.0,
-      "12": 83.5
-     },
-     "dnb": {
-      "h": 88.7,
-      "a": 11.3
-     },
-     "mas": {
-      "0": 95.3,
-      "1": 80.8,
-      "2": 58.7,
-      "3": 36.4,
-      "4": 19.3
-     },
-     "btts": 45.8,
-     "mas_local": {
-      "0": 90.4,
-      "1": 67.9,
-      "2": 41.5
-     },
-     "mas_visita": {
-      "0": 50.6,
-      "1": 15.8,
-      "2": 3.5
-     },
-     "marcadores": [
-      [
-       "2-0",
-       13.0
-      ],
-      [
-       "1-0",
-       11.1
-      ],
-      [
-       "3-0",
-       10.2
-      ],
-      [
-       "2-1",
-       9.2
-      ],
-      [
-       "1-1",
-       7.8
-      ]
-     ]
-    },
-    "mercados_1t": {
-     "h": 50.2,
-     "x": 40.3,
-     "a": 9.5,
-     "dc": {
-      "1x": 90.5,
-      "x2": 49.8,
-      "12": 59.7
-     },
-     "mas": {
-      "0": 66.7,
-      "1": 30.1,
-      "2": 10.0,
-      "3": 2.6,
-      "4": 0.5
-     },
-     "btts": 12.0,
-     "mas_local": {
-      "0": 58.1,
-      "1": 21.6,
-      "2": 5.8
-     },
-     "mas_visita": {
-      "0": 20.6,
-      "1": 2.3,
-      "2": 0.2
-     },
-     "marcadores": [
-      [
-       "0-0",
-       33.3
-      ],
-      [
-       "1-0",
-       28.9
-      ],
-      [
-       "2-0",
-       12.6
-      ],
-      [
-       "0-1",
-       7.7
-      ],
-      [
-       "1-1",
-       6.7
-      ]
-     ],
-     "goles_esp": {
-      "home": 0.87,
-      "away": 0.23
-     },
-     "jugados": {
-      "home": 14,
-      "away": 13
-     }
-    },
-    "penal": {
-     "home": 0,
-     "away": 5,
-     "global": 0
-    },
-    "h2h": [
-     {
-      "fecha": "2026-02-27T20:45:00Z",
-      "local": "Sporting CP",
-      "visita": "Estoril Praia",
-      "gl": 3,
-      "gv": 0
-     },
-     {
-      "fecha": "2025-09-27T19:30:00Z",
-      "local": "Estoril Praia",
-      "visita": "Sporting CP",
-      "gl": 0,
-      "gv": 1
-     },
-     {
-      "fecha": "2025-03-03T20:15:00Z",
-      "local": "Sporting CP",
-      "visita": "Estoril Praia",
-      "gl": 3,
-      "gv": 1
-     },
-     {
-      "fecha": "2024-09-27T19:15:00Z",
-      "local": "Estoril Praia",
-      "visita": "Sporting CP",
-      "gl": 0,
-      "gv": 3
-     },
-     {
-      "fecha": "2024-05-11T17:00:00Z",
-      "local": "Estoril Praia",
-      "visita": "Sporting CP",
-      "gl": 0,
-      "gv": 1
-     }
-    ]
-   }
-  },
   {
    "id": 560702,
    "fecha": "2026-12-26T12:30:00Z",
@@ -2144,7 +1671,22 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2025-05-10T14:00:00Z",
+      "local": "Ipswich Town",
+      "visita": "Brentford",
+      "gl": 0,
+      "gv": 1
+     },
+     {
+      "fecha": "2024-10-26T14:00:00Z",
+      "local": "Brentford",
+      "visita": "Ipswich Town",
+      "gl": 4,
+      "gv": 3
+     }
+    ]
    }
   },
   {
@@ -2364,7 +1906,36 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-01-21T19:45:00Z",
+      "local": "Watford",
+      "visita": "Portsmouth",
+      "gl": 1,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-10-01T18:45:00Z",
+      "local": "Portsmouth",
+      "visita": "Watford",
+      "gl": 2,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-04-21T14:00:00Z",
+      "local": "Portsmouth",
+      "visita": "Watford",
+      "gl": 1,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-12-26T15:00:00Z",
+      "local": "Watford",
+      "visita": "Portsmouth",
+      "gl": 2,
+      "gv": 1
+     }
+    ]
    }
   },
   {
@@ -2582,7 +2153,43 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-04-03T14:00:00Z",
+      "local": "Birmingham",
+      "visita": "Blackburn",
+      "gl": 0,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-08-16T14:00:00Z",
+      "local": "Blackburn",
+      "visita": "Birmingham",
+      "gl": 1,
+      "gv": 2
+     },
+     {
+      "fecha": "2024-02-13T19:45:00Z",
+      "local": "Birmingham",
+      "visita": "Blackburn",
+      "gl": 1,
+      "gv": 0
+     },
+     {
+      "fecha": "2023-11-29T19:45:00Z",
+      "local": "Blackburn",
+      "visita": "Birmingham",
+      "gl": 4,
+      "gv": 2
+     },
+     {
+      "fecha": "2023-04-01T14:00:00Z",
+      "local": "Birmingham",
+      "visita": "Blackburn",
+      "gl": 1,
+      "gv": 0
+     }
+    ]
    }
   },
   {
@@ -3258,7 +2865,43 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-04-11T11:30:00Z",
+      "local": "QPR",
+      "visita": "Bristol City",
+      "gl": 0,
+      "gv": 0
+     },
+     {
+      "fecha": "2025-10-04T14:00:00Z",
+      "local": "Bristol City",
+      "visita": "QPR",
+      "gl": 1,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-04-12T14:00:00Z",
+      "local": "QPR",
+      "visita": "Bristol City",
+      "gl": 1,
+      "gv": 1
+     },
+     {
+      "fecha": "2024-12-14T12:30:00Z",
+      "local": "Bristol City",
+      "visita": "QPR",
+      "gl": 1,
+      "gv": 1
+     },
+     {
+      "fecha": "2024-02-17T15:00:00Z",
+      "local": "Bristol City",
+      "visita": "QPR",
+      "gl": 0,
+      "gv": 1
+     }
+    ]
    }
   },
   {
@@ -3476,7 +3119,22 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-04-18T14:00:00Z",
+      "local": "Wrexham",
+      "visita": "Stoke",
+      "gl": 2,
+      "gv": 0
+     },
+     {
+      "fecha": "2025-10-18T14:00:00Z",
+      "local": "Stoke",
+      "visita": "Wrexham",
+      "gl": 1,
+      "gv": 0
+     }
+    ]
    }
   },
   {
@@ -4556,6 +4214,202 @@
      "goles_esp": {
       "home": 0.58,
       "away": 0.42
+     },
+     "jugados": {
+      "home": 16,
+      "away": 16
+     }
+    },
+    "penal": {
+     "home": 0,
+     "away": 0,
+     "global": 0
+    },
+    "h2h": []
+   }
+  },
+  {
+   "id": 560707,
+   "fecha": "2026-12-26T20:00:00Z",
+   "liga": {
+    "id": "PL",
+    "nombre": "Premier League",
+    "pais": "Inglaterra",
+    "logo": "https://crests.football-data.org/PL.png"
+   },
+   "local": {
+    "id": 67,
+    "nombre": "Newcastle",
+    "logo": "https://crests.football-data.org/67.png"
+   },
+   "visitante": {
+    "id": 65,
+    "nombre": "Man City",
+    "logo": "https://crests.football-data.org/65.png"
+   },
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 82,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    }
+   ],
+   "por_nivel": {
+    "media": [],
+    "confiada": [
+     {
+      "mercado": "mas15",
+      "lado": null,
+      "prob": 82,
+      "texto": "Más de 1.5 goles",
+      "nivel": "confiada"
+     }
+    ],
+    "super": []
+   },
+   "nivel_max": "confiada",
+   "analisis": {
+    "percent": {
+     "home": 39.5,
+     "draw": 23.6,
+     "away": 36.9
+    },
+    "mas15": 82.4,
+    "menos35": 61.1,
+    "mas25": 61.2,
+    "ambos": 63.1,
+    "goles_esp": {
+     "home": 1.61,
+     "away": 1.55
+    },
+    "ultimos5": {
+     "home": 80,
+     "away": 60
+    },
+    "forma": {
+     "home": 57,
+     "away": 43
+    },
+    "gf": {
+     "home": 1.56,
+     "away": 2.0
+    },
+    "gc": {
+     "home": 1.31,
+     "away": 1.31
+    },
+    "jugados": {
+     "home": 16,
+     "away": 16
+    },
+    "mercados": {
+     "h": 39.5,
+     "x": 23.6,
+     "a": 36.9,
+     "dc": {
+      "1x": 63.1,
+      "x2": 60.5,
+      "12": 76.4
+     },
+     "dnb": {
+      "h": 51.7,
+      "a": 48.3
+     },
+     "mas": {
+      "0": 95.8,
+      "1": 82.4,
+      "2": 61.2,
+      "3": 38.9,
+      "4": 21.3
+     },
+     "btts": 63.1,
+     "mas_local": {
+      "0": 80.0,
+      "1": 47.9,
+      "2": 22.0
+     },
+     "mas_visita": {
+      "0": 78.8,
+      "1": 45.9,
+      "2": 20.4
+     },
+     "marcadores": [
+      [
+       "1-1",
+       10.6
+      ],
+      [
+       "2-1",
+       8.5
+      ],
+      [
+       "1-2",
+       8.2
+      ],
+      [
+       "1-0",
+       6.8
+      ],
+      [
+       "2-2",
+       6.6
+      ]
+     ]
+    },
+    "mercados_1t": {
+     "h": 36.4,
+     "x": 38.5,
+     "a": 25.1,
+     "dc": {
+      "1x": 74.9,
+      "x2": 63.6,
+      "12": 61.5
+     },
+     "mas": {
+      "0": 74.6,
+      "1": 39.8,
+      "2": 15.9,
+      "3": 5.0,
+      "4": 1.3
+     },
+     "btts": 24.2,
+     "mas_local": {
+      "0": 54.1,
+      "1": 18.4,
+      "2": 4.4
+     },
+     "mas_visita": {
+      "0": 44.7,
+      "1": 11.9,
+      "2": 2.2
+     },
+     "marcadores": [
+      [
+       "0-0",
+       25.4
+      ],
+      [
+       "1-0",
+       19.8
+      ],
+      [
+       "0-1",
+       15.0
+      ],
+      [
+       "1-1",
+       11.7
+      ],
+      [
+       "2-0",
+       7.7
+      ]
+     ],
+     "goles_esp": {
+      "home": 0.78,
+      "away": 0.59
      },
      "jugados": {
       "home": 16,

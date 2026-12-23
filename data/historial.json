@@ -1,49 +1,6 @@
 {
  "partidos": [
   {
-   "id": 575402,
-   "fecha": "2026-11-24T20:00:00Z",
-   "liga": "Champions League",
-   "local": "RB Leipzig",
-   "visitante": "RC Lens",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 75,
-     "texto": "RB Leipzig gana o empata",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 75,
-     "texto": "Más de 2.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 69,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 88,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "3-1"
-  },
-  {
    "id": 575403,
    "fecha": "2026-11-24T20:00:00Z",
    "liga": "Champions League",
@@ -13291,24 +13248,28 @@
      "lado": null,
      "prob": 75,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": false
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 66,
      "texto": "Braga gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 72,
      "texto": "Más de 1.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "3-2"
   },
   {
    "id": 567385,
@@ -13322,24 +13283,28 @@
      "lado": null,
      "prob": 81,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "1x2",
      "lado": "home",
      "prob": 74,
      "texto": "Gana: Sporting CP",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 90,
      "texto": "Sporting CP gana o empata",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "3-1"
   },
   {
    "id": 560702,
@@ -13891,17 +13856,34 @@
     }
    ],
    "estado": "pendiente"
+  },
+  {
+   "id": 560707,
+   "fecha": "2026-12-26T20:00:00Z",
+   "liga": "Premier League",
+   "local": "Newcastle",
+   "visitante": "Man City",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 82,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    }
+   ],
+   "estado": "pendiente"
   }
  ],
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 533,
-    "aciertos": 355
+    "total": 535,
+    "aciertos": 357
    },
    "confiada": {
     "total": 401,
-    "aciertos": 320
+    "aciertos": 319
    },
    "super": {
     "total": 200,
@@ -13909,28 +13891,28 @@
    }
   },
   "por_mercado": {
-   "doble": {
-    "total": 329,
-    "aciertos": 255
-   },
    "mas25": {
-    "total": 121,
-    "aciertos": 80
-   },
-   "btts_si": {
-    "total": 83,
-    "aciertos": 56
-   },
-   "mas15": {
-    "total": 328,
-    "aciertos": 267
+    "total": 120,
+    "aciertos": 79
    },
    "1x2": {
-    "total": 71,
-    "aciertos": 39
+    "total": 72,
+    "aciertos": 40
+   },
+   "btts_si": {
+    "total": 82,
+    "aciertos": 55
+   },
+   "doble": {
+    "total": 330,
+    "aciertos": 256
+   },
+   "mas15": {
+    "total": 329,
+    "aciertos": 268
    },
    "menos35": {
-    "total": 173,
+    "total": 174,
     "aciertos": 125
    },
    "menos25": {
