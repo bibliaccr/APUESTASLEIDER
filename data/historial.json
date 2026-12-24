@@ -1,49 +1,6 @@
 {
  "partidos": [
   {
-   "id": 575404,
-   "fecha": "2026-11-25T17:45:00Z",
-   "liga": "Champions League",
-   "local": "Sabah FK",
-   "visitante": "Barça",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 72,
-     "texto": "Barça gana o empata",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 72,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 68,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 86,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-4"
-  },
-  {
    "id": 575405,
    "fecha": "2026-11-25T17:45:00Z",
    "liga": "Champions League",
@@ -13845,43 +13802,74 @@
     }
    ],
    "estado": "pendiente"
+  },
+  {
+   "id": 560704,
+   "fecha": "2026-12-27T19:00:00Z",
+   "liga": "Premier League",
+   "local": "Crystal Palace",
+   "visitante": "Arsenal",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 82,
+     "texto": "Arsenal gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 65,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 84,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    }
+   ],
+   "estado": "pendiente"
   }
  ],
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 531,
-    "aciertos": 355
+    "total": 528,
+    "aciertos": 352
    },
    "confiada": {
     "total": 398,
     "aciertos": 316
    },
    "super": {
-    "total": 196,
-    "aciertos": 161
+    "total": 195,
+    "aciertos": 160
    }
   },
   "por_mercado": {
-   "doble": {
-    "total": 327,
-    "aciertos": 254
-   },
    "mas25": {
-    "total": 119,
-    "aciertos": 79
+    "total": 118,
+    "aciertos": 78
    },
    "btts_si": {
-    "total": 81,
-    "aciertos": 55
+    "total": 80,
+    "aciertos": 54
    },
    "mas15": {
-    "total": 327,
-    "aciertos": 266
+    "total": 326,
+    "aciertos": 265
    },
    "menos35": {
     "total": 173,
     "aciertos": 124
+   },
+   "doble": {
+    "total": 326,
+    "aciertos": 253
    },
    "1x2": {
     "total": 69,

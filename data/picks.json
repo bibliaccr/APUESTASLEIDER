@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-23T17:47:02.957334+00:00",
+ "generado": "2026-12-24T03:00:34.981847+00:00",
  "niveles": {
   "super": 85,
   "confiada": 75,
   "media": 65
  },
- "llamadas_usadas": 16,
+ "llamadas_usadas": 11,
  "avisos": [],
  "partidos": [
   {
@@ -5183,6 +5183,253 @@
       "visita": "Nottingham",
       "gl": 2,
       "gv": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": 560704,
+   "fecha": "2026-12-27T19:00:00Z",
+   "liga": {
+    "id": "PL",
+    "nombre": "Premier League",
+    "pais": "Inglaterra",
+    "logo": "https://crests.football-data.org/PL.png"
+   },
+   "local": {
+    "id": 354,
+    "nombre": "Crystal Palace",
+    "logo": "https://crests.football-data.org/354.png"
+   },
+   "visitante": {
+    "id": 57,
+    "nombre": "Arsenal",
+    "logo": "https://crests.football-data.org/57.png"
+   },
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 82,
+     "texto": "Arsenal gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 65,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "por_nivel": {
+    "media": [
+     {
+      "mercado": "mas25",
+      "lado": null,
+      "prob": 65,
+      "texto": "Más de 2.5 goles",
+      "nivel": "media"
+     }
+    ],
+    "confiada": [
+     {
+      "mercado": "mas15",
+      "lado": null,
+      "prob": 84,
+      "texto": "Más de 1.5 goles",
+      "nivel": "confiada"
+     },
+     {
+      "mercado": "doble",
+      "lado": "away",
+      "prob": 82,
+      "texto": "Arsenal gana o empata",
+      "nivel": "confiada"
+     }
+    ],
+    "super": []
+   },
+   "nivel_max": "confiada",
+   "analisis": {
+    "percent": {
+     "home": 17.5,
+     "draw": 19.4,
+     "away": 63.1
+    },
+    "mas15": 84.5,
+    "menos35": 57.3,
+    "mas25": 64.7,
+    "ambos": 59.5,
+    "goles_esp": {
+     "home": 1.1,
+     "away": 2.24
+    },
+    "ultimos5": {
+     "home": 33,
+     "away": 60
+    },
+    "forma": {
+     "home": 36,
+     "away": 64
+    },
+    "gf": {
+     "home": 1.38,
+     "away": 1.75
+    },
+    "gc": {
+     "home": 2.38,
+     "away": 0.88
+    },
+    "jugados": {
+     "home": 16,
+     "away": 16
+    },
+    "mercados": {
+     "h": 17.5,
+     "x": 19.4,
+     "a": 63.1,
+     "dc": {
+      "1x": 36.9,
+      "x2": 82.5,
+      "12": 80.6
+     },
+     "dnb": {
+      "h": 21.7,
+      "a": 78.3
+     },
+     "mas": {
+      "0": 96.4,
+      "1": 84.5,
+      "2": 64.7,
+      "3": 42.7,
+      "4": 24.3
+     },
+     "btts": 59.5,
+     "mas_local": {
+      "0": 66.6,
+      "1": 30.0,
+      "2": 9.9
+     },
+     "mas_visita": {
+      "0": 89.3,
+      "1": 65.4,
+      "2": 38.7
+     },
+     "marcadores": [
+      [
+       "1-2",
+       9.8
+      ],
+      [
+       "0-2",
+       8.9
+      ],
+      [
+       "1-1",
+       8.8
+      ],
+      [
+       "0-1",
+       8.0
+      ],
+      [
+       "1-3",
+       7.3
+      ]
+     ]
+    },
+    "mercados_1t": {
+     "h": 28.5,
+     "x": 38.2,
+     "a": 33.4,
+     "dc": {
+      "1x": 66.6,
+      "x2": 71.5,
+      "12": 61.8
+     },
+     "mas": {
+      "0": 75.5,
+      "1": 41.0,
+      "2": 16.8,
+      "3": 5.4,
+      "4": 1.4
+     },
+     "btts": 25.4,
+     "mas_local": {
+      "0": 48.4,
+      "1": 14.3,
+      "2": 3.0
+     },
+     "mas_visita": {
+      "0": 52.4,
+      "1": 17.1,
+      "2": 4.0
+     },
+     "marcadores": [
+      [
+       "0-0",
+       24.5
+      ],
+      [
+       "0-1",
+       18.2
+      ],
+      [
+       "1-0",
+       16.2
+      ],
+      [
+       "1-1",
+       12.1
+      ],
+      [
+       "0-2",
+       6.8
+      ]
+     ],
+     "goles_esp": {
+      "home": 0.66,
+      "away": 0.74
+     },
+     "jugados": {
+      "home": 16,
+      "away": 16
+     }
+    },
+    "penal": {
+     "home": 5,
+     "away": 0,
+     "global": 0
+    },
+    "h2h": [
+     {
+      "fecha": "2026-05-24T15:00:00Z",
+      "local": "Crystal Palace",
+      "visita": "Arsenal",
+      "gl": 1,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-10-26T14:00:00Z",
+      "local": "Arsenal",
+      "visita": "Crystal Palace",
+      "gl": 1,
+      "gv": 0
+     },
+     {
+      "fecha": "2025-04-23T19:00:00Z",
+      "local": "Arsenal",
+      "visita": "Crystal Palace",
+      "gl": 2,
+      "gv": 2
+     },
+     {
+      "fecha": "2024-12-21T17:30:00Z",
+      "local": "Crystal Palace",
+      "visita": "Arsenal",
+      "gl": 1,
+      "gv": 5
      }
     ]
    }
