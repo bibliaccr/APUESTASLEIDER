@@ -1,103 +1,6 @@
 {
  "partidos": [
   {
-   "id": 575405,
-   "fecha": "2026-11-25T17:45:00Z",
-   "liga": "Champions League",
-   "local": "Slavia Praha",
-   "visitante": "Villarreal",
-   "picks": [
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 76,
-     "texto": "Más de 2.5 goles",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 72,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 88,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": false
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "0-1"
-  },
-  {
-   "id": 561961,
-   "fecha": "2026-11-25T19:45:00Z",
-   "liga": "Championship",
-   "local": "Watford",
-   "visitante": "Blackburn",
-   "picks": [
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 74,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 70,
-     "texto": "Blackburn gana o empata",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "0-1"
-  },
-  {
-   "id": 561963,
-   "fecha": "2026-11-25T19:45:00Z",
-   "liga": "Championship",
-   "local": "Bolton",
-   "visitante": "West Brom",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 78,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 71,
-     "texto": "West Brom gana o empata",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 68,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": false
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-3"
-  },
-  {
    "id": 561964,
    "fecha": "2026-11-25T19:45:00Z",
    "liga": "Championship",
@@ -13833,47 +13736,147 @@
     }
    ],
    "estado": "pendiente"
+  },
+  {
+   "id": 567399,
+   "fecha": "2026-12-28T18:00:00Z",
+   "liga": "Primeira Liga",
+   "local": "Marítimo",
+   "visitante": "Braga",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 81,
+     "texto": "Braga gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 80,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 65,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 567398,
+   "fecha": "2026-12-28T18:45:00Z",
+   "liga": "Primeira Liga",
+   "local": "Gil Vicente",
+   "visitante": "Arouca",
+   "picks": [
+    {
+     "mercado": "menos25",
+     "lado": null,
+     "prob": 76,
+     "texto": "Menos de 2.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "btts_no",
+     "lado": null,
+     "prob": 68,
+     "texto": "Ambos equipos no marcan",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 66,
+     "texto": "Arouca gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 91,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 567394,
+   "fecha": "2026-12-28T20:45:00Z",
+   "liga": "Primeira Liga",
+   "local": "Porto",
+   "visitante": "CD Nacional",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 84,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "1x2",
+     "lado": "home",
+     "prob": 76,
+     "texto": "Gana: Porto",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 91,
+     "texto": "Porto gana o empata",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
   }
  ],
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 528,
-    "aciertos": 352
+    "total": 523,
+    "aciertos": 349
    },
    "confiada": {
-    "total": 398,
-    "aciertos": 316
+    "total": 396,
+    "aciertos": 315
    },
    "super": {
-    "total": 195,
+    "total": 194,
     "aciertos": 160
    }
   },
   "por_mercado": {
-   "mas25": {
-    "total": 118,
-    "aciertos": 78
-   },
-   "btts_si": {
-    "total": 80,
-    "aciertos": 54
-   },
    "mas15": {
-    "total": 326,
-    "aciertos": 265
-   },
-   "menos35": {
-    "total": 173,
-    "aciertos": 124
+    "total": 324,
+    "aciertos": 264
    },
    "doble": {
-    "total": 326,
-    "aciertos": 253
+    "total": 324,
+    "aciertos": 251
+   },
+   "mas25": {
+    "total": 117,
+    "aciertos": 78
    },
    "1x2": {
     "total": 69,
     "aciertos": 38
+   },
+   "btts_si": {
+    "total": 79,
+    "aciertos": 54
+   },
+   "menos35": {
+    "total": 171,
+    "aciertos": 123
    },
    "menos25": {
     "total": 20,
