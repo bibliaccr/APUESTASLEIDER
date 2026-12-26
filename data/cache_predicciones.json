@@ -1,44 +1,4 @@
 {
- "567385": {
-  "obtenido": "2026-12-19T15:44:12.017007+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-02-27T20:45:00Z",
-    "local": "Sporting CP",
-    "visita": "Estoril Praia",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-09-27T19:30:00Z",
-    "local": "Estoril Praia",
-    "visita": "Sporting CP",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-03-03T20:15:00Z",
-    "local": "Sporting CP",
-    "visita": "Estoril Praia",
-    "gl": 3,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-09-27T19:15:00Z",
-    "local": "Estoril Praia",
-    "visita": "Sporting CP",
-    "gl": 0,
-    "gv": 3
-   },
-   {
-    "fecha": "2024-05-11T17:00:00Z",
-    "local": "Estoril Praia",
-    "visita": "Sporting CP",
-    "gl": 0,
-    "gv": 1
-   }
-  ]
- },
  "560702": {
   "obtenido": "2026-12-22T17:53:36.836818+00:00",
   "h2h": [
@@ -872,6 +832,197 @@
     "visita": "Wolverhampton",
     "gl": 2,
     "gv": 1
+   }
+  ]
+ },
+ "562042": {
+  "obtenido": "2026-12-26T16:47:41.246064+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-10-24T11:30:00Z",
+    "local": "Charlton",
+    "visita": "Norwich",
+    "gl": 1,
+    "gv": 3
+   },
+   {
+    "fecha": "2026-03-21T15:00:00Z",
+    "local": "Charlton",
+    "visita": "Norwich",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-12-26T15:00:00Z",
+    "local": "Norwich",
+    "visita": "Charlton",
+    "gl": 1,
+    "gv": 0
+   }
+  ]
+ },
+ "562043": {
+  "obtenido": "2026-12-26T16:47:41.246064+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-10-24T14:00:00Z",
+    "local": "Lincoln City",
+    "visita": "Burnley",
+    "gl": 4,
+    "gv": 1
+   }
+  ]
+ },
+ "562047": {
+  "obtenido": "2026-12-26T16:47:41.246064+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-10-24T14:00:00Z",
+    "local": "Stoke",
+    "visita": "Bristol City",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2026-05-02T11:30:00Z",
+    "local": "Bristol City",
+    "visita": "Stoke",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-11-01T15:00:00Z",
+    "local": "Stoke",
+    "visita": "Bristol City",
+    "gl": 5,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-02-12T19:45:00Z",
+    "local": "Bristol City",
+    "visita": "Stoke",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-10-22T18:45:00Z",
+    "local": "Stoke",
+    "visita": "Bristol City",
+    "gl": 2,
+    "gv": 2
+   }
+  ]
+ },
+ "562048": {
+  "obtenido": "2026-12-26T16:47:41.246064+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-10-24T11:30:00Z",
+    "local": "Portsmouth",
+    "visita": "Millwall",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2026-02-21T15:00:00Z",
+    "local": "Millwall",
+    "visita": "Portsmouth",
+    "gl": 1,
+    "gv": 3
+   },
+   {
+    "fecha": "2025-11-22T15:00:00Z",
+    "local": "Portsmouth",
+    "visita": "Millwall",
+    "gl": 3,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-04-05T14:00:00Z",
+    "local": "Millwall",
+    "visita": "Portsmouth",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-01-28T19:45:00Z",
+    "local": "Portsmouth",
+    "visita": "Millwall",
+    "gl": 0,
+    "gv": 1
+   }
+  ]
+ },
+ "560720": {
+  "obtenido": "2026-12-26T16:47:41.246064+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-05-04T19:00:00Z",
+    "local": "Everton",
+    "visita": "Man City",
+    "gl": 3,
+    "gv": 3
+   },
+   {
+    "fecha": "2025-10-18T14:00:00Z",
+    "local": "Man City",
+    "visita": "Everton",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-04-19T14:00:00Z",
+    "local": "Everton",
+    "visita": "Man City",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-12-26T12:30:00Z",
+    "local": "Man City",
+    "visita": "Everton",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-02-10T12:30:00Z",
+    "local": "Man City",
+    "visita": "Everton",
+    "gl": 2,
+    "gv": 0
+   }
+  ]
+ },
+ "562041": {
+  "obtenido": "2026-12-26T16:47:41.246064+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-10-24T14:00:00Z",
+    "local": "West Ham",
+    "visita": "Southampton",
+    "gl": 2,
+    "gv": 3
+   },
+   {
+    "fecha": "2025-04-19T14:00:00Z",
+    "local": "West Ham",
+    "visita": "Southampton",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-12-26T15:00:00Z",
+    "local": "Southampton",
+    "visita": "West Ham",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2023-04-02T13:00:00Z",
+    "local": "West Ham",
+    "visita": "Southampton",
+    "gl": 1,
+    "gv": 0
    }
   ]
  }
