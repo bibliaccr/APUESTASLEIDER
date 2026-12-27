@@ -1209,5 +1209,64 @@
     "gv": 0
    }
   ]
+ },
+ "560714": {
+  "obtenido": "2026-12-27T17:18:02.366497+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-05-15T19:00:00Z",
+    "local": "Aston Villa",
+    "visita": "Liverpool",
+    "gl": 4,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-11-01T20:00:00Z",
+    "local": "Liverpool",
+    "visita": "Aston Villa",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-02-19T19:30:00Z",
+    "local": "Aston Villa",
+    "visita": "Liverpool",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-11-09T20:00:00Z",
+    "local": "Liverpool",
+    "visita": "Aston Villa",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-05-13T19:00:00Z",
+    "local": "Aston Villa",
+    "visita": "Liverpool",
+    "gl": 3,
+    "gv": 3
+   }
+  ]
+ },
+ "567400": {
+  "obtenido": "2026-12-27T17:18:02.366497+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-05-10T19:30:00Z",
+    "local": "Alverca",
+    "visita": "Estoril Praia",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-12-27T20:30:00Z",
+    "local": "Estoril Praia",
+    "visita": "Alverca",
+    "gl": 4,
+    "gv": 1
+   }
+  ]
  }
 }
