@@ -1,270 +1,6 @@
 {
  "partidos": [
   {
-   "id": 561968,
-   "fecha": "2026-11-27T20:00:00Z",
-   "liga": "Championship",
-   "local": "Southampton",
-   "visitante": "Middlesbrough",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 79,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 73,
-     "texto": "Southampton gana o empata",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 67,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-0"
-  },
-  {
-   "id": 567361,
-   "fecha": "2026-11-27T20:15:00Z",
-   "liga": "Primeira Liga",
-   "local": "Marítimo",
-   "visitante": "CD Nacional",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 77,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 71,
-     "texto": "CD Nacional gana o empata",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 69,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-2"
-  },
-  {
-   "id": 555105,
-   "fecha": "2026-11-27T23:00:00Z",
-   "liga": "Brasileirão Serie A",
-   "local": "Fluminense",
-   "visitante": "Cruzeiro",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 81,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 75,
-     "texto": "Fluminense gana o empata",
-     "nivel": "confiada",
-     "acierto": false
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "0-1"
-  },
-  {
-   "id": 561969,
-   "fecha": "2026-11-28T12:30:00Z",
-   "liga": "Championship",
-   "local": "Blackburn",
-   "visitante": "Charlton",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 77,
-     "texto": "Blackburn gana o empata",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 75,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 72,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-0"
-  },
-  {
-   "id": 561972,
-   "fecha": "2026-11-28T12:30:00Z",
-   "liga": "Championship",
-   "local": "Lincoln City",
-   "visitante": "Wolverhampton",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 81,
-     "texto": "Wolverhampton gana o empata",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 76,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 70,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "0-0"
-  },
-  {
-   "id": 561973,
-   "fecha": "2026-11-28T12:30:00Z",
-   "liga": "Championship",
-   "local": "Preston NE",
-   "visitante": "Norwich",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 74,
-     "texto": "Norwich gana o empata",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 65,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 85,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-1"
-  },
-  {
-   "id": 564760,
-   "fecha": "2026-11-28T13:00:00Z",
-   "liga": "LaLiga",
-   "local": "Real Betis",
-   "visitante": "Rayo Vallecano",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 82,
-     "texto": "Real Betis gana o empata",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 82,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": false
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "0-1"
-  },
-  {
-   "id": 558513,
-   "fecha": "2026-11-28T14:00:00Z",
-   "liga": "Serie A",
-   "local": "Frosinone",
-   "visitante": "Parma",
-   "picks": [
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 84,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "1x2",
-     "lado": "home",
-     "prob": 65,
-     "texto": "Gana: Frosinone",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 84,
-     "texto": "Frosinone gana o empata",
-     "nivel": "confiada",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "3-0"
-  },
-  {
    "id": 565866,
    "fecha": "2026-11-28T14:30:00Z",
    "liga": "Bundesliga",
@@ -12486,17 +12222,20 @@
      "lado": null,
      "prob": 76,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 71,
      "texto": "Más de 1.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "2-0"
   },
   {
    "id": 562025,
@@ -12580,24 +12319,28 @@
      "lado": null,
      "prob": 79,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 72,
      "texto": "Everton gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 68,
      "texto": "Más de 1.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "0-2"
   },
   {
    "id": 560708,
@@ -12611,24 +12354,28 @@
      "lado": "away",
      "prob": 84,
      "texto": "Brighton Hove gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 78,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": false
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 69,
      "texto": "Más de 1.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "0-4"
   },
   {
    "id": 560709,
@@ -12642,24 +12389,28 @@
      "lado": null,
      "prob": 81,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 71,
      "texto": "Tottenham gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 66,
      "texto": "Más de 1.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-0"
   },
   {
    "id": 560711,
@@ -12673,17 +12424,20 @@
      "lado": null,
      "prob": 83,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": false
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 82,
      "texto": "Brentford gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "0-0"
   },
   {
    "id": 562027,
@@ -12697,24 +12451,28 @@
      "lado": null,
      "prob": 81,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": false
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 76,
      "texto": "Portsmouth gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 66,
      "texto": "Más de 1.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "4-4"
   },
   {
    "id": 562028,
@@ -12728,24 +12486,28 @@
      "lado": null,
      "prob": 78,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 66,
      "texto": "Birmingham gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 67,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "0-2"
   },
   {
    "id": 562029,
@@ -12759,31 +12521,36 @@
      "lado": "home",
      "prob": 74,
      "texto": "West Ham gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas25",
      "lado": null,
      "prob": 72,
      "texto": "Más de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "btts_si",
      "lado": null,
      "prob": 70,
      "texto": "Ambos equipos marcan",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 89,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-1"
   },
   {
    "id": 562030,
@@ -12797,24 +12564,28 @@
      "lado": null,
      "prob": 77,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 76,
      "texto": "Wolverhampton gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 69,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "2-2"
   },
   {
    "id": 562031,
@@ -12828,31 +12599,36 @@
      "lado": null,
      "prob": 76,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "1x2",
      "lado": "home",
      "prob": 66,
      "texto": "Gana: QPR",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 70,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 87,
      "texto": "QPR gana o empata",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-1"
   },
   {
    "id": 562032,
@@ -12866,24 +12642,28 @@
      "lado": null,
      "prob": 82,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 75,
      "texto": "Stoke gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": false
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 65,
      "texto": "Más de 1.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-2"
   },
   {
    "id": 562033,
@@ -12897,31 +12677,36 @@
      "lado": "home",
      "prob": 74,
      "texto": "Cardiff gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "mas25",
      "lado": null,
      "prob": 72,
      "texto": "Más de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "btts_si",
      "lado": null,
      "prob": 69,
      "texto": "Ambos equipos marcan",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 88,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "0-1"
   },
   {
    "id": 562034,
@@ -12935,24 +12720,28 @@
      "lado": "away",
      "prob": 79,
      "texto": "West Brom gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 78,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 69,
      "texto": "Más de 1.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "0-0"
   },
   {
    "id": 562035,
@@ -12966,24 +12755,28 @@
      "lado": null,
      "prob": 77,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 67,
      "texto": "Preston NE gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 70,
      "texto": "Más de 1.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-1"
   },
   {
    "id": 562036,
@@ -12997,17 +12790,20 @@
      "lado": null,
      "prob": 74,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "away",
      "prob": 73,
      "texto": "Southampton gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "2-1"
   },
   {
    "id": 560710,
@@ -13021,17 +12817,20 @@
      "lado": null,
      "prob": 82,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 70,
      "texto": "Hull City gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-1"
   },
   {
    "id": 560707,
@@ -13045,10 +12844,12 @@
      "lado": null,
      "prob": 82,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-2"
   },
   {
    "id": 560706,
@@ -13060,7 +12861,7 @@
     {
      "mercado": "doble",
      "lado": "away",
-     "prob": 72,
+     "prob": 73,
      "texto": "Chelsea gana o empata",
      "nivel": "media"
     },
@@ -13081,7 +12882,7 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 88,
+     "prob": 89,
      "texto": "Más de 1.5 goles",
      "nivel": "super"
     }
@@ -13153,23 +12954,23 @@
     {
      "mercado": "doble",
      "lado": "away",
-     "prob": 82,
+     "prob": 83,
      "texto": "Arsenal gana o empata",
      "nivel": "confiada"
     },
     {
      "mercado": "mas25",
      "lado": null,
-     "prob": 65,
+     "prob": 66,
      "texto": "Más de 2.5 goles",
      "nivel": "media"
     },
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 84,
+     "prob": 85,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "super"
     }
    ],
    "estado": "pendiente"
@@ -13282,17 +13083,17 @@
    "visitante": "Blackburn",
    "picks": [
     {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 76,
+     "texto": "Wrexham gana o empata",
+     "nivel": "confiada"
+    },
+    {
      "mercado": "menos35",
      "lado": null,
      "prob": 76,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 75,
-     "texto": "Wrexham gana o empata",
      "nivel": "confiada"
     },
     {
@@ -13353,7 +13154,7 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 67,
+     "prob": 68,
      "texto": "Hull City gana o empata",
      "nivel": "media"
     },
@@ -13377,7 +13178,7 @@
     {
      "mercado": "doble",
      "lado": "away",
-     "prob": 78,
+     "prob": 80,
      "texto": "Brighton Hove gana o empata",
      "nivel": "confiada"
     },
@@ -13406,30 +13207,30 @@
    "visitante": "Preston NE",
    "picks": [
     {
-     "mercado": "mas15",
+     "mercado": "menos35",
      "lado": null,
      "prob": 75,
-     "texto": "Más de 1.5 goles",
+     "texto": "Menos de 3.5 goles",
      "nivel": "confiada"
     },
     {
      "mercado": "1x2",
      "lado": "home",
-     "prob": 69,
+     "prob": 68,
      "texto": "Gana: West Brom",
      "nivel": "media"
     },
     {
-     "mercado": "menos35",
+     "mercado": "mas15",
      "lado": null,
      "prob": 72,
-     "texto": "Menos de 3.5 goles",
+     "texto": "Más de 1.5 goles",
      "nivel": "media"
     },
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 89,
+     "prob": 88,
      "texto": "West Brom gana o empata",
      "nivel": "super"
     }
@@ -13460,7 +13261,7 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 70,
+     "prob": 69,
      "texto": "Más de 1.5 goles",
      "nivel": "media"
     }
@@ -13484,7 +13285,7 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 72,
+     "prob": 71,
      "texto": "Swansea gana o empata",
      "nivel": "media"
     }
@@ -13499,23 +13300,23 @@
    "visitante": "Wolverhampton",
    "picks": [
     {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 78,
-     "texto": "Wolverhampton gana o empata",
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 79,
+     "texto": "Más de 1.5 goles",
      "nivel": "confiada"
     },
     {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 75,
-     "texto": "Más de 1.5 goles",
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 77,
+     "texto": "Wolverhampton gana o empata",
      "nivel": "confiada"
     },
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 71,
+     "prob": 66,
      "texto": "Menos de 3.5 goles",
      "nivel": "media"
     }
@@ -13532,14 +13333,14 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 84,
+     "prob": 82,
      "texto": "Norwich gana o empata",
      "nivel": "confiada"
     },
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 82,
+     "prob": 81,
      "texto": "Más de 1.5 goles",
      "nivel": "confiada"
     }
@@ -13556,7 +13357,7 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 80,
+     "prob": 78,
      "texto": "Más de 1.5 goles",
      "nivel": "confiada"
     },
@@ -13570,7 +13371,7 @@
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 65,
+     "prob": 67,
      "texto": "Menos de 3.5 goles",
      "nivel": "media"
     }
@@ -13587,14 +13388,14 @@
     {
      "mercado": "mas25",
      "lado": null,
-     "prob": 67,
+     "prob": 66,
      "texto": "Más de 2.5 goles",
      "nivel": "media"
     },
     {
      "mercado": "1x2",
      "lado": "home",
-     "prob": 66,
+     "prob": 65,
      "texto": "Gana: Middlesbrough",
      "nivel": "media"
     },
@@ -13625,7 +13426,7 @@
     {
      "mercado": "doble",
      "lado": "away",
-     "prob": 77,
+     "prob": 76,
      "texto": "Stoke gana o empata",
      "nivel": "confiada"
     },
@@ -13656,7 +13457,7 @@
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 79,
+     "prob": 76,
      "texto": "Menos de 3.5 goles",
      "nivel": "confiada"
     },
@@ -13670,7 +13471,7 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 68,
+     "prob": 72,
      "texto": "Más de 1.5 goles",
      "nivel": "media"
     }
@@ -13687,28 +13488,21 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 74,
+     "prob": 80,
      "texto": "Birmingham gana o empata",
-     "nivel": "media"
+     "nivel": "confiada"
     },
     {
      "mercado": "mas25",
      "lado": null,
-     "prob": 70,
+     "prob": 68,
      "texto": "Más de 2.5 goles",
-     "nivel": "media"
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 66,
-     "texto": "Ambos equipos marcan",
      "nivel": "media"
     },
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 88,
+     "prob": 87,
      "texto": "Más de 1.5 goles",
      "nivel": "super"
     }
@@ -13732,14 +13526,14 @@
     {
      "mercado": "doble",
      "lado": "away",
-     "prob": 71,
+     "prob": 74,
      "texto": "Man City gana o empata",
      "nivel": "media"
     },
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 66,
+     "prob": 67,
      "texto": "Menos de 3.5 goles",
      "nivel": "media"
     }
@@ -13756,16 +13550,9 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 84,
+     "prob": 83,
      "texto": "Más de 1.5 goles",
      "nivel": "confiada"
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 68,
-     "texto": "Southampton gana o empata",
-     "nivel": "media"
     }
    ],
    "estado": "pendiente"
@@ -13807,43 +13594,263 @@
     }
    ],
    "estado": "pendiente"
+  },
+  {
+   "id": 560712,
+   "fecha": "2026-12-30T19:30:00Z",
+   "liga": "Premier League",
+   "local": "Fulham",
+   "visitante": "Arsenal",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 82,
+     "texto": "Arsenal gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 77,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 70,
+     "texto": "Más de 1.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 560713,
+   "fecha": "2026-12-30T19:30:00Z",
+   "liga": "Premier League",
+   "local": "Coventry City",
+   "visitante": "Brentford",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 83,
+     "texto": "Brentford gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 80,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 560715,
+   "fecha": "2026-12-30T19:30:00Z",
+   "liga": "Premier League",
+   "local": "Newcastle",
+   "visitante": "Nottingham",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 76,
+     "texto": "Newcastle gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 74,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 560717,
+   "fecha": "2026-12-30T19:30:00Z",
+   "liga": "Premier League",
+   "local": "Man United",
+   "visitante": "Sunderland",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 78,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 68,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 560721,
+   "fecha": "2026-12-30T19:30:00Z",
+   "liga": "Premier League",
+   "local": "Crystal Palace",
+   "visitante": "Bournemouth",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 84,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "btts_si",
+     "lado": null,
+     "prob": 65,
+     "texto": "Ambos equipos marcan",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 560714,
+   "fecha": "2026-12-30T20:15:00Z",
+   "liga": "Premier League",
+   "local": "Aston Villa",
+   "visitante": "Liverpool",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 75,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 69,
+     "texto": "Aston Villa gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 71,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 560718,
+   "fecha": "2026-12-30T20:15:00Z",
+   "liga": "Premier League",
+   "local": "Ipswich Town",
+   "visitante": "Chelsea",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 72,
+     "texto": "Chelsea gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas25",
+     "lado": null,
+     "prob": 71,
+     "texto": "Más de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "btts_si",
+     "lado": null,
+     "prob": 69,
+     "texto": "Ambos equipos marcan",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 88,
+     "texto": "Más de 1.5 goles",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 567400,
+   "fecha": "2026-12-30T20:15:00Z",
+   "liga": "Primeira Liga",
+   "local": "Estoril Praia",
+   "visitante": "Alverca",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 83,
+     "texto": "Alverca gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 74,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
   }
  ],
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 507,
-    "aciertos": 341
+    "total": 523,
+    "aciertos": 348
    },
    "confiada": {
-    "total": 375,
-    "aciertos": 299
+    "total": 383,
+    "aciertos": 309
    },
    "super": {
-    "total": 189,
-    "aciertos": 155
+    "total": 191,
+    "aciertos": 156
    }
   },
   "por_mercado": {
    "mas15": {
-    "total": 310,
-    "aciertos": 252
+    "total": 317,
+    "aciertos": 259
    },
    "doble": {
-    "total": 311,
-    "aciertos": 242
+    "total": 318,
+    "aciertos": 247
    },
    "menos35": {
-    "total": 168,
-    "aciertos": 122
-   },
-   "mas25": {
-    "total": 111,
-    "aciertos": 73
+    "total": 177,
+    "aciertos": 128
    },
    "1x2": {
     "total": 66,
-    "aciertos": 38
+    "aciertos": 37
+   },
+   "mas25": {
+    "total": 112,
+    "aciertos": 73
    },
    "menos25": {
     "total": 20,
@@ -13854,8 +13861,8 @@
     "aciertos": 4
    },
    "btts_si": {
-    "total": 76,
-    "aciertos": 52
+    "total": 78,
+    "aciertos": 53
    }
   }
  }

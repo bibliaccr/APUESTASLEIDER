@@ -1025,5 +1025,189 @@
     "gv": 0
    }
   ]
+ },
+ "562045": {
+  "obtenido": "2026-12-27T02:16:01.606001+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-10-24T14:00:00Z",
+    "local": "Cardiff",
+    "visita": "Birmingham",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-04-10T18:45:00Z",
+    "local": "Birmingham",
+    "visita": "Cardiff",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2023-12-13T19:45:00Z",
+    "local": "Cardiff",
+    "visita": "Birmingham",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2023-02-14T19:45:00Z",
+    "local": "Birmingham",
+    "visita": "Cardiff",
+    "gl": 0,
+    "gv": 2
+   }
+  ]
+ },
+ "560712": {
+  "obtenido": "2026-12-27T02:16:01.606001+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-05-02T16:30:00Z",
+    "local": "Arsenal",
+    "visita": "Fulham",
+    "gl": 3,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-10-18T16:30:00Z",
+    "local": "Fulham",
+    "visita": "Arsenal",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-04-01T18:45:00Z",
+    "local": "Arsenal",
+    "visita": "Fulham",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-12-08T14:00:00Z",
+    "local": "Fulham",
+    "visita": "Arsenal",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2023-12-31T14:00:00Z",
+    "local": "Fulham",
+    "visita": "Arsenal",
+    "gl": 2,
+    "gv": 1
+   }
+  ]
+ },
+ "560713": {
+  "obtenido": "2026-12-27T02:16:01.606001+00:00",
+  "h2h": [
+   {
+    "fecha": "2021-02-20T12:30:00Z",
+    "local": "Coventry City",
+    "visita": "Brentford",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2020-10-17T14:00:00Z",
+    "local": "Brentford",
+    "visita": "Coventry City",
+    "gl": 2,
+    "gv": 0
+   }
+  ]
+ },
+ "560715": {
+  "obtenido": "2026-12-27T02:16:01.606001+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-05-10T13:00:00Z",
+    "local": "Nottingham",
+    "visita": "Newcastle",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-10-05T13:00:00Z",
+    "local": "Newcastle",
+    "visita": "Nottingham",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-02-23T14:00:00Z",
+    "local": "Newcastle",
+    "visita": "Nottingham",
+    "gl": 4,
+    "gv": 3
+   },
+   {
+    "fecha": "2024-11-10T14:00:00Z",
+    "local": "Nottingham",
+    "visita": "Newcastle",
+    "gl": 1,
+    "gv": 3
+   }
+  ]
+ },
+ "560717": {
+  "obtenido": "2026-12-27T02:16:01.606001+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-05-09T14:00:00Z",
+    "local": "Sunderland",
+    "visita": "Man United",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-10-04T14:00:00Z",
+    "local": "Man United",
+    "visita": "Sunderland",
+    "gl": 2,
+    "gv": 0
+   }
+  ]
+ },
+ "560721": {
+  "obtenido": "2026-12-27T02:16:01.606001+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-05-03T13:00:00Z",
+    "local": "Bournemouth",
+    "visita": "Crystal Palace",
+    "gl": 3,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-10-18T14:00:00Z",
+    "local": "Crystal Palace",
+    "visita": "Bournemouth",
+    "gl": 3,
+    "gv": 3
+   },
+   {
+    "fecha": "2025-04-19T14:00:00Z",
+    "local": "Crystal Palace",
+    "visita": "Bournemouth",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-12-26T15:00:00Z",
+    "local": "Bournemouth",
+    "visita": "Crystal Palace",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-04-02T18:45:00Z",
+    "local": "Bournemouth",
+    "visita": "Crystal Palace",
+    "gl": 1,
+    "gv": 0
+   }
+  ]
  }
 }
