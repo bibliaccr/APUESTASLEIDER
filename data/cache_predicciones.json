@@ -1268,5 +1268,168 @@
     "gv": 1
    }
   ]
+ },
+ "562059": {
+  "obtenido": "2026-12-28T21:24:52.408430+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-12-12T15:00:00Z",
+    "local": "Wolverhampton",
+    "visita": "Millwall",
+    "gl": 1,
+    "gv": 1
+   }
+  ]
+ },
+ "562049": {
+  "obtenido": "2026-12-28T21:24:52.408430+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-12-12T12:30:00Z",
+    "local": "Preston NE",
+    "visita": "Middlesbrough",
+    "gl": 1,
+    "gv": 3
+   },
+   {
+    "fecha": "2026-01-24T12:30:00Z",
+    "local": "Middlesbrough",
+    "visita": "Preston NE",
+    "gl": 4,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-09-13T11:30:00Z",
+    "local": "Preston NE",
+    "visita": "Middlesbrough",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-01-25T15:00:00Z",
+    "local": "Preston NE",
+    "visita": "Middlesbrough",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-09-14T14:00:00Z",
+    "local": "Middlesbrough",
+    "visita": "Preston NE",
+    "gl": 1,
+    "gv": 1
+   }
+  ]
+ },
+ "562054": {
+  "obtenido": "2026-12-28T21:24:52.408430+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-12-12T15:00:00Z",
+    "local": "Portsmouth",
+    "visita": "Birmingham",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2026-05-02T11:30:00Z",
+    "local": "Portsmouth",
+    "visita": "Birmingham",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-11-01T15:00:00Z",
+    "local": "Birmingham",
+    "visita": "Portsmouth",
+    "gl": 4,
+    "gv": 0
+   }
+  ]
+ },
+ "562055": {
+  "obtenido": "2026-12-28T21:24:52.408430+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-12-12T12:30:00Z",
+    "local": "Stoke",
+    "visita": "West Brom",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2026-02-07T15:01:00Z",
+    "local": "West Brom",
+    "visita": "Stoke",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-08-30T11:30:00Z",
+    "local": "Stoke",
+    "visita": "West Brom",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-01-18T15:00:00Z",
+    "local": "West Brom",
+    "visita": "Stoke",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-08-24T14:00:00Z",
+    "local": "Stoke",
+    "visita": "West Brom",
+    "gl": 1,
+    "gv": 2
+   }
+  ]
+ },
+ "562056": {
+  "obtenido": "2026-12-28T21:24:52.408430+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-12-13T14:00:00Z",
+    "local": "Lincoln City",
+    "visita": "Norwich",
+    "gl": 2,
+    "gv": 2
+   }
+  ]
+ },
+ "562057": {
+  "obtenido": "2026-12-28T21:24:52.408430+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-12-12T15:00:00Z",
+    "local": "Charlton",
+    "visita": "Swansea",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2026-05-02T11:30:00Z",
+    "local": "Swansea",
+    "visita": "Charlton",
+    "gl": 3,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-11-01T15:00:00Z",
+    "local": "Charlton",
+    "visita": "Swansea",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2020-01-02T19:45:00Z",
+    "local": "Swansea",
+    "visita": "Charlton",
+    "gl": 1,
+    "gv": 0
+   }
+  ]
  }
 }
