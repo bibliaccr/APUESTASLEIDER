@@ -12618,24 +12618,28 @@
      "lado": null,
      "prob": 84,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "1x2",
      "lado": "home",
      "prob": 76,
      "texto": "Gana: Porto",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 91,
      "texto": "Porto gana o empata",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "3-1"
   },
   {
    "id": 562044,
@@ -13129,7 +13133,7 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 72,
+     "prob": 73,
      "texto": "SL Benfica gana o empata",
      "nivel": "media"
     },
@@ -13767,12 +13771,12 @@
     "aciertos": 345
    },
    "confiada": {
-    "total": 377,
-    "aciertos": 306
+    "total": 379,
+    "aciertos": 308
    },
    "super": {
-    "total": 185,
-    "aciertos": 154
+    "total": 186,
+    "aciertos": 155
    }
   },
   "por_mercado": {
@@ -13781,12 +13785,12 @@
     "aciertos": 127
    },
    "doble": {
-    "total": 310,
-    "aciertos": 241
+    "total": 311,
+    "aciertos": 242
    },
    "mas15": {
-    "total": 311,
-    "aciertos": 258
+    "total": 312,
+    "aciertos": 259
    },
    "mas25": {
     "total": 111,
@@ -13797,8 +13801,8 @@
     "aciertos": 54
    },
    "1x2": {
-    "total": 62,
-    "aciertos": 35
+    "total": 63,
+    "aciertos": 36
    },
    "menos25": {
     "total": 20,
