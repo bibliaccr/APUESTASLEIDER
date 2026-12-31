@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T03:26:05.916112+00:00",
+ "generado": "2026-12-31T18:31:02.404556+00:00",
  "niveles": {
   "super": 85,
   "confiada": 75,
@@ -10490,7 +10490,22 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-03-22T16:15:00Z",
+      "local": "Paris FC",
+      "visita": "Le Havre",
+      "gl": 3,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-12-07T16:15:00Z",
+      "local": "Le Havre",
+      "visita": "Paris FC",
+      "gl": 0,
+      "gv": 0
+     }
+    ]
    }
   },
   {
@@ -10701,7 +10716,43 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-01-25T19:45:00Z",
+      "local": "Lille",
+      "visita": "Strasbourg",
+      "gl": 1,
+      "gv": 4
+     },
+     {
+      "fecha": "2025-11-09T16:15:00Z",
+      "local": "Strasbourg",
+      "visita": "Lille",
+      "gl": 2,
+      "gv": 0
+     },
+     {
+      "fecha": "2025-01-25T18:00:00Z",
+      "local": "Strasbourg",
+      "visita": "Lille",
+      "gl": 2,
+      "gv": 1
+     },
+     {
+      "fecha": "2024-09-21T15:00:00Z",
+      "local": "Lille",
+      "visita": "Strasbourg",
+      "gl": 3,
+      "gv": 3
+     },
+     {
+      "fecha": "2024-04-21T13:00:00Z",
+      "local": "Lille",
+      "visita": "Strasbourg",
+      "gl": 1,
+      "gv": 0
+     }
+    ]
    }
   },
   {
@@ -10919,7 +10970,36 @@
      "away": 5,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-02-01T16:30:00Z",
+      "local": "Tottenham",
+      "visita": "Man City",
+      "gl": 2,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-08-23T11:30:00Z",
+      "local": "Man City",
+      "visita": "Tottenham",
+      "gl": 0,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-02-26T19:30:00Z",
+      "local": "Tottenham",
+      "visita": "Man City",
+      "gl": 0,
+      "gv": 1
+     },
+     {
+      "fecha": "2024-11-23T17:30:00Z",
+      "local": "Man City",
+      "visita": "Tottenham",
+      "gl": 0,
+      "gv": 4
+     }
+    ]
    }
   },
   {
@@ -11137,7 +11217,43 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-04-12T13:00:00Z",
+      "local": "Parma",
+      "visita": "Napoli",
+      "gl": 1,
+      "gv": 1
+     },
+     {
+      "fecha": "2026-01-14T17:30:00Z",
+      "local": "Napoli",
+      "visita": "Parma",
+      "gl": 0,
+      "gv": 0
+     },
+     {
+      "fecha": "2025-05-18T18:45:00Z",
+      "local": "Parma",
+      "visita": "Napoli",
+      "gl": 0,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-08-31T18:45:00Z",
+      "local": "Napoli",
+      "visita": "Parma",
+      "gl": 2,
+      "gv": 1
+     },
+     {
+      "fecha": "2021-01-31T17:00:00Z",
+      "local": "Napoli",
+      "visita": "Parma",
+      "gl": 2,
+      "gv": 0
+     }
+    ]
    }
   },
   {
