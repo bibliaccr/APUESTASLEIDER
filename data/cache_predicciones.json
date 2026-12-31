@@ -1,37 +1,4 @@
 {
- "560704": {
-  "obtenido": "2026-12-24T03:00:34.981847+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-24T15:00:00Z",
-    "local": "Crystal Palace",
-    "visita": "Arsenal",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-10-26T14:00:00Z",
-    "local": "Arsenal",
-    "visita": "Crystal Palace",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-04-23T19:00:00Z",
-    "local": "Arsenal",
-    "visita": "Crystal Palace",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "fecha": "2024-12-21T17:30:00Z",
-    "local": "Crystal Palace",
-    "visita": "Arsenal",
-    "gl": 1,
-    "gv": 5
-   }
-  ]
- },
  "567399": {
   "obtenido": "2026-12-25T02:54:14.631938+00:00",
   "h2h": [
@@ -1587,6 +1554,225 @@
     "visita": "Monaco",
     "gl": 2,
     "gv": 3
+   }
+  ]
+ },
+ "559592": {
+  "obtenido": "2026-12-31T03:26:05.916112+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-03-01T16:15:00Z",
+    "local": "Lorient",
+    "visita": "Auxerre",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-08-17T15:15:00Z",
+    "local": "Auxerre",
+    "visita": "Lorient",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2023-02-26T12:00:00Z",
+    "local": "Lorient",
+    "visita": "Auxerre",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2022-09-16T19:00:00Z",
+    "local": "Auxerre",
+    "visita": "Lorient",
+    "gl": 1,
+    "gv": 3
+   }
+  ]
+ },
+ "567409": {
+  "obtenido": "2026-12-31T03:26:05.916112+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-04-03T19:30:00Z",
+    "local": "Sporting CP",
+    "visita": "Santa Clara",
+    "gl": 4,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-11-08T20:30:00Z",
+    "local": "Santa Clara",
+    "visita": "Sporting CP",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-04-12T17:00:00Z",
+    "local": "Santa Clara",
+    "visita": "Sporting CP",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-11-30T20:30:00Z",
+    "local": "Sporting CP",
+    "visita": "Santa Clara",
+    "gl": 0,
+    "gv": 1
+   }
+  ]
+ },
+ "558476": {
+  "obtenido": "2026-12-31T03:26:05.916112+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-08T17:00:00Z",
+    "local": "Sassuolo",
+    "visita": "Inter",
+    "gl": 0,
+    "gv": 5
+   },
+   {
+    "fecha": "2025-09-21T18:45:00Z",
+    "local": "Inter",
+    "visita": "Sassuolo",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-05-04T18:45:00Z",
+    "local": "Sassuolo",
+    "visita": "Inter",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2023-09-27T18:45:00Z",
+    "local": "Inter",
+    "visita": "Sassuolo",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2023-05-13T18:45:00Z",
+    "local": "Inter",
+    "visita": "Sassuolo",
+    "gl": 4,
+    "gv": 2
+   }
+  ]
+ },
+ "564806": {
+  "obtenido": "2026-12-31T03:26:05.916112+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-05-13T17:00:00Z",
+    "local": "Villarreal",
+    "visita": "Sevilla FC",
+    "gl": 2,
+    "gv": 3
+   },
+   {
+    "fecha": "2025-09-23T19:30:00Z",
+    "local": "Sevilla FC",
+    "visita": "Villarreal",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-05-25T14:15:00Z",
+    "local": "Villarreal",
+    "visita": "Sevilla FC",
+    "gl": 4,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-08-23T19:30:00Z",
+    "local": "Sevilla FC",
+    "visita": "Villarreal",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-05-11T14:15:00Z",
+    "local": "Villarreal",
+    "visita": "Sevilla FC",
+    "gl": 3,
+    "gv": 2
+   }
+  ]
+ },
+ "558470": {
+  "obtenido": "2026-12-31T03:26:05.916112+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-02-28T14:00:00Z",
+    "local": "Como 1907",
+    "visita": "Lecce",
+    "gl": 3,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-12-27T14:00:00Z",
+    "local": "Lecce",
+    "visita": "Como 1907",
+    "gl": 0,
+    "gv": 3
+   },
+   {
+    "fecha": "2025-04-19T13:00:00Z",
+    "local": "Lecce",
+    "visita": "Como 1907",
+    "gl": 0,
+    "gv": 3
+   },
+   {
+    "fecha": "2024-12-30T17:30:00Z",
+    "local": "Como 1907",
+    "visita": "Lecce",
+    "gl": 2,
+    "gv": 0
+   }
+  ]
+ },
+ "564798": {
+  "obtenido": "2026-12-31T03:26:05.916112+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-03-02T20:00:00Z",
+    "local": "Real Madrid",
+    "visita": "Getafe",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-10-19T19:00:00Z",
+    "local": "Getafe",
+    "visita": "Real Madrid",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-04-23T19:30:00Z",
+    "local": "Getafe",
+    "visita": "Real Madrid",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-12-01T15:15:00Z",
+    "local": "Real Madrid",
+    "visita": "Getafe",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-02-01T20:00:00Z",
+    "local": "Getafe",
+    "visita": "Real Madrid",
+    "gl": 0,
+    "gv": 2
    }
   ]
  }

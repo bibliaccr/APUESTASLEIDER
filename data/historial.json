@@ -1,162 +1,6 @@
 {
  "partidos": [
   {
-   "id": 559618,
-   "fecha": "2026-11-29T16:15:00Z",
-   "liga": "Ligue 1",
-   "local": "Toulouse",
-   "visitante": "Stade Rennais",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 70,
-     "texto": "Toulouse gana o empata",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 69,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 68,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 87,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "3-2"
-  },
-  {
-   "id": 560654,
-   "fecha": "2026-11-29T16:30:00Z",
-   "liga": "Premier League",
-   "local": "Arsenal",
-   "visitante": "Man City",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 77,
-     "texto": "Arsenal gana o empata",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 74,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media",
-     "acierto": false
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "2-2"
-  },
-  {
-   "id": 565871,
-   "fecha": "2026-11-29T16:30:00Z",
-   "liga": "Bundesliga",
-   "local": "Hoffenheim",
-   "visitante": "Augsburg",
-   "picks": [
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 76,
-     "texto": "Más de 2.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 73,
-     "texto": "Hoffenheim gana o empata",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "btts_si",
-     "lado": null,
-     "prob": 73,
-     "texto": "Ambos equipos marcan",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 91,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "0-4"
-  },
-  {
-   "id": 558512,
-   "fecha": "2026-11-29T17:00:00Z",
-   "liga": "Serie A",
-   "local": "Roma",
-   "visitante": "Monza",
-   "picks": [
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 82,
-     "texto": "Más de 2.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "1x2",
-     "lado": "home",
-     "prob": 81,
-     "texto": "Gana: Roma",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 94,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": true
-    },
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 92,
-     "texto": "Roma gana o empata",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "4-0"
-  },
-  {
    "id": 564758,
    "fecha": "2026-11-29T17:30:00Z",
    "liga": "LaLiga",
@@ -11972,24 +11816,28 @@
      "lado": "away",
      "prob": 82,
      "texto": "Arsenal gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 77,
      "texto": "Menos de 3.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 70,
      "texto": "Más de 1.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-2"
   },
   {
    "id": 560713,
@@ -12003,17 +11851,20 @@
      "lado": "away",
      "prob": 84,
      "texto": "Brentford gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 82,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-3"
   },
   {
    "id": 560715,
@@ -12027,17 +11878,20 @@
      "lado": "home",
      "prob": 77,
      "texto": "Newcastle gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 74,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "2-2"
   },
   {
    "id": 560717,
@@ -12051,24 +11905,28 @@
      "lado": null,
      "prob": 78,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 68,
      "texto": "Man United gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 68,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "2-0"
   },
   {
    "id": 560721,
@@ -12082,10 +11940,12 @@
      "lado": null,
      "prob": 84,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "0-2"
   },
   {
    "id": 560714,
@@ -12099,24 +11959,28 @@
      "lado": null,
      "prob": 76,
      "texto": "Más de 1.5 goles",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "doble",
      "lado": "home",
      "prob": 68,
      "texto": "Aston Villa gana o empata",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 71,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "2-5"
   },
   {
    "id": 560718,
@@ -12130,31 +11994,36 @@
      "lado": "away",
      "prob": 75,
      "texto": "Chelsea gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "mas25",
      "lado": null,
      "prob": 72,
      "texto": "Más de 2.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     },
     {
      "mercado": "btts_si",
      "lado": null,
      "prob": 70,
      "texto": "Ambos equipos marcan",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": false
     },
     {
      "mercado": "mas15",
      "lado": null,
      "prob": 89,
      "texto": "Más de 1.5 goles",
-     "nivel": "super"
+     "nivel": "super",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "0-4"
   },
   {
    "id": 567400,
@@ -12168,17 +12037,20 @@
      "lado": "away",
      "prob": 82,
      "texto": "Alverca gana o empata",
-     "nivel": "confiada"
+     "nivel": "confiada",
+     "acierto": true
     },
     {
      "mercado": "menos35",
      "lado": null,
      "prob": 74,
      "texto": "Menos de 3.5 goles",
-     "nivel": "media"
+     "nivel": "media",
+     "acierto": true
     }
    ],
-   "estado": "pendiente"
+   "estado": "resuelto",
+   "marcador": "1-1"
   },
   {
    "id": 562059,
@@ -12541,21 +12413,21 @@
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 85,
+     "prob": 84,
      "texto": "Leeds United gana o empata",
-     "nivel": "super"
+     "nivel": "confiada"
     },
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 81,
+     "prob": 82,
      "texto": "Menos de 3.5 goles",
      "nivel": "confiada"
     },
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 66,
+     "prob": 65,
      "texto": "Más de 1.5 goles",
      "nivel": "media"
     }
@@ -12596,28 +12468,28 @@
     {
      "mercado": "1x2",
      "lado": "home",
-     "prob": 81,
+     "prob": 77,
      "texto": "Gana: Brighton Hove",
      "nivel": "confiada"
     },
     {
      "mercado": "mas25",
      "lado": null,
-     "prob": 70,
+     "prob": 66,
      "texto": "Más de 2.5 goles",
      "nivel": "media"
     },
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 93,
+     "prob": 92,
      "texto": "Brighton Hove gana o empata",
      "nivel": "super"
     },
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 87,
+     "prob": 85,
      "texto": "Más de 1.5 goles",
      "nivel": "super"
     }
@@ -12779,7 +12651,7 @@
     {
      "mercado": "1x2",
      "lado": "home",
-     "prob": 75,
+     "prob": 76,
      "texto": "Gana: Arsenal",
      "nivel": "confiada"
     },
@@ -12810,14 +12682,14 @@
     {
      "mercado": "doble",
      "lado": "away",
-     "prob": 69,
+     "prob": 72,
      "texto": "Hull City gana o empata",
      "nivel": "media"
     },
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 66,
+     "prob": 65,
      "texto": "Más de 1.5 goles",
      "nivel": "media"
     }
@@ -12834,21 +12706,21 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 80,
+     "prob": 84,
      "texto": "Más de 1.5 goles",
      "nivel": "confiada"
     },
     {
      "mercado": "1x2",
      "lado": "home",
-     "prob": 69,
+     "prob": 72,
      "texto": "Gana: Liverpool",
      "nivel": "media"
     },
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 88,
+     "prob": 89,
      "texto": "Liverpool gana o empata",
      "nivel": "super"
     }
@@ -12865,21 +12737,21 @@
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 82,
+     "prob": 81,
      "texto": "Menos de 3.5 goles",
      "nivel": "confiada"
     },
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 75,
+     "prob": 74,
      "texto": "Nottingham gana o empata",
-     "nivel": "confiada"
+     "nivel": "media"
     },
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 65,
+     "prob": 66,
      "texto": "Más de 1.5 goles",
      "nivel": "media"
     }
@@ -12989,23 +12861,9 @@
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 79,
+     "prob": 81,
      "texto": "Más de 1.5 goles",
      "nivel": "confiada"
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 65,
-     "texto": "Aston Villa gana o empata",
-     "nivel": "media"
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 66,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "media"
     }
    ],
    "estado": "pendiente"
@@ -13237,7 +13095,7 @@
     {
      "mercado": "menos35",
      "lado": null,
-     "prob": 72,
+     "prob": 71,
      "texto": "Menos de 3.5 goles",
      "nivel": "media"
     }
@@ -13316,28 +13174,28 @@
     {
      "mercado": "mas25",
      "lado": null,
-     "prob": 69,
+     "prob": 70,
      "texto": "Más de 2.5 goles",
      "nivel": "media"
     },
     {
      "mercado": "btts_si",
      "lado": null,
-     "prob": 69,
+     "prob": 70,
      "texto": "Ambos equipos marcan",
      "nivel": "media"
     },
     {
      "mercado": "doble",
      "lado": "home",
-     "prob": 67,
+     "prob": 69,
      "texto": "Chelsea gana o empata",
      "nivel": "media"
     },
     {
      "mercado": "mas15",
      "lado": null,
-     "prob": 87,
+     "prob": 88,
      "texto": "Más de 1.5 goles",
      "nivel": "super"
     }
@@ -13590,17 +13448,17 @@
    "visitante": "Tottenham",
    "picks": [
     {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 77,
-     "texto": "Man City gana o empata",
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 78,
+     "texto": "Menos de 3.5 goles",
      "nivel": "confiada"
     },
     {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 77,
-     "texto": "Menos de 3.5 goles",
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 76,
+     "texto": "Man City gana o empata",
      "nivel": "confiada"
     },
     {
@@ -13705,55 +13563,165 @@
     }
    ],
    "estado": "pendiente"
+  },
+  {
+   "id": 558477,
+   "fecha": "2027-01-03T19:45:00Z",
+   "liga": "Serie A",
+   "local": "Bologna",
+   "visitante": "Juventus",
+   "picks": [
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 79,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 66,
+     "texto": "Juventus gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 68,
+     "texto": "Más de 1.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 559585,
+   "fecha": "2027-01-03T19:45:00Z",
+   "liga": "Ligue 1",
+   "local": "RC Lens",
+   "visitante": "PSG",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 82,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 73,
+     "texto": "PSG gana o empata",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 564804,
+   "fecha": "2027-01-03T20:00:00Z",
+   "liga": "LaLiga",
+   "local": "Celta",
+   "visitante": "Deportivo",
+   "picks": [
+    {
+     "mercado": "menos25",
+     "lado": null,
+     "prob": 65,
+     "texto": "Menos de 2.5 goles",
+     "nivel": "media"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 84,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "confiada"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 567392,
+   "fecha": "2027-01-03T20:30:00Z",
+   "liga": "Primeira Liga",
+   "local": "Vitória SC",
+   "visitante": "Rio Ave",
+   "picks": [
+    {
+     "mercado": "doble",
+     "lado": "home",
+     "prob": 79,
+     "texto": "Vitória SC gana o empata",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 78,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 69,
+     "texto": "Más de 1.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
   }
  ],
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 490,
-    "aciertos": 333
+    "total": 493,
+    "aciertos": 335
    },
    "confiada": {
-    "total": 357,
-    "aciertos": 281
+    "total": 363,
+    "aciertos": 287
    },
    "super": {
-    "total": 173,
-    "aciertos": 146
+    "total": 170,
+    "aciertos": 143
    }
   },
   "por_mercado": {
    "doble": {
-    "total": 296,
-    "aciertos": 228
-   },
-   "mas25": {
-    "total": 101,
-    "aciertos": 69
-   },
-   "btts_si": {
-    "total": 69,
-    "aciertos": 49
-   },
-   "mas15": {
-    "total": 294,
-    "aciertos": 241
-   },
-   "menos35": {
-    "total": 169,
-    "aciertos": 121
-   },
-   "1x2": {
-    "total": 61,
-    "aciertos": 35
+    "total": 299,
+    "aciertos": 231
    },
    "menos25": {
     "total": 21,
     "aciertos": 13
    },
+   "menos35": {
+    "total": 173,
+    "aciertos": 124
+   },
    "btts_no": {
     "total": 9,
     "aciertos": 4
+   },
+   "mas15": {
+    "total": 297,
+    "aciertos": 244
+   },
+   "1x2": {
+    "total": 60,
+    "aciertos": 34
+   },
+   "mas25": {
+    "total": 99,
+    "aciertos": 67
+   },
+   "btts_si": {
+    "total": 68,
+    "aciertos": 48
    }
   }
  }
