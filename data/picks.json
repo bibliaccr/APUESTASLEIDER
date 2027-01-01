@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T18:31:02.404556+00:00",
+ "generado": "2027-01-01T03:31:41.219491+00:00",
  "niveles": {
   "super": 85,
   "confiada": 75,
@@ -11908,7 +11908,43 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-04-19T18:45:00Z",
+      "local": "Juventus",
+      "visita": "Bologna",
+      "gl": 2,
+      "gv": 0
+     },
+     {
+      "fecha": "2025-12-14T19:45:00Z",
+      "local": "Bologna",
+      "visita": "Juventus",
+      "gl": 0,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-05-04T18:45:00Z",
+      "local": "Bologna",
+      "visita": "Juventus",
+      "gl": 1,
+      "gv": 1
+     },
+     {
+      "fecha": "2024-12-07T17:00:00Z",
+      "local": "Juventus",
+      "visita": "Bologna",
+      "gl": 2,
+      "gv": 2
+     },
+     {
+      "fecha": "2024-05-20T18:45:00Z",
+      "local": "Bologna",
+      "visita": "Juventus",
+      "gl": 3,
+      "gv": 3
+     }
+    ]
    }
   },
   {
@@ -12119,7 +12155,36 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-05-13T19:00:00Z",
+      "local": "RC Lens",
+      "visita": "PSG",
+      "gl": 0,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-09-14T15:15:00Z",
+      "local": "PSG",
+      "visita": "RC Lens",
+      "gl": 2,
+      "gv": 0
+     },
+     {
+      "fecha": "2025-01-18T16:00:00Z",
+      "local": "RC Lens",
+      "visita": "PSG",
+      "gl": 1,
+      "gv": 2
+     },
+     {
+      "fecha": "2024-11-02T16:00:00Z",
+      "local": "PSG",
+      "visita": "RC Lens",
+      "gl": 1,
+      "gv": 0
+     }
+    ]
    }
   },
   {
@@ -12541,7 +12606,508 @@
      "away": 0,
      "global": 0
     },
-    "h2h": []
+    "h2h": [
+     {
+      "fecha": "2026-04-25T19:30:00Z",
+      "local": "Vitória SC",
+      "visita": "Rio Ave",
+      "gl": 2,
+      "gv": 0
+     },
+     {
+      "fecha": "2025-12-13T18:00:00Z",
+      "local": "Rio Ave",
+      "visita": "Vitória SC",
+      "gl": 0,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-04-27T17:00:00Z",
+      "local": "Vitória SC",
+      "visita": "Rio Ave",
+      "gl": 3,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-12-16T20:45:00Z",
+      "local": "Rio Ave",
+      "visita": "Vitória SC",
+      "gl": 2,
+      "gv": 2
+     },
+     {
+      "fecha": "2024-05-04T14:30:00Z",
+      "local": "Rio Ave",
+      "visita": "Vitória SC",
+      "gl": 2,
+      "gv": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": 564803,
+   "fecha": "2027-01-04T20:00:00Z",
+   "liga": {
+    "id": "PD",
+    "nombre": "LaLiga",
+    "pais": "España",
+    "logo": "https://crests.football-data.org/laliga.png"
+   },
+   "local": {
+    "id": 90,
+    "nombre": "Real Betis",
+    "logo": "https://crests.football-data.org/90.png"
+   },
+   "visitante": {
+    "id": 263,
+    "nombre": "Alavés",
+    "logo": "https://crests.football-data.org/263.png"
+   },
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 82,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    }
+   ],
+   "por_nivel": {
+    "media": [],
+    "confiada": [
+     {
+      "mercado": "mas15",
+      "lado": null,
+      "prob": 82,
+      "texto": "Más de 1.5 goles",
+      "nivel": "confiada"
+     }
+    ],
+    "super": []
+   },
+   "nivel_max": "confiada",
+   "analisis": {
+    "percent": {
+     "home": 43.4,
+     "draw": 23.7,
+     "away": 33.0
+    },
+    "mas15": 81.6,
+    "menos35": 62.4,
+    "mas25": 60.0,
+    "ambos": 61.8,
+    "goles_esp": {
+     "home": 1.67,
+     "away": 1.43
+    },
+    "ultimos5": {
+     "home": 33,
+     "away": 73
+    },
+    "forma": {
+     "home": 31,
+     "away": 69
+    },
+    "gf": {
+     "home": 1.71,
+     "away": 1.59
+    },
+    "gc": {
+     "home": 1.47,
+     "away": 1.41
+    },
+    "jugados": {
+     "home": 17,
+     "away": 17
+    },
+    "mercados": {
+     "h": 43.4,
+     "x": 23.7,
+     "a": 33.0,
+     "dc": {
+      "1x": 67.0,
+      "x2": 56.6,
+      "12": 76.3
+     },
+     "dnb": {
+      "h": 56.8,
+      "a": 43.2
+     },
+     "mas": {
+      "0": 95.5,
+      "1": 81.6,
+      "2": 60.0,
+      "3": 37.6,
+      "4": 20.3
+     },
+     "btts": 61.8,
+     "mas_local": {
+      "0": 81.2,
+      "1": 49.8,
+      "2": 23.5
+     },
+     "mas_visita": {
+      "0": 76.1,
+      "1": 41.9,
+      "2": 17.4
+     },
+     "marcadores": [
+      [
+       "1-1",
+       10.7
+      ],
+      [
+       "2-1",
+       9.0
+      ],
+      [
+       "1-2",
+       7.7
+      ],
+      [
+       "1-0",
+       7.5
+      ],
+      [
+       "2-2",
+       6.4
+      ]
+     ]
+    },
+    "mercados_1t": {
+     "h": 39.4,
+     "x": 41.9,
+     "a": 18.7,
+     "dc": {
+      "1x": 81.3,
+      "x2": 60.6,
+      "12": 58.1
+     },
+     "mas": {
+      "0": 68.6,
+      "1": 32.2,
+      "2": 11.2,
+      "3": 3.0,
+      "4": 0.7
+     },
+     "btts": 17.8,
+     "mas_local": {
+      "0": 52.4,
+      "1": 17.1,
+      "2": 3.9
+     },
+     "mas_visita": {
+      "0": 34.1,
+      "1": 6.6,
+      "2": 0.9
+     },
+     "marcadores": [
+      [
+       "0-0",
+       31.4
+      ],
+      [
+       "1-0",
+       23.3
+      ],
+      [
+       "0-1",
+       13.1
+      ],
+      [
+       "1-1",
+       9.7
+      ],
+      [
+       "2-0",
+       8.6
+      ]
+     ],
+     "goles_esp": {
+      "home": 0.74,
+      "away": 0.42
+     },
+     "jugados": {
+      "home": 17,
+      "away": 17
+     }
+    },
+    "penal": {
+     "home": 5,
+     "away": 0,
+     "global": 0
+    },
+    "h2h": [
+     {
+      "fecha": "2026-01-25T20:00:00Z",
+      "local": "Alavés",
+      "visita": "Real Betis",
+      "gl": 2,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-08-22T19:30:00Z",
+      "local": "Real Betis",
+      "visita": "Alavés",
+      "gl": 1,
+      "gv": 0
+     },
+     {
+      "fecha": "2025-01-18T17:30:00Z",
+      "local": "Real Betis",
+      "visita": "Alavés",
+      "gl": 1,
+      "gv": 3
+     },
+     {
+      "fecha": "2024-08-25T17:15:00Z",
+      "local": "Alavés",
+      "visita": "Real Betis",
+      "gl": 0,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-02-18T20:00:00Z",
+      "local": "Real Betis",
+      "visita": "Alavés",
+      "gl": 0,
+      "gv": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": 567348,
+   "fecha": "2027-01-04T20:15:00Z",
+   "liga": {
+    "id": "PPL",
+    "nombre": "Primeira Liga",
+    "pais": "Portugal",
+    "logo": "https://crests.football-data.org/PPL.png"
+   },
+   "local": {
+    "id": 582,
+    "nombre": "Estoril Praia",
+    "logo": "https://crests.football-data.org/582.png"
+   },
+   "visitante": {
+    "id": 5575,
+    "nombre": "Marítimo",
+    "logo": "https://crests.football-data.org/5575.png"
+   },
+   "picks": [
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 77,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "confiada"
+    }
+   ],
+   "por_nivel": {
+    "media": [
+     {
+      "mercado": "mas15",
+      "lado": null,
+      "prob": 70,
+      "texto": "Más de 1.5 goles",
+      "nivel": "media"
+     }
+    ],
+    "confiada": [
+     {
+      "mercado": "menos35",
+      "lado": null,
+      "prob": 77,
+      "texto": "Menos de 3.5 goles",
+      "nivel": "confiada"
+     }
+    ],
+    "super": []
+   },
+   "nivel_max": "confiada",
+   "analisis": {
+    "percent": {
+     "home": 33.5,
+     "draw": 27.5,
+     "away": 39.0
+    },
+    "mas15": 69.6,
+    "menos35": 77.4,
+    "mas25": 43.6,
+    "ambos": 49.2,
+    "goles_esp": {
+     "home": 1.15,
+     "away": 1.27
+    },
+    "ultimos5": {
+     "home": 33,
+     "away": 7
+    },
+    "forma": {
+     "home": 83,
+     "away": 17
+    },
+    "gf": {
+     "home": 0.67,
+     "away": 0.93
+    },
+    "gc": {
+     "home": 1.8,
+     "away": 2.07
+    },
+    "jugados": {
+     "home": 15,
+     "away": 15
+    },
+    "mercados": {
+     "h": 33.5,
+     "x": 27.5,
+     "a": 39.0,
+     "dc": {
+      "1x": 61.0,
+      "x2": 66.5,
+      "12": 72.5
+     },
+     "dnb": {
+      "h": 46.2,
+      "a": 53.8
+     },
+     "mas": {
+      "0": 91.1,
+      "1": 69.6,
+      "2": 43.6,
+      "3": 22.6,
+      "4": 9.9
+     },
+     "btts": 49.2,
+     "mas_local": {
+      "0": 68.5,
+      "1": 32.1,
+      "2": 11.1
+     },
+     "mas_visita": {
+      "0": 71.9,
+      "1": 36.2,
+      "2": 13.6
+     },
+     "marcadores": [
+      [
+       "1-1",
+       13.0
+      ],
+      [
+       "0-1",
+       11.3
+      ],
+      [
+       "1-0",
+       10.2
+      ],
+      [
+       "0-0",
+       8.9
+      ],
+      [
+       "1-2",
+       8.2
+      ]
+     ]
+    },
+    "mercados_1t": {
+     "h": 25.4,
+     "x": 48.4,
+     "a": 26.3,
+     "dc": {
+      "1x": 73.7,
+      "x2": 74.6,
+      "12": 51.6
+     },
+     "mas": {
+      "0": 60.7,
+      "1": 24.0,
+      "2": 6.9,
+      "3": 1.5,
+      "4": 0.3
+     },
+     "btts": 13.9,
+     "mas_local": {
+      "0": 36.9,
+      "1": 7.8,
+      "2": 1.2
+     },
+     "mas_visita": {
+      "0": 37.7,
+      "1": 8.2,
+      "2": 1.2
+     },
+     "marcadores": [
+      [
+       "0-0",
+       39.3
+      ],
+      [
+       "0-1",
+       18.6
+      ],
+      [
+       "1-0",
+       18.1
+      ],
+      [
+       "1-1",
+       8.6
+      ],
+      [
+       "0-2",
+       4.4
+      ]
+     ],
+     "goles_esp": {
+      "home": 0.46,
+      "away": 0.47
+     },
+     "jugados": {
+      "home": 15,
+      "away": 15
+     }
+    },
+    "penal": {
+     "home": 0,
+     "away": 5,
+     "global": 0
+    },
+    "h2h": [
+     {
+      "fecha": "2023-05-27T14:30:00Z",
+      "local": "Estoril Praia",
+      "visita": "Marítimo",
+      "gl": 3,
+      "gv": 1
+     },
+     {
+      "fecha": "2023-01-22T15:30:00Z",
+      "local": "Marítimo",
+      "visita": "Estoril Praia",
+      "gl": 1,
+      "gv": 0
+     },
+     {
+      "fecha": "2022-02-05T15:30:00Z",
+      "local": "Marítimo",
+      "visita": "Estoril Praia",
+      "gl": 0,
+      "gv": 0
+     },
+     {
+      "fecha": "2021-08-27T20:15:00Z",
+      "local": "Estoril Praia",
+      "visita": "Marítimo",
+      "gl": 2,
+      "gv": 1
+     }
+    ]
    }
   }
  ]

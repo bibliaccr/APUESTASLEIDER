@@ -1,117 +1,4 @@
 {
- "567399": {
-  "obtenido": "2026-12-25T02:54:14.631938+00:00",
-  "h2h": [
-   {
-    "fecha": "2023-02-12T20:30:00Z",
-    "local": "Marítimo",
-    "visita": "Braga",
-    "gl": 1,
-    "gv": 2
-   },
-   {
-    "fecha": "2022-08-21T17:00:00Z",
-    "local": "Braga",
-    "visita": "Marítimo",
-    "gl": 5,
-    "gv": 0
-   },
-   {
-    "fecha": "2022-01-15T18:00:00Z",
-    "local": "Braga",
-    "visita": "Marítimo",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2021-08-07T19:30:00Z",
-    "local": "Marítimo",
-    "visita": "Braga",
-    "gl": 0,
-    "gv": 2
-   },
-   {
-    "fecha": "2021-04-29T19:30:00Z",
-    "local": "Marítimo",
-    "visita": "Braga",
-    "gl": 1,
-    "gv": 0
-   }
-  ]
- },
- "567398": {
-  "obtenido": "2026-12-25T02:54:14.631938+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-05-11T19:15:00Z",
-    "local": "Gil Vicente",
-    "visita": "Arouca",
-    "gl": 1,
-    "gv": 3
-   },
-   {
-    "fecha": "2025-12-28T15:30:00Z",
-    "local": "Arouca",
-    "visita": "Gil Vicente",
-    "gl": 2,
-    "gv": 2
-   },
-   {
-    "fecha": "2025-05-10T19:30:00Z",
-    "local": "Gil Vicente",
-    "visita": "Arouca",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-12-27T20:15:00Z",
-    "local": "Arouca",
-    "visita": "Gil Vicente",
-    "gl": 1,
-    "gv": 1
-   },
-   {
-    "fecha": "2024-04-26T19:15:00Z",
-    "local": "Gil Vicente",
-    "visita": "Arouca",
-    "gl": 2,
-    "gv": 2
-   }
-  ]
- },
- "567394": {
-  "obtenido": "2026-12-25T02:54:14.631938+00:00",
-  "h2h": [
-   {
-    "fecha": "2026-02-15T15:30:00Z",
-    "local": "CD Nacional",
-    "visita": "Porto",
-    "gl": 0,
-    "gv": 1
-   },
-   {
-    "fecha": "2025-09-13T17:00:00Z",
-    "local": "Porto",
-    "visita": "CD Nacional",
-    "gl": 1,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-05-17T17:00:00Z",
-    "local": "Porto",
-    "visita": "CD Nacional",
-    "gl": 3,
-    "gv": 0
-   },
-   {
-    "fecha": "2025-01-12T15:30:00Z",
-    "local": "CD Nacional",
-    "visita": "Porto",
-    "gl": 2,
-    "gv": 0
-   }
-  ]
- },
  "562044": {
   "obtenido": "2026-12-26T02:46:10.006792+00:00",
   "h2h": [
@@ -1915,5 +1802,195 @@
  "564801": {
   "obtenido": "2026-12-31T18:31:02.404556+00:00",
   "h2h": []
+ },
+ "564802": {
+  "obtenido": "2027-01-01T03:31:41.219491+00:00",
+  "h2h": []
+ },
+ "558477": {
+  "obtenido": "2027-01-01T03:31:41.219491+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-04-19T18:45:00Z",
+    "local": "Juventus",
+    "visita": "Bologna",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-12-14T19:45:00Z",
+    "local": "Bologna",
+    "visita": "Juventus",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-05-04T18:45:00Z",
+    "local": "Bologna",
+    "visita": "Juventus",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-12-07T17:00:00Z",
+    "local": "Juventus",
+    "visita": "Bologna",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-05-20T18:45:00Z",
+    "local": "Bologna",
+    "visita": "Juventus",
+    "gl": 3,
+    "gv": 3
+   }
+  ]
+ },
+ "559585": {
+  "obtenido": "2027-01-01T03:31:41.219491+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-05-13T19:00:00Z",
+    "local": "RC Lens",
+    "visita": "PSG",
+    "gl": 0,
+    "gv": 2
+   },
+   {
+    "fecha": "2025-09-14T15:15:00Z",
+    "local": "PSG",
+    "visita": "RC Lens",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-01-18T16:00:00Z",
+    "local": "RC Lens",
+    "visita": "PSG",
+    "gl": 1,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-11-02T16:00:00Z",
+    "local": "PSG",
+    "visita": "RC Lens",
+    "gl": 1,
+    "gv": 0
+   }
+  ]
+ },
+ "567392": {
+  "obtenido": "2027-01-01T03:31:41.219491+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-04-25T19:30:00Z",
+    "local": "Vitória SC",
+    "visita": "Rio Ave",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-12-13T18:00:00Z",
+    "local": "Rio Ave",
+    "visita": "Vitória SC",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-04-27T17:00:00Z",
+    "local": "Vitória SC",
+    "visita": "Rio Ave",
+    "gl": 3,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-12-16T20:45:00Z",
+    "local": "Rio Ave",
+    "visita": "Vitória SC",
+    "gl": 2,
+    "gv": 2
+   },
+   {
+    "fecha": "2024-05-04T14:30:00Z",
+    "local": "Rio Ave",
+    "visita": "Vitória SC",
+    "gl": 2,
+    "gv": 1
+   }
+  ]
+ },
+ "564803": {
+  "obtenido": "2027-01-01T03:31:41.219491+00:00",
+  "h2h": [
+   {
+    "fecha": "2026-01-25T20:00:00Z",
+    "local": "Alavés",
+    "visita": "Real Betis",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2025-08-22T19:30:00Z",
+    "local": "Real Betis",
+    "visita": "Alavés",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2025-01-18T17:30:00Z",
+    "local": "Real Betis",
+    "visita": "Alavés",
+    "gl": 1,
+    "gv": 3
+   },
+   {
+    "fecha": "2024-08-25T17:15:00Z",
+    "local": "Alavés",
+    "visita": "Real Betis",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-02-18T20:00:00Z",
+    "local": "Real Betis",
+    "visita": "Alavés",
+    "gl": 0,
+    "gv": 0
+   }
+  ]
+ },
+ "567348": {
+  "obtenido": "2027-01-01T03:31:41.219491+00:00",
+  "h2h": [
+   {
+    "fecha": "2023-05-27T14:30:00Z",
+    "local": "Estoril Praia",
+    "visita": "Marítimo",
+    "gl": 3,
+    "gv": 1
+   },
+   {
+    "fecha": "2023-01-22T15:30:00Z",
+    "local": "Marítimo",
+    "visita": "Estoril Praia",
+    "gl": 1,
+    "gv": 0
+   },
+   {
+    "fecha": "2022-02-05T15:30:00Z",
+    "local": "Marítimo",
+    "visita": "Estoril Praia",
+    "gl": 0,
+    "gv": 0
+   },
+   {
+    "fecha": "2021-08-27T20:15:00Z",
+    "local": "Estoril Praia",
+    "visita": "Marítimo",
+    "gl": 2,
+    "gv": 1
+   }
+  ]
  }
 }

@@ -1,84 +1,6 @@
 {
  "partidos": [
   {
-   "id": 564758,
-   "fecha": "2026-11-29T17:30:00Z",
-   "liga": "LaLiga",
-   "local": "Celta",
-   "visitante": "Villarreal",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 68,
-     "texto": "Celta gana o empata",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "menos25",
-     "lado": null,
-     "prob": 66,
-     "texto": "Menos de 2.5 goles",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 85,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-2"
-  },
-  {
-   "id": 567363,
-   "fecha": "2026-11-29T18:00:00Z",
-   "liga": "Primeira Liga",
-   "local": "Gil Vicente",
-   "visitante": "Estoril Praia",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 84,
-     "texto": "Gil Vicente gana o empata",
-     "nivel": "confiada",
-     "acierto": true
-    },
-    {
-     "mercado": "menos25",
-     "lado": null,
-     "prob": 72,
-     "texto": "Menos de 2.5 goles",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "btts_no",
-     "lado": null,
-     "prob": 69,
-     "texto": "Ambos equipos no marcan",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "menos35",
-     "lado": null,
-     "prob": 88,
-     "texto": "Menos de 3.5 goles",
-     "nivel": "super",
-     "acierto": false
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "4-1"
-  },
-  {
    "id": 565872,
    "fecha": "2026-11-29T18:30:00Z",
    "liga": "Bundesliga",
@@ -13673,39 +13595,68 @@
     }
    ],
    "estado": "pendiente"
+  },
+  {
+   "id": 564803,
+   "fecha": "2027-01-04T20:00:00Z",
+   "liga": "LaLiga",
+   "local": "Real Betis",
+   "visitante": "Alavés",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 82,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 567348,
+   "fecha": "2027-01-04T20:15:00Z",
+   "liga": "Primeira Liga",
+   "local": "Estoril Praia",
+   "visitante": "Marítimo",
+   "picks": [
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 77,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 70,
+     "texto": "Más de 1.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
   }
  ],
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 493,
+    "total": 489,
     "aciertos": 335
    },
    "confiada": {
-    "total": 363,
-    "aciertos": 287
+    "total": 362,
+    "aciertos": 286
    },
    "super": {
-    "total": 170,
-    "aciertos": 143
+    "total": 168,
+    "aciertos": 142
    }
   },
   "por_mercado": {
    "doble": {
-    "total": 299,
-    "aciertos": 231
-   },
-   "menos25": {
-    "total": 21,
-    "aciertos": 13
-   },
-   "menos35": {
-    "total": 173,
-    "aciertos": 124
-   },
-   "btts_no": {
-    "total": 9,
-    "aciertos": 4
+    "total": 297,
+    "aciertos": 230
    },
    "mas15": {
     "total": 297,
@@ -13719,9 +13670,21 @@
     "total": 99,
     "aciertos": 67
    },
+   "menos35": {
+    "total": 171,
+    "aciertos": 123
+   },
    "btts_si": {
     "total": 68,
     "aciertos": 48
+   },
+   "menos25": {
+    "total": 19,
+    "aciertos": 13
+   },
+   "btts_no": {
+    "total": 8,
+    "aciertos": 4
    }
   }
  }
