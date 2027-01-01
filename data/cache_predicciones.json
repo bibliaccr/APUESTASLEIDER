@@ -1992,5 +1992,71 @@
     "gv": 1
    }
   ]
+ },
+ "558461": {
+  "obtenido": "2027-01-01T18:46:39.092924+00:00",
+  "h2h": [
+   {
+    "fecha": "2025-01-27T19:45:00Z",
+    "local": "Genoa",
+    "visita": "Monza",
+    "gl": 2,
+    "gv": 0
+   },
+   {
+    "fecha": "2024-08-24T18:45:00Z",
+    "local": "Monza",
+    "visita": "Genoa",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-03-09T19:45:00Z",
+    "local": "Genoa",
+    "visita": "Monza",
+    "gl": 2,
+    "gv": 3
+   },
+   {
+    "fecha": "2023-12-10T14:00:00Z",
+    "local": "Monza",
+    "visita": "Genoa",
+    "gl": 1,
+    "gv": 0
+   }
+  ]
+ },
+ "558462": {
+  "obtenido": "2027-01-01T18:46:39.092924+00:00",
+  "h2h": [
+   {
+    "fecha": "2025-02-09T11:30:00Z",
+    "local": "Venezia FC",
+    "visita": "Roma",
+    "gl": 0,
+    "gv": 1
+   },
+   {
+    "fecha": "2024-09-29T13:00:00Z",
+    "local": "Roma",
+    "visita": "Venezia FC",
+    "gl": 2,
+    "gv": 1
+   },
+   {
+    "fecha": "2022-05-14T18:45:00Z",
+    "local": "Roma",
+    "visita": "Venezia FC",
+    "gl": 1,
+    "gv": 1
+   },
+   {
+    "fecha": "2021-11-07T11:30:00Z",
+    "local": "Venezia FC",
+    "visita": "Roma",
+    "gl": 3,
+    "gv": 2
+   }
+  ]
  }
 }

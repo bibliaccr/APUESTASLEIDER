@@ -1,76 +1,6 @@
 {
  "partidos": [
   {
-   "id": 565872,
-   "fecha": "2026-11-29T18:30:00Z",
-   "liga": "Bundesliga",
-   "local": "Dortmund",
-   "visitante": "Leverkusen",
-   "picks": [
-    {
-     "mercado": "doble",
-     "lado": "home",
-     "prob": 83,
-     "texto": "Dortmund gana o empata",
-     "nivel": "confiada",
-     "acierto": false
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 82,
-     "texto": "Más de 1.5 goles",
-     "nivel": "confiada",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "1-2"
-  },
-  {
-   "id": 558822,
-   "fecha": "2026-11-29T19:00:00Z",
-   "liga": "Eredivisie",
-   "local": "NEC",
-   "visitante": "Twente",
-   "picks": [
-    {
-     "mercado": "1x2",
-     "lado": "away",
-     "prob": 68,
-     "texto": "Gana: Twente",
-     "nivel": "media",
-     "acierto": true
-    },
-    {
-     "mercado": "mas25",
-     "lado": null,
-     "prob": 68,
-     "texto": "Más de 2.5 goles",
-     "nivel": "media",
-     "acierto": false
-    },
-    {
-     "mercado": "mas15",
-     "lado": null,
-     "prob": 86,
-     "texto": "Más de 1.5 goles",
-     "nivel": "super",
-     "acierto": false
-    },
-    {
-     "mercado": "doble",
-     "lado": "away",
-     "prob": 85,
-     "texto": "Twente gana o empata",
-     "nivel": "super",
-     "acierto": true
-    }
-   ],
-   "estado": "resuelto",
-   "marcador": "0-1"
-  },
-  {
    "id": 555104,
    "fecha": "2026-11-29T19:00:00Z",
    "liga": "Brasileirão Serie A",
@@ -13636,43 +13566,101 @@
     }
    ],
    "estado": "pendiente"
+  },
+  {
+   "id": 558461,
+   "fecha": "2027-01-05T17:30:00Z",
+   "liga": "Serie A",
+   "local": "Genoa",
+   "visitante": "Monza",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 80,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 67,
+     "texto": "Monza gana o empata",
+     "nivel": "media"
+    },
+    {
+     "mercado": "menos35",
+     "lado": null,
+     "prob": 65,
+     "texto": "Menos de 3.5 goles",
+     "nivel": "media"
+    }
+   ],
+   "estado": "pendiente"
+  },
+  {
+   "id": 558462,
+   "fecha": "2027-01-05T17:30:00Z",
+   "liga": "Serie A",
+   "local": "Venezia FC",
+   "visitante": "Roma",
+   "picks": [
+    {
+     "mercado": "mas15",
+     "lado": null,
+     "prob": 81,
+     "texto": "Más de 1.5 goles",
+     "nivel": "confiada"
+    },
+    {
+     "mercado": "1x2",
+     "lado": "away",
+     "prob": 74,
+     "texto": "Gana: Roma",
+     "nivel": "media"
+    },
+    {
+     "mercado": "doble",
+     "lado": "away",
+     "prob": 90,
+     "texto": "Roma gana o empata",
+     "nivel": "super"
+    }
+   ],
+   "estado": "pendiente"
   }
  ],
  "resumen": {
   "por_nivel": {
    "media": {
-    "total": 489,
-    "aciertos": 335
+    "total": 487,
+    "aciertos": 334
    },
    "confiada": {
-    "total": 362,
-    "aciertos": 286
+    "total": 360,
+    "aciertos": 285
    },
    "super": {
-    "total": 168,
-    "aciertos": 142
+    "total": 166,
+    "aciertos": 141
    }
   },
   "por_mercado": {
    "doble": {
-    "total": 297,
-    "aciertos": 230
+    "total": 295,
+    "aciertos": 229
    },
    "mas15": {
-    "total": 297,
-    "aciertos": 244
-   },
-   "1x2": {
-    "total": 60,
-    "aciertos": 34
-   },
-   "mas25": {
-    "total": 99,
-    "aciertos": 67
+    "total": 295,
+    "aciertos": 243
    },
    "menos35": {
     "total": 171,
     "aciertos": 123
+   },
+   "mas25": {
+    "total": 98,
+    "aciertos": 67
    },
    "btts_si": {
     "total": 68,
@@ -13685,6 +13673,10 @@
    "btts_no": {
     "total": 8,
     "aciertos": 4
+   },
+   "1x2": {
+    "total": 59,
+    "aciertos": 33
    }
   }
  }
